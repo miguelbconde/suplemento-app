@@ -1,0 +1,515 @@
+{
+ "formato": "1.1",
+ "numero": 4,
+ "data": "2026-12-02",
+ "titulo": "Quem decide o que fica",
+ "subtitulo": "O cânone negro feito por antologias, um romance que três detectores atribuem à máquina e as despedidas de Lejeune e Nádas",
+ "abertura": "Quem decide o que fica? Nesta semana, a pergunta passa pelas escritoras iranianas, de quem o Ocidente só aceita histórias de luta; pelo cânone afro-americano, montado por antologistas e editores antes de virar evidência; e por um romance premiado no México que três detectores consideram prosa de máquina. Pelo caminho, o novo filme de Ryusuke Hamaguchi e uma história da primeira estação de rádio do México, que, em vez de músicas ou notícias, entrou no ar transmitindo poesia. E, a dois dias dos dez anos da morte de Ferreira Gullar, onze poemas que ele nunca pôs em livro.",
+ "secoes": [
+  {
+   "id": "repare",
+   "nome": "Repare",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-ja",
+   "nome": "Para ler já",
+   "acesso": "aberto"
+  },
+  {
+   "id": "livros",
+   "nome": "Livros",
+   "acesso": "aberto"
+  },
+  {
+   "id": "a-contrapelo",
+   "nome": "A contrapelo",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-com-calma",
+   "nome": "Para ler com calma",
+   "acesso": "aberto"
+  },
+  {
+   "id": "estante-academica",
+   "nome": "Da estante acadêmica",
+   "acesso": "aberto"
+  },
+  {
+   "id": "lancamentos-e-prazos",
+   "nome": "Lançamentos e prazos",
+   "acesso": "aberto"
+  },
+  {
+   "id": "notas",
+   "nome": "Notas da semana",
+   "acesso": "aberto"
+  }
+ ],
+ "topicos": [
+  {
+   "id": "n4-t01",
+   "secao": "repare",
+   "titulo": "As iranianas escrevem no presente",
+   "verbetes": [
+    "n4-01"
+   ]
+  },
+  {
+   "id": "n4-t04",
+   "secao": "para-ler-ja",
+   "titulo": "Japão, dois cinemas",
+   "verbetes": [
+    "n4-05",
+    "n4-06"
+   ]
+  },
+  {
+   "id": "n4-t05",
+   "secao": "para-ler-ja",
+   "titulo": "O poeta que estreou o rádio no México",
+   "verbetes": [
+    "n4-07"
+   ]
+  },
+  {
+   "id": "n4-t06",
+   "secao": "para-ler-ja",
+   "titulo": "Gertrudis de Moses",
+   "verbetes": [
+    "n4-08"
+   ]
+  },
+  {
+   "id": "n4-t08",
+   "secao": "para-ler-ja",
+   "titulo": "Uma geração sai de cena",
+   "verbetes": [
+    "n4-10"
+   ]
+  },
+  {
+   "id": "n4-t10",
+   "secao": "livros",
+   "titulo": "Gravações encontradas",
+   "verbetes": [
+    "n4-12"
+   ]
+  },
+  {
+   "id": "n4-t03",
+   "secao": "livros",
+   "titulo": "Quem consagra",
+   "verbetes": [
+    "n4-03",
+    "n4-04"
+   ]
+  },
+  {
+   "id": "n4-t13",
+   "secao": "livros",
+   "titulo": "Foucault, cem anos, fora da academia",
+   "verbetes": [
+    "n4-16"
+   ]
+  },
+  {
+   "id": "n4-t14",
+   "secao": "a-contrapelo",
+   "titulo": "A IA nas estantes",
+   "verbetes": [
+    "n4-17",
+    "n4-18"
+   ]
+  },
+  {
+   "id": "n4-t15",
+   "secao": "para-ler-com-calma",
+   "titulo": "Agamben diante do fim",
+   "verbetes": [
+    "n4-19"
+   ]
+  },
+  {
+   "id": "n4-t16",
+   "secao": "estante-academica",
+   "titulo": "A poesia de Ferreira Gullar",
+   "verbetes": [
+    "n4-20"
+   ]
+  }
+ ],
+ "verbetes": [
+  {
+   "id": "n4-01",
+   "secao": "repare",
+   "citacao": "O clichê mudou de cor, mas a injunção continua a mesma.",
+   "conferencia": "«le cliché a changé de couleur, mais l'injonction reste la même» (Nikoukar). Lido na cópia colada pela editora.",
+   "resumo": "Durante décadas, o Ocidente só ouviu as iranianas quando falavam de chicote, prisão, véu e exílio. Depois de \"Mulher, Vida, Liberdade\", em 2022, a vítima virou heroína. Para **Sepideh Nikoukar**, violinista e tradutora, mudou só o figurino: a escritora iraniana continua obrigada a representar a luta contra a opressão, agora também convocada para justificar a \"guerra de libertação\" desde os ataques israelo-americanos de fevereiro de 2026. O ensaio conta outra história. Passa pela poesia de vanguarda dos anos 1990 (Shiva Arastooei, Rosa Jamali), pela guerra Irã-Iraque narrada por mulheres (Nasim Marashi, Belgheis Soleimani), pelo tédio e pela desilusão nos romances de Zoya Pirzâd e pela emigração de classe média em Fariba Vafi. É uma literatura elíptica, que os leitores aprenderam a decifrar nas entrelinhas da censura, e que reivindica, como no verso de Shervin Hajipour retomado no fim, o direito a uma vida comum.",
+   "autor": "Sepideh Nikoukar",
+   "figura": "Escritoras iranianas e a injunção ocidental",
+   "veiculo": "Orient XXI",
+   "url": "https://orientxxi.info/Litterature-Les-Iraniennes-s-ecrivent-au-present",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "regiao_obs": "veículo francês"
+  },
+  {
+   "id": "n4-03",
+   "secao": "livros",
+   "citacao": "Criar um cânone é concorrer para uma normalização cultural.",
+   "conferencia": "«Créer un canon, c'est concourir à une normalisation culturelle.» (Blec, expondo a tese de Lucas).",
+   "resumo": "Quem decide quais livros sobrevivem? **Yannick M. Blec** resenha o estudo de **Yohann Lucas** sobre a Renascença do Harlem e o Black Arts Movement (Sorbonne Université Presses). O livro trata o cânone afro-americano como obra de antologistas, revistas, concursos e editores, muitos deles brancos no começo do século XX e contestados nos anos 1960. Com um corpus de 5.606 textos, Lucas mostra o funil: de tudo o que saiu em revistas comunitárias, umas trinta obras foram republicadas mais de dez vezes. E mostra quem ficou do lado de fora: as mulheres, sub-representadas em movimentos que se queriam emancipadores. Resta perguntar quem faz essa triagem hoje.",
+   "autor": "Yannick M. Blec",
+   "figura": "Yohann Lucas, cânone afro-americano",
+   "veiculo": "La Vie des idées",
+   "url": "https://laviedesidees.fr/Consacrer-les-plumes-noires",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura",
+    "crítica"
+   ],
+   "regiao": "América do Norte",
+   "regiao_obs": "veículo francês"
+  },
+  {
+   "id": "n4-04",
+   "secao": "livros",
+   "papel": "tambem",
+   "linha": "do outro lado do funil, **Ariel Saramandi** conta como é escrever sobre Maurício para leitores estrangeiros sem ceder à “economia do ensaio de trauma”.",
+   "conferencia": "Entrevista de Alton Melvar M. Dapanas. Página com aviso de assinantes; marca por precaução (acesso a conferir).",
+   "autor": "Alton Melvar M. Dapanas (entrevista)",
+   "assinatura": "Ariel Saramandi, em conversa com Alton Melvar M. Dapanas",
+   "figura": "Ariel Saramandi, Portrait of an Island on Fire",
+   "veiculo": "World Literature Today",
+   "url": "https://worldliteraturetoday.org/blog/interviews/oil-lacquer-water-ariel-saramandi-trauma-essay-economy-writing-about-mauritius-and",
+   "lingua": "en",
+   "acesso_fonte": "paywall",
+   "area": [
+    "literatura",
+    "edição"
+   ],
+   "regiao": "Áfricas",
+   "regiao_obs": "Maurício; veículo dos EUA"
+  },
+  {
+   "id": "n4-05",
+   "secao": "para-ler-ja",
+   "citacao": "Quanto mais você tenta fazer, mais falso começa a parecer.",
+   "conferencia": "“Because the more you try to do, the more fake it starts to feel.” (Hamaguchi)",
+   "resumo": "Depois de *Drive My Car*, o caminho previsível levava às coproduções de prestígio ou a Hollywood. **Ryusuke Hamaguchi** fez *All of a Sudden* (*Soudain*), coprodução franco-japonesa passada quase toda numa casa de repouso nos arredores de Paris, longe de qualquer cartão-postal. Na conversa com **Nick Newman**, o diretor explica por que escolhe as tomadas pela voz dos atores, e não pela luz, por que desconfia do \"realismo\" como coisa a capturar e por que pediu aos intérpretes de personagens com demência que não fizessem demais. Sobre filmar nos Estados Unidos, diz que nenhum projeto está pronto. E confessa nunca ter visto *O espelho*, de Tarkóvski.",
+   "autor": "Nick Newman (entrevista)",
+   "assinatura": "Ryusuke Hamaguchi, em conversa com Nick Newman",
+   "figura": "Ryusuke Hamaguchi, All of a Sudden",
+   "veiculo": "The Film Stage",
+   "url": "https://thefilmstage.com/ryusuke-hamaguchi-on-all-of-a-sudden-his-american-debut-and-embracing-the-impossible/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Ásia",
+   "regiao_obs": "veículo dos EUA"
+  },
+  {
+   "id": "n4-06",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "na outra ponta do cinema japonês, **Kyle Riley** resenha o livro de William Andrews sobre **Adachi Masao**, do cinema *pink* ao Exército Vermelho Japonês.",
+   "conferencia": "Resenha de Pink Auteur, Red Outlaw (Awai Books, 2026); nota da revista sobre o protesto de Adachi e a resposta do autor.",
+   "autor": "Kyle Riley",
+   "figura": "Adachi Masao",
+   "veiculo": "positions politics",
+   "url": "https://positionspolitics.org/kyle-riley-a-cinema-of-movement-adachi-masao-and-the-politics-of-collective-authorship/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Ásia"
+  },
+  {
+   "id": "n4-07",
+   "secao": "para-ler-ja",
+   "citacao": "Havia sempre a impressão assombrosa de vozes que vinham de lugar nenhum.",
+   "conferencia": "“There was always the haunting impression of voices coming out of nowhere.”",
+   "resumo": "Em 8 de maio de 1923, a primeira estação de rádio do México, montada pela revista *El Universal Ilustrado*, abriu a programação com um poema. O autor era **Manuel Maples Arce**, de 23 anos, fundador do estridentismo, que nunca tinha visto um rádio e passou horas grudado no aparelho de um amigo, caçando chiados e vozes, antes de escrever \"TSH\". Num trecho de *Mexican Modernity* (MIT Press), **Rubén Gallo** conta a história e arrisca uma leitura: outros países estrearam o rádio com notícias, eleições ou concertos, e o México o entregou a um poeta. Num país de muitos analfabetos, era o meio perfeito: bastava ouvir.",
+   "autor": "Rubén Gallo",
+   "figura": "Manuel Maples Arce, estridentismo e rádio",
+   "veiculo": "The MIT Press Reader",
+   "url": "https://thereader.mitpress.mit.edu/the-mexican-avant-garde-poet-who-fished-the-waves-of-early-radio/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura",
+    "mídia"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "veículo dos EUA"
+  },
+  {
+   "id": "n4-08",
+   "secao": "para-ler-ja",
+   "citacao": "Suas obras falam de machismo, violência, vulnerabilidade, dispersão e solidão.",
+   "conferencia": "«Sus obras hablan de machismo, violencia, vulnerabilidad, dispersión y soledad.» O feed atribuía a Sebastián Duarte; o autor é Samuel Salgado Tello.",
+   "resumo": "**Gertrudis de Moses** chegou ao Chile em 1938, aos 37 anos, fugindo da Alemanha com o marido, quatro filhos e treze volumes de bagagem. Só aos 43 fez da fotografia profissão, num estúdio montado em casa, em Providencia, e não parou mais: retrato, imprensa, documentário, fotografia industrial e *post mortem*, quase sempre pouco notada pelos contemporâneos. **Samuel Salgado Tello**, na série sobre o arquivo do Cenfoto-UDP, propõe ler as imagens ao lado de *Caminata*, a autobiografia de tom ingênuo que ela publicou aos 88 anos. E lembra que restam cerca de 15 mil fotos, espalhadas por cinco instituições, do Chile ao Getty.",
+   "autor": "Samuel Salgado Tello",
+   "figura": "Gertrudis de Moses",
+   "veiculo": "Revista Santiago",
+   "url": "https://revistasantiago.cl/archivo-cenfoto-udp/gertrudis-de-moses-las-palabras-y-las-fotos/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "fotografia"
+   ],
+   "regiao": "América Latina"
+  },
+  {
+   "id": "n4-10",
+   "secao": "para-ler-ja",
+   "citacao": "E é verdade, estamos indo embora. É a vida.",
+   "conferencia": "«Y es cierto, nos estamos yendo. Es la vida» (Jaime Vadell, citado na reportagem).",
+   "resumo": "Em três dias de novembro, o teatro chileno perdeu **Delfina Guzmán**, aos 98 anos, **Gustavo Meza**, aos 88, e **Shenda Román**, também aos 98. Guzmán passou quase três décadas na companhia Ictus, aonde chegou chamada por Víctor Jara para *La maña*, e depois virou rosto popular nas novelas da TVN. Meza, com quem ela foi casada por dez anos, fundou o Teatro Imagen em 1974. Román atuou em *Tres tristes tigres*, de Raúl Ruiz, e em *El chacal de Nahueltoro*. **Emilia Macías** e **Claudio Vergara** reconstituem a geração que saiu do teatro universitário, renovou os palcos e chegou ao cinema e à televisão. E registram a cobrança de Alfredo Castro: o Chile ainda não tem um Prêmio Nacional de Teatro anual.",
+   "autor": "Emilia Macías e Claudio Vergara",
+   "assinatura": "Emilia Macías e Claudio Vergara (Jaime Vadell, citado na reportagem)",
+   "figura": "Delfina Guzmán, Gustavo Meza, Shenda Román",
+   "veiculo": "Culto",
+   "veiculo_complemento": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/delfina-guzman-y-gustavo-meza-el-adios-de-la-generacion-dorada-del-teatro-chileno/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "teatro"
+   ],
+   "regiao": "América Latina"
+  },
+  {
+   "id": "n4-12",
+   "secao": "livros",
+   "citacao": "O arquivo conserva a voz, mas, ao fixá-la, destrói aquilo mesmo que pretende conservar.",
+   "conferencia": "«El archivo conserva la voz, pero al fijarla destruye lo mismo que pretende conservar.» (López). Lido na cópia colada pela editora.",
+   "resumo": "Boa parte da ficção venezuelana recente fica entre representar a catástrofe e chorá-la. Para **Magdalena López**, *Grabaciones encontradas* (Bokeh, 2026), de **Hensli Rahn Solórzano**, escapa das duas coisas. Os contos são povoados de vozes separadas dos corpos: um cantor popular com medo de ser gravado, um alto-falante oficial que toca os joropos de um cantor morto enquanto manifestantes são reprimidos, um servidor secreto que guarda as sobras dos discursos de um presidente já morto. López lê o livro ao lado de *A invenção de Morel*, de Bioy Casares, como uma reflexão sobre o arquivo que preserva e mata. E sobre o resto que escapa à edição, como os números de 1993 do *El Nacional* que faltam numa hemeroteca de Berlim.",
+   "autor": "Magdalena López",
+   "figura": "Hensli Rahn Solórzano, Grabaciones encontradas",
+   "veiculo": "Rialta",
+   "url": "https://rialta.org/archivo-grabaciones-encontradas-hensli-rahn-solorzano/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "Venezuela; veículo cubano-mexicano"
+  },
+  {
+   "id": "n4-16",
+   "secao": "livros",
+   "citacao": "Foucault está em toda parte e em parte nenhuma.",
+   "conferencia": "«Foucault est partout et nulle part.» (Artières). Lido na cópia colada pela editora.",
+   "resumo": "O centenário de **Michel Foucault** trouxe inéditos e reedições, mas quase nenhum ensaio crítico de peso. **Philippe Artières** foi procurar o filósofo onde ele não é o assunto, em cinco livros de 2026. Há uma biografia em quadrinhos de Mathieu Potte-Bonneville e Morvandiau, em que o rosto de Foucault se multiplica até sumir. Há um álbum de autorretratos de Marcel Bascoulard, mendigo-desenhista de Bourges que passeava vestido de mulher. Há uma antologia do Comitê de Ação dos Presos, herdeiro do grupo que Foucault fundou sobre as prisões, e um número de revista sobre revoltas de crianças e jovens. E há, para o leitor daqui, o livro de Sébastien Rozeaux sobre Belo Monte, a comunidade de Antônio Conselheiro arrasada em 1897, que os brasileiros conhecem como Canudos.",
+   "autor": "Philippe Artières",
+   "figura": "Michel Foucault, centenário",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/01/avec-ou-sans-foucault/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "filosofia",
+    "história"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n4-17",
+   "secao": "a-contrapelo",
+   "citacao": "Os contos desse grupo foram julgados mais criativos e mais bem escritos, mas se pareciam mais entre si.",
+   "conferencia": "«Los relatos de este grupo se valoraron como más creativos y mejor escritos, pero se parecían más entre sí.» (estudo citado por Marco). O caso foi nota no nº 1.",
+   "resumo": "*Donde el agua trabaja*, de **David Silva Rojas**, venceu o I Prêmio Internacional de Novela Breve Almadía-Ventosa Arrufat. Foi escrito por máquina? O autor nega, e a editora o mantém. **Guillermo Marco**, pesquisador de processamento de linguagem natural da UNED, submete o livro a três testes independentes: o detector comercial Pangram, um detector estilométrico experimental e uma medida de previsibilidade do texto. Os três põem a novela ao lado da prosa gerada por IA, longe dos livros humanos de controle. Marco não fecha o caso: admite que os detectores falham e deixa duas hipóteses abertas. O que o inquieta vai além do prêmio: de quem é a voz quando todos escrevem com o mesmo modelo.",
+   "autor": "Guillermo Marco",
+   "figura": "David Silva Rojas, prêmio Almadía, IA",
+   "veiculo": "Letras Libres",
+   "url": "https://letraslibres.com/ciencia-y-tecnologia/donde-la-ia-trabaja-el-caso-almadia/25/11/2026/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura",
+    "IA"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "prêmio mexicano; autor espanhol"
+  },
+  {
+   "id": "n4-18",
+   "secao": "a-contrapelo",
+   "papel": "tambem",
+   "linha": "foi **Perumal Murugan** quem denunciou; **Ilangovan Rajasekaran** reconstitui como livros falsos feitos por IA entraram nas bibliotecas públicas de Tamil Nadu, estado do sul da Índia.",
+   "conferencia": "Reportagem de 25/11, lida na cópia colada pela editora. Marca de paywall por precaução (acesso a conferir).",
+   "autor": "Ilangovan Rajasekaran",
+   "figura": "Livros falsos nas bibliotecas de Tamil Nadu",
+   "veiculo": "Frontline",
+   "url": "https://frontline.thehindu.com/books/tamil-nadu-library-scam-ai-fake-books-corruption/article71741878.ece",
+   "lingua": "en",
+   "acesso_fonte": "paywall",
+   "area": [
+    "bibliotecas",
+    "IA"
+   ],
+   "regiao": "Ásia"
+  },
+  {
+   "id": "n4-19",
+   "secao": "para-ler-com-calma",
+   "citacao": "O pensamento vive da morte das palavras.",
+   "conferencia": "«Il pensiero vive della morte delle parole.» (Agamben, ensaio introdutório ao Fanciullino de Pascoli, citado por Moca).",
+   "resumo": "**Matteo Moca** percorre a última fase de **Giorgio Agamben**, a que trocou os grandes sistemas, como os nove volumes de *Homo sacer*, por formas mais íntimas. Há o *Autoritratto nello studio*, uma autobiografia feita de livros, fotografias e amigos (Heidegger, Elsa Morante, Calvino, Caproni). Há os *Quaderni*, que mostram a língua como problema ético desde os anos 1980. E há a série de livros curtos de 2023 a 2025 sobre a embriaguez, a amizade e o fim. O título vem de uma frase de Lévinas sobre o Talmud, que Agamben anotou nos cadernos: ninguém morre para si, sempre para alguém. Moca lê esse percurso como uma volta à pergunta do começo, a de saber o que a palavra ainda pode dizer da morte. E chega a um texto recente em que Agamben compara a humanidade, diante da Terra, a um empresário falido.",
+   "autor": "Matteo Moca",
+   "assinatura": "Giorgio Agamben, citado por Matteo Moca",
+   "figura": "Giorgio Agamben",
+   "veiculo": "Il Tascabile",
+   "url": "https://www.iltascabile.com/letterature/non-si-muore-se/",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "filosofia"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n4-20",
+   "secao": "estante-academica",
+   "citacao": "Enquanto caminho e palestro / e me esvaio, o secreto tempo / amadurece com as estrelas.",
+   "conferencia": "Citação literal de \"Poema IV\" (jan. 1950; Correio da Manhã, 11/10/1952). Apresentação lida na íntegra (PDF da editora); demais ensaios descritos pelos títulos do sumário.",
+   "resumo": "**Ferreira Gullar** morreu há dez anos, em 4 de dezembro de 2016, e a *Literatura e Sociedade* (USP) dedica a ele o número 43, com ensaios que atravessam a obra inteira. **Ivan Francisco Marques** trata de Gullar e o Cinema Novo; **Luís Felipe Ferrari** lê \"Dentro da noite veloz\"; **Marcelo Ferraz**, a poesia do cárcere; **Beatriz Vieira**, a perplexidade do *Poema sujo*, escrito no exílio em Buenos Aires; **Zeno Queiroz**, as políticas do ritmo; **Viviana Bosi**, os limites da palavra entre a vida e a morte. Escrevem também **Alcides Villaça**, **Renan Nuernberger**, **Antonio Carlos Secchin** e **Augusto Massi**, que lembra suas conversas com o poeta. Abre o número uma descoberta: onze poemas que Gullar publicou em jornais de São Luís, do Recife e do Rio entre 1947 e 1952 e nunca reuniu em livro, apresentados por **Miguel Conde**. Entre eles estão os dois \"poemas portugueses\" que faltavam ao ciclo de *A luta corporal*.",
+   "autor": "Vários (org. do n. 43)",
+   "assinatura": "Ferreira Gullar, \"Poema IV\" (inédito em livro)",
+   "figura": "Ferreira Gullar",
+   "veiculo": "Literatura e Sociedade",
+   "veiculo_complemento": "USP",
+   "url": "https://revistas.usp.br/ls/pt_BR/issue/view/14058",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia (artigo acadêmico)"
+   ],
+   "regiao": "Brasil"
+  }
+ ],
+ "lancamentos": [],
+ "prazos": [
+  {
+   "nome": "Auxílio Jovem Pesquisador para pesquisadores estrangeiros (prorrogado)",
+   "promotor": "FAPESP",
+   "publico": "pesquisadores do exterior",
+   "prazo": "2026-12-03",
+   "url": "https://fapesp.br/18389",
+   "rotulo_link": "chamada"
+  },
+  {
+   "nome": "Chamada nº 34/2026, ARC (promoção de eventos)",
+   "promotor": "CNPq",
+   "publico": "organizadores de eventos",
+   "prazo": "2026-12-04",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+   "rotulo_link": "chamada"
+  },
+  {
+   "nome": "Historical Materialism Paris 2027 (1º a 3 de julho), chamada de comunicações",
+   "promotor": "Historical Materialism",
+   "publico": "pesquisadores de todas as humanidades",
+   "prazo": "2026-12-07",
+   "url": "https://www.historicalmaterialism.org/event/historical-materialism-paris-2027/",
+   "rotulo_link": "evento",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "BEPE Mestrado e Iniciação Científica",
+   "promotor": "FAPESP",
+   "publico": "bolsistas, todas as áreas",
+   "prazo": "2026-12-11",
+   "url": "https://fapesp.br/18417",
+   "rotulo_link": "chamada"
+  },
+  {
+   "nome": "Chamada nº 38/2026, ciência e tecnologia para o enfrentamento ao feminicídio e às violências de gênero",
+   "promotor": "CNPq",
+   "publico": "pesquisadores",
+   "prazo": "2027-03-02",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+   "rotulo_link": "chamada",
+   "nova_na_semana": true
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Goncourt dos liceanos.",
+   "texto": "**Lilia Hassaine** ganhou o prêmio, em 26/11, com *JE* (Gallimard), romance que dá voz a uma personagem de *Jane Eyre*.",
+   "url": "https://www.ouest-france.fr/culture/livres/goncourt-des-lyceens-2026-lilia-hassaine-remporte-le-prix-pour-son-roman-je-2d6c3aa4-e978-11f1-9b33-2f81462d3339",
+   "rotulo_link": "Ouest-France"
+  },
+  {
+   "titulo": "Veneza 2028.",
+   "texto": "A emiratense **Hoor Al Qasimi**, fundadora da Sharjah Art Foundation, vai curar a Bienal de Arte de 2028 (8 de abril a 26 de novembro).",
+   "url": "https://www.artribune.com/arti-visive/2026/11/hoor-al-qasimi-curatrice-biennale-arte-2028-venezia/",
+   "rotulo_link": "Artribune"
+  },
+  {
+   "titulo": "Outro PEN.",
+   "texto": "Mais de cem escritores, editores e agentes, entre eles **Ta-Nehisi Coates**, **M. Gessen** e **Jacqueline Woodson**, lançaram o PEN Writes US, capítulo do PEN independente do PEN America, depois de anos de atrito por causa de Gaza.",
+   "url": "https://www.pbs.org/newshour/arts/writers-unhappy-with-pen-americas-response-to-war-in-gaza-form-new-chapter",
+   "rotulo_link": "PBS"
+  },
+  {
+   "titulo": "Guadalajara.",
+   "texto": "**Gioconda Belli**, primeira centro-americana premiada, recebeu o Prêmio FIL de Literatura em Línguas Românicas (US$ 150 mil) na abertura da feira, em 28/11.",
+   "url": "https://www.excelsior.com.mx/cultura/gioconda-belli-palabra-como-instrumento-liberacion",
+   "rotulo_link": "Excélsior"
+  },
+  {
+   "titulo": "MIS sob protesto.",
+   "texto": "O coletivo Mulheres da Imagem acusa o Museu da Imagem e do Som de São Paulo de misoginia: os seis selecionados do edital Nova Fotografia 2027 são todos homens.",
+   "url": "https://www.metropoles.com/sao-paulo/grupo-de-mulheres-fotografas-acusa-mis-de-misoginia-em-selecao-para-edital",
+   "rotulo_link": "Metrópoles"
+  },
+  {
+   "titulo": "Ler para sair.",
+   "texto": "Em 2025, a remição pela leitura tirou mais de 2,8 milhões de dias das penas de presos no Brasil: são quatro dias a menos por livro lido e validado.",
+   "url": "https://brasilemfolhas.com.br/2026/11/leitura-reduz-penas-de-presos-em-2-8-milhoes-de-dias/",
+   "rotulo_link": "Brasil em Folhas"
+  }
+ ],
+ "destaques_por_dia": {
+  "2026-12-02": [
+   "n4-t01",
+   "n4-t03"
+  ],
+  "2026-12-03": [
+   "n4-t04",
+   "n4-t13"
+  ],
+  "2026-12-04": [
+   "n4-t10",
+   "n4-t05"
+  ],
+  "2026-12-05": [
+   "n4-t16"
+  ],
+  "2026-12-06": [
+   "notas"
+  ],
+  "2026-12-07": [
+   "n4-t14",
+   "n4-t06"
+  ],
+  "2026-12-08": [
+   "n4-t15",
+   "n4-t08"
+  ]
+ },
+ "url_substack": "https://suplemento.substack.com/p/n-4-quem-decide-o-que-fica"
+}
