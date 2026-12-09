@@ -53,7 +53,8 @@ def main(src, dst):
             out.append('<h2>' + s['nome'] + '</h2>\n')
             if E.get('lancamentos'):
                 for l in E['lancamentos']:
-                    out.append('<p>' + md(l['texto']) + ' → <a href="' + l['url'] + '">' + html.escape(l.get('rotulo_link','ler')) + '</a></p>\n')
+                    lk = (' → <a href="' + l['url'] + '">' + html.escape(l.get('rotulo_link','ler')) + '</a>') if l.get('url') else ''
+                    out.append('<p><strong>Lançamentos.</strong> ' + md(l['texto']) + lk + '</p>\n')
             novas = [p for p in E['prazos'] if p.get('nova_na_semana')]
             resto = sorted([p for p in E['prazos'] if not p.get('nova_na_semana')], key=lambda p: p['prazo'])
             def li(p):
@@ -74,6 +75,7 @@ def main(src, dst):
         if s.get('linha_do_fio'): out.append('<p><em>' + md(s['linha_do_fio']) + '</em></p>\n')
         for ti, t in enumerate(tops):
             if ti: out.append('<p style="text-align:center">· · ·</p>\n')
+            out.append('<p><strong>' + md(t['titulo']) + '</strong></p>\n')
             k = 0
             for vid in t['verbetes']:
                 v = V[vid]

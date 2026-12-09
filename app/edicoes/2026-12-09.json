@@ -1,0 +1,716 @@
+{
+ "formato": "1.1",
+ "numero": 5,
+ "data": "2026-12-09",
+ "titulo": "Tipos de quem",
+ "subtitulo": "A conferência de Anne Carson, poemas de Gaza impressos em Gaza, a IA que prova o que ninguém entende e um museu que devolve nomes",
+ "abertura": "Na conferência do Nobel, Anne Carson lê a *Ilíada* atrás de quem não tem nome: o lenhador, a fiandeira, o homem que vê uma cobra. Na mesma semana, um museu da Cidade do Cabo tenta devolver nomes a quem os registros de africanos escravizados chamaram de “menino forte” ou “velho”, e cinco jovens poetas de Gaza fazem da poesia um arquivo de cheiros, ruas e vozes de mãe. Do outro lado, a matemática ganhou uma prova da hipótese de Riemann que nenhum humano ainda entende. Esta edição fica do lado de quem quer saber quem.",
+ "secoes": [
+  {
+   "id": "repare",
+   "nome": "Repare",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-ja",
+   "nome": "Para ler já",
+   "acesso": "aberto"
+  },
+  {
+   "id": "livros",
+   "nome": "Livros",
+   "acesso": "aberto"
+  },
+  {
+   "id": "a-contrapelo",
+   "nome": "A contrapelo",
+   "acesso": "aberto",
+   "linha_do_fio": "O que se herda: um filósofo da moda, um palco e uma revolução perdida."
+  },
+  {
+   "id": "para-ler-com-calma",
+   "nome": "Para ler com calma",
+   "acesso": "aberto"
+  },
+  {
+   "id": "estante-academica",
+   "nome": "Da estante acadêmica",
+   "acesso": "aberto"
+  },
+  {
+   "id": "lancamentos-e-prazos",
+   "nome": "Lançamentos e prazos",
+   "acesso": "aberto"
+  },
+  {
+   "id": "notas",
+   "nome": "Notas da semana",
+   "acesso": "aberto"
+  }
+ ],
+ "topicos": [
+  {
+   "id": "n5-t01",
+   "secao": "repare",
+   "titulo": "Gaza que se lê",
+   "verbetes": [
+    "n5-01",
+    "n5-02"
+   ]
+  },
+  {
+   "id": "n5-t02",
+   "secao": "para-ler-ja",
+   "titulo": "Tipos de quem",
+   "verbetes": [
+    "n5-03",
+    "n5-04"
+   ]
+  },
+  {
+   "id": "n5-t03",
+   "secao": "para-ler-ja",
+   "titulo": "A máquina que demonstra",
+   "verbetes": [
+    "n5-05",
+    "n5-06"
+   ]
+  },
+  {
+   "id": "n5-t04",
+   "secao": "para-ler-ja",
+   "titulo": "Línguas à beira",
+   "verbetes": [
+    "n5-07",
+    "n5-08",
+    "n5-09"
+   ]
+  },
+  {
+   "id": "n5-t05",
+   "secao": "para-ler-ja",
+   "titulo": "Tudo pode ser visto",
+   "verbetes": [
+    "n5-10"
+   ]
+  },
+  {
+   "id": "n5-t06",
+   "secao": "para-ler-ja",
+   "titulo": "De onde se lê a África",
+   "verbetes": [
+    "n5-11",
+    "n5-12"
+   ]
+  },
+  {
+   "id": "n5-t07",
+   "secao": "para-ler-ja",
+   "titulo": "La Monte Young deixou o prédio",
+   "verbetes": [
+    "n5-13"
+   ]
+  },
+  {
+   "id": "n5-t08",
+   "secao": "para-ler-ja",
+   "titulo": "Djavan visto de Montevidéu",
+   "verbetes": [
+    "n5-14"
+   ]
+  },
+  {
+   "id": "n5-t09",
+   "secao": "livros",
+   "titulo": "A revolta dos copistas",
+   "verbetes": [
+    "n5-15"
+   ]
+  },
+  {
+   "id": "n5-t10",
+   "secao": "a-contrapelo",
+   "titulo": "Deleuze em disputa",
+   "verbetes": [
+    "n5-16",
+    "n5-17"
+   ]
+  },
+  {
+   "id": "n5-t11",
+   "secao": "a-contrapelo",
+   "titulo": "A herança em cena",
+   "verbetes": [
+    "n5-18",
+    "n5-19"
+   ]
+  },
+  {
+   "id": "n5-t12",
+   "secao": "a-contrapelo",
+   "titulo": "A menta de Tahrir",
+   "verbetes": [
+    "n5-20"
+   ]
+  },
+  {
+   "id": "n5-t13",
+   "secao": "para-ler-com-calma",
+   "titulo": "Os nomes de fevereiro",
+   "verbetes": [
+    "n5-21"
+   ]
+  },
+  {
+   "id": "n5-t14",
+   "secao": "estante-academica",
+   "titulo": "Detetives selvagens, de Santiago a Dacar",
+   "verbetes": [
+    "n5-22"
+   ]
+  }
+ ],
+ "verbetes": [
+  {
+   "id": "n5-01",
+   "secao": "repare",
+   "papel": "principal",
+   "citacao": "O livro palestino sempre gozou de uma liberdade de movimento negada ao corpo palestino.",
+   "conferencia": "ArabLit, texto de Alaa Alqaisi (o feed atribuía a mlynxqualey), 3/12/2026, lido inteiro. Trecho original: “The Palestinian book has historically enjoyed a freedom of movement denied to the Palestinian body.” Acesso: aberto, leitura direta. Quatro cinco um: apresentação e começo do trecho de *Sobre os prazeres de viver em Gaza: relembrando um modo de vida agora destruído* (Autonomia Literária, nov. 2026, trad. Gabriela Barizon); o resto não abriu sem login. Marca *[paywall]* por precaução (ver Pendências).",
+   "resumo": "Boa parte da literatura palestina moderna saiu de gráficas de Beirute, do Cairo ou de Damasco. *Há uma cidade*, poemas de cinco jovens que mal saíram da escola, nasceu em Gaza: é o primeiro livro que a editora Gaza Publications imprime dentro da Faixa, por insistência dos próprios poetas. Na página de créditos, abaixo do ano, os editores anotaram outra medida do tempo: o terceiro ano do genocídio israelense. A tradutora **Alaa Alqaisi**, também de Gaza, lê a antologia como arquivo do que não cabe em relatório nenhum: um almoço de sardinhas e pão dormido à beira-mar, a mãe que sabe onde estão as coisas perdidas, a criança que pergunta se acabou a farinha. Alqaisi não poupa as imagens de ressurreição que lhe parecem prematuras. E termina com um desejo que dá o que pensar: que esses poetas vivam o bastante para ter direito ao esquecimento.",
+   "autor": "Alaa Alqaisi",
+   "figura": "Há uma cidade, poetas de Gaza",
+   "veiculo": "ArabLit",
+   "url": "https://arablit.org/2026/12/03/gaza-the-city-that-reads-itself/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia"
+   ],
+   "regiao": "Oriente Médio e mundo árabe"
+  },
+  {
+   "id": "n5-02",
+   "secao": "repare",
+   "papel": "tambem",
+   "linha": "nascido em Rafah, o jornalista **Mohammed Omer** recusa os dois papéis reservados aos palestinos, terrorista ou vítima, e escreve sobre os prazeres cotidianos de Gaza; trecho do livro recém-lançado aqui.",
+   "autor": "Mohammed Omer",
+   "figura": "Sobre os prazeres de viver em Gaza",
+   "veiculo": "Quatro cinco um",
+   "url": "https://quatrocincoum.com.br/trechos/trechos/a-gaza-que-poucos-conhecem/",
+   "lingua": "pt",
+   "acesso_fonte": "paywall",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "regiao_obs": "veículo brasileiro"
+  },
+  {
+   "id": "n5-03",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Homero é mais interessante que seus heróis.",
+   "conferencia": "“Kinds of Who”, Nobel Prize lecture, nobelprize.org, publicada em 7/12/2026 (o vídeo da cerimônia completa está na mesma página), lida inteira. Trecho original: “But Homer is more interesting than his heroes.” Acesso: aberto. WLT, 7/12/2026, lido inteiro no navegador, sem bloqueio.",
+   "resumo": "A conferência do Nobel de **Anne Carson** começa e termina com uma litânia de expressões com “quem”. No meio, a *Ilíada*: o grego *tis*, “quem”, vira “quem quer que seja” quando se junta a um relativo, e um inimigo genérico é mais fácil de matar. Aquiles, que antes tinha trocado o troiano Licáon por um resgate, agora o mata como categoria. Mas Homero olha para outro lado. Nos símiles longos, a guerra se abre para gente sem nome, o lenhador que para ao meio-dia, a fiandeira que pesa a lã por um salário miserável. Gente necessária, que sustenta o mundo dos heróis. E há dois patos num mar parado da Islândia.",
+   "autor": "Anne Carson",
+   "figura": "Conferência do Nobel, Ilíada",
+   "veiculo": "Nobel Prize",
+   "url": "https://www.nobelprize.org/prizes/literature/2026/carson/lecture/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "América do Norte",
+   "regiao_obs": "Canadá"
+  },
+  {
+   "id": "n5-04",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "o tradutor indiano **Aditya Kumar Panda** lê a obra de Carson como diálogo de mão dupla entre original e tradução, dos colchetes de Safo ao *Antigonick*.",
+   "autor": "Aditya Kumar Panda",
+   "figura": "Anne Carson e a tradução",
+   "veiculo": "World Literature Today",
+   "url": "https://worldliteraturetoday.org/blog/essay/anne-carson-2026-nobel-laureate-unbinding-original-untranslating-translation-going",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "tradução"
+   ],
+   "regiao": "Ásia",
+   "regiao_obs": "autor indiano; veículo dos EUA"
+  },
+  {
+   "id": "n5-05",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Isso resolve o problema sem resolver.",
+   "conferencia": "Pesquisa FAPESP, ed. 368, dez. 2026, Bruno Vaiano com colaboração de Reinaldo José Lopes, lido inteiro. Citação literal de Altay de Souza (Unifesp): “Isso resolve o problema sem resolver, porque não conhecemos um padrão subjacente ao fenômeno que estamos estudando.” Acesso: aberto. LRB Blog, 1/12/2026, lido inteiro, aberto.",
+   "resumo": "Em um ano, modelos de inteligência artificial derrubaram conjecturas que resistiam havia décadas e chegaram, em 20 de novembro, a uma prova da hipótese de Riemann, entregue só como código verificável por computador. **Bruno Vaiano** ouve matemáticos brasileiros sobre o que isso faz com o ofício. Leandro Aurichi compara a IA a quem prega o prego com o cabo da chave de fenda porque o martelo ainda não existe. Altay de Souza teme pelos alunos, tentados a subir a montanha de bondinho. Há a Declaração de Leiden, uma associação pela matemática humana e até um nome para o clima: “matematicalipse”.",
+   "autor": "Bruno Vaiano",
+   "figura": "IA e matemática, hipótese de Riemann",
+   "veiculo": "Pesquisa FAPESP",
+   "url": "https://revistapesquisa.fapesp.br/inteligencia-artificial-resolve-problemas-em-aberto-e-divide-matematicos/",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "IA",
+    "ciência"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n5-06",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "de Oxford, **Ben Green** admite que nenhum matemático saberia hoje dar uma aula sobre a estratégia da prova e pergunta se a IA vai inaugurar um mundo de demonstrações “antinaturais”.",
+   "autor": "Ben Green",
+   "figura": "IA e demonstrações matemáticas",
+   "veiculo": "LRB Blog",
+   "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "IA",
+    "ciência"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n5-07",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Rios, banhados e matas não são cenários, mas arquivos de memória.",
+   "conferencia": "Revista Ñ, Lucía Dozo, 4/12/2026, lido inteiro no navegador. Trecho original (fala de López Brach): “Los ríos, humedales y montes no son escenarios, sino archivos de memoria.” Acesso: abriu inteiro, mas o Clarín tem cota (como no nº 3). Letras Libres, Fernando García Ramírez, 3/12/2026, lido inteiro, aberto; o texto não informa editora e ano do livro de Zaid. The World of Chinese, 2/12/2026, sem autor no feed, lido inteiro; aberto (só o áudio é para assinantes).",
+   "resumo": "Blas Jaime morreu em setembro, aos 92 anos, em Paraná, à beira do rio. Era o último falante nativo do chaná, língua que aprendeu com a mãe, que por sua vez a recebeu de outras mulheres da família. **Lucía Dozo** volta a ele pelas fotos de **Sebastián López Brach**, que o retratou ao lado da filha Evangelina, hoje quem transmite a língua, e de um caderno de vocabulário escrito à mão. O poeta Mario Castells completa o mapa: no Delta do Paraná, os nomes dos rios e arroios guardam línguas que ninguém mais fala em casa.",
+   "autor": "Lucía Dozo",
+   "figura": "Blas Jaime e a língua chaná",
+   "veiculo": "Revista Ñ",
+   "url": "https://www.clarin.com/revista-n/adios-ultimo-hablante-chana-sobrevive-lengua-huella-parana_0_WIXmy0GOs7.html",
+   "lingua": "es",
+   "acesso_fonte": "parcial",
+   "area": [
+    "línguas",
+    "fotografia"
+   ],
+   "regiao": "América Latina",
+   "nota_acesso": "o site do Clarín libera um número limitado de textos"
+  },
+  {
+   "id": "n5-08",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "**Gabriel Zaid** reuniu poemas indígenas do norte do México em 35 línguas que ele mesmo diz não conhecer, fruto de décadas de busca em arquivos, museus e vídeos.",
+   "autor": "Fernando García Ramírez",
+   "figura": "Gabriel Zaid, poesia indígena do México",
+   "veiculo": "Letras Libres",
+   "url": "https://letraslibres.com/libros/la-poesia-sopla-donde-quiere/03/12/2026/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia",
+    "línguas"
+   ],
+   "regiao": "América Latina"
+  },
+  {
+   "id": "n5-09",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "o Duolingo lançou um curso de xangainês e esbarrou num problema: a língua de 10 milhões de falantes nunca teve grafia nem pronúncia padronizadas, e cada bairro acha que o sotaque do aplicativo é o errado.",
+   "autor": "—",
+   "figura": "Duolingo e o xangainês",
+   "veiculo": "The World of Chinese",
+   "url": "https://www.theworldofchinese.com/2026/12/duolingo-shanghainese-chinese-dialect-course/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "línguas"
+   ],
+   "regiao": "Ásia"
+  },
+  {
+   "id": "n5-10",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Podemos ver tudo, desde que não insistamos na verdade.",
+   "conferencia": "Brecha (Uruguai), 4/12/2026, edição 2141, lido inteiro. Trecho original: “Podemos verlo todo, a condición de no insistir con la verdad.” Acesso: aberto (sem a marca de assinantes do site).",
+   "resumo": "Nathan Fielder passou a morar na casa de Elizabeth Holmes 34 dias antes de a fundadora da Theranos ir para a cadeia. O resultado é *You Can See Everything*, que dirigiu com Lance Oppenheim, celebrado por expor o próprio truque. **María José Olivera Mazzini** desconfia do entusiasmo. A exibição do artifício, escreve, não basta: o filme deixa fora de quadro a máquina de dinheiro do Vale do Silício que fabricou Holmes, e trata com suspeita até a menção a um abuso sofrido por ela. Com Debord na epígrafe e o *Close-Up* de Kiarostami como contraponto, a crítica pergunta o que se vê quando só se vê imagem.",
+   "autor": "María José Olivera Mazzini",
+   "figura": "Nathan Fielder, Elizabeth Holmes, You Can See Everything",
+   "veiculo": "Brecha",
+   "url": "https://brecha.com.uy/el-sueno-de-argos/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema",
+    "crítica"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "Uruguai"
+  },
+  {
+   "id": "n5-11",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "O ritmo lento do romance se justifica pelo que ele revela: a banalidade do terror.",
+   "conferencia": "Africa Is a Country, 30/11/2026, resenha lida inteira. Trecho original: “The slow pace of the novel is justified by what it reveals: the banality of terror.” Acesso: aberto. En attendant Nadeau, nº 256, 5/12/2026, lido inteiro, aberto.",
+   "resumo": "Em *One Leg on Earth*, estreia de **’Pemi Aguda** (Norton, 2026), mulheres grávidas se jogam na lagoa de Lagos e uma jovem arquiteta vai trabalhar num condomínio de luxo erguido sobre o que foi demolido. **Esé Emmanuel** não poupa a protagonista, uma marionete da autora, nem os personagens feitos de massa mole. Mas elogia a recusa de traduzir o falar de Lagos para o leitor global e vê no livro a pergunta de quem pertence à cidade. Em Makoko, favela sobre a água com 300 mil moradores, as demolições continuam.",
+   "autor": "Esé Emmanuel",
+   "figura": "'Pemi Aguda, One Leg on Earth",
+   "veiculo": "Africa Is a Country",
+   "url": "https://africasacountry.com/2026/11/who-belongs-in-a-novel",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura",
+    "crítica"
+   ],
+   "regiao": "Áfricas",
+   "regiao_obs": "Nigéria"
+  },
+  {
+   "id": "n5-12",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "editora da Motifs, **Maya Ouabadi** passou dez dias no estande do Salão do Livro de Argel e voltou com uma pergunta: e se, em vez de discutir em que língua os argelinos leem, a gente discutisse que livros quer defender?",
+   "autor": "Maya Ouabadi",
+   "figura": "Salão do Livro de Argel",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/05/le-salon-international-du-livre-dalger/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "edição"
+   ],
+   "regiao": "Áfricas",
+   "regiao_obs": "Argélia; veículo francês"
+  },
+  {
+   "id": "n5-13",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "La Monte Young deixou o prédio. O prédio continua lá.",
+   "conferencia": "The Guardian, 7/12/2026, lido inteiro. Trecho original (frase final): “La Monte Young has left the building. The building remains.” Acesso: aberto.",
+   "resumo": "Num loft de Tribeca, desde 1993, um acorde de 32 ondas senoidais soa sem parar sob luz magenta: é a Dream House, que **La Monte Young**, morto no domingo aos 91 anos, construiu com a mulher, Marian Zazeela. **Brian Coney** conta suas visitas ao lugar, um dos quartos mais barulhentos e mais aconchegantes do mundo, onde basta inclinar a cabeça para o acorde se desfazer. Lembra que o drone do Velvet Underground veio do grupo de Young, que Brian Eno o chamava de pai de todos e que o título da obra tem 107 palavras. A discípula Jung Hee Choi mantém o acorde aceso.",
+   "autor": "Brian Coney",
+   "figura": "La Monte Young, Dream House",
+   "veiculo": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/07/la-monte-young-death-radical-artist-gave-music-a-divine-power",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música"
+   ],
+   "regiao": "América do Norte",
+   "regiao_obs": "veículo britânico"
+  },
+  {
+   "id": "n5-14",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Seu manejo lúdico, intelectual-gozoso, das divisões rítmicas.",
+   "conferencia": "Brecha, 4/12/2026, edição 2141, lido inteiro. Trecho original: “su manejo lúdico, intelectual-gozoso, de las divisiones rítmicas”. Acesso: aberto.",
+   "resumo": "Aos 77 anos, Djavan levou a Montevidéu o show *Djavanear*, que comemora os 50 anos do primeiro disco. O título vem de “Sina”, composta em 1981 para Caetano, que no dueto trocou “caetanear” por “djavanear”. Crítico de música brasileira no Uruguai, **Guilherme de Alencar Pinto** gasta metade do espaço destrinchando a prosódia de dois versos, o luar e a estrela, e se desculpa por isso. Depois volta ao show: voz afônica, plateia cantando tudo, poucos sambas.",
+   "autor": "Guilherme de Alencar Pinto",
+   "figura": "Djavan, Djavanear",
+   "veiculo": "Brecha",
+   "url": "https://brecha.com.uy/el-sol-y-el-don/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música"
+   ],
+   "regiao": "Brasil",
+   "regiao_obs": "veículo uruguaio"
+  },
+  {
+   "id": "n5-15",
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "O mito de Prometeu se inverte. Agora são os deuses que roubam o fogo dos homens.",
+   "conferencia": "Babelia, 4/12/2026, lido inteiro no navegador. Livro: Xavier Nueno, *La revuelta de los copistas. Cómo el conocimiento perdió el juicio* (Anagrama, 2026). Trecho original: “El mito de Prometeo queda invertido. Ahora los dioses son los que roban el fuego a los hombres.” Acesso: abriu inteiro, mas o El País tem cota; o texto seguinte do mesmo site (Wittgenstein) já veio bloqueado.",
+   "resumo": "No ensaio que ganhou o Prêmio Anagrama de 2026, **Xavier Nueno** conta como o saber guardado nas bibliotecas virou produto vendido por assinatura. A história começa com indexadores mal pagos e com o linguista americano George Zipf, que contava à mão, com a mulher e as filhas, quantas vezes cada palavra aparece num texto, passa pelas noventa estações de escaneamento do Google em Harvard, Michigan e Stanford, e chega às lombadas guilhotinadas para alimentar a inteligência artificial. O resenhista **Juan Arnau** acompanha a tese e vai além: abrir os catálogos dos modelos, como Nueno propõe, talvez não baste, porque nem eles entendem o que dizem.",
+   "autor": "Juan Arnau",
+   "figura": "Xavier Nueno, La revuelta de los copistas",
+   "veiculo": "Babelia",
+   "url": "https://elpais.com/babelia/2026-12-04/de-como-los-tecnocratas-robaron-el-conocimiento-custodiado-en-las-bibliotecas.html",
+   "lingua": "es",
+   "acesso_fonte": "parcial",
+   "area": [
+    "livros",
+    "IA",
+    "bibliotecas"
+   ],
+   "regiao": "Europa Ocidental",
+   "nota_acesso": "o El País libera alguns textos por mês",
+   "veiculo_complemento": "El País"
+  },
+  {
+   "id": "n5-16",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "É a filosofia certa para alimentar os sonhos dos bancários.",
+   "conferencia": "Le parole e le cose, Benvenuto, 1/12/2026, lido inteiro. Trecho original (fala de um amigo do autor): “È la filosofia giusta per nutrire i sogni degli impiegati di banca”. Acesso: aberto. Croce, 7/12/2026, lido inteiro, aberto.",
+   "resumo": "Há uma década Gilles Deleuze voltou à moda, e o psicanalista **Sergio Benvenuto**, nascido em 1948, tem a sensação de já ter visto o filme. Nos anos 1970, uma amiga ouviu dos colegas o conselho de virar rizoma e respondeu com outra pergunta: e como pago o aluguel? Benvenuto lê o deleuzismo como fantasia consoladora da classe média baixa, e acha que, numa democracia sitiada por Trump, Putin e Xi, a academia discute o sexo dos anjos. A frase da citação é de um amigo filósofo, depois de ler o *Anti-Édipo*.",
+   "autor": "Sergio Benvenuto",
+   "figura": "Deleuze",
+   "veiculo": "Le parole e le cose",
+   "url": "https://www.leparoleelecose.it/sopravvivere-a-deleuze/",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "filosofia"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n5-17",
+   "secao": "a-contrapelo",
+   "papel": "tambem",
+   "linha": "na resposta, **Mariano Croce** pergunta por que cobrar de Deleuze a utilidade prática que não se cobra de filósofo nenhum, e o defende como antídoto contra as identidades de direita e de esquerda.",
+   "autor": "Mariano Croce",
+   "figura": "Deleuze",
+   "veiculo": "Le parole e le cose",
+   "url": "https://www.leparoleelecose.it/benvenuto-deleuze/",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "filosofia"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n5-18",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Mas o que mais aparece, me parece, é o tema da herança.",
+   "conferencia": "Doppiozero, 4/12/2026, lido inteiro. Trecho original (fala de Pleuteri): “Ma ciò che più emerge mi sembra il tema dell’eredità.” Acesso: aberto. Frontline, “When books burned in Berlin and Kolkata”, lido inteiro no navegador sem login; o veículo é parcial (ver Acesso a conferir).",
+   "resumo": "Na Turim de 2026, quatro recém-formados encenam as peças curtas e venenosas de Thomas Bernhard sobre torturadores nazistas absolvidos na Alemanha democrática. É um dos espetáculos da mostra que **Diego Pleuteri**, 28 anos, dramaturgo e diretor artístico júnior do Teatro Stabile, montou com artistas de menos de 35. Em entrevista a **Massimo Marino**, ele conta que foi reprovado em escola de teatro, trabalhou como garçom e escreveu nas horas vagas. E observa que os novos autores italianos falam de crise ambiental e tecnologia, mas sobretudo do que as gerações anteriores deixaram, seja uma casa, seja o mundo.",
+   "autor": "Massimo Marino (entrevista)",
+   "figura": "Diego Pleuteri, nova dramaturgia italiana",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/diego-pleuteri-la-nuova-drammaturgia",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "teatro"
+   ],
+   "regiao": "Europa Ocidental",
+   "assinatura": "Diego Pleuteri, em conversa com Massimo Marino"
+  },
+  {
+   "id": "n5-19",
+   "secao": "a-contrapelo",
+   "papel": "tambem",
+   "linha": "em Calcutá, depois que militantes hindutva queimaram bancas de livros durante o Durga Puja, o ator **Soumitra Basu** encenou sozinho a fogueira nazista de 1933, com retratos de Hitler, Marx e Freud no palco, conta **Subhoranjan Dasgupta**.",
+   "autor": "Subhoranjan Dasgupta",
+   "figura": "Queima de livros em Calcutá, Soumitra Basu",
+   "veiculo": "Frontline",
+   "url": "https://frontline.thehindu.com/arts-and-culture/kolkata-book-burning-hindutva-resistance/article71765311.ece",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "teatro",
+    "livros"
+   ],
+   "regiao": "Ásia",
+   "regiao_obs": "Índia"
+  },
+  {
+   "id": "n5-20",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Nessa literatura, os pássaros falam, porque os humanos não podem.",
+   "conferencia": "Orient XXI, 4/12/2026, texto colado pela editora (a página pede verificação anti-robô ao navegador de Claude), lido inteiro. Trecho original (da autora): “Dans cette littérature, les oiseaux parlent, car les humains ne le peuvent pas.” Acesso: aberto (veículo sem paywall nem publicidade). Muhammed Hamdy, nascido nos EUA em 1984 e criado no Cairo; estreia mundial na Semana da Crítica de Veneza, 2024.",
+   "resumo": "No Cairo, jovens descobrem que brota menta no corpo, e o cheiro os denuncia; para disfarçá-lo, só fumando haxixe. *Parfumé à la menthe*, primeiro longa do diretor de fotografia **Muhammed Hamdy**, nasceu de um arquivo de sonhos: depois de 2011, ele pediu a ex-presos políticos que contassem não o que sofreram, mas o que sonhavam desde Tahrir. Os atores são amigos que conheceu na praça, um deles médico de verdade, e entre fumadas recitam Amal Dunqul, poeta da recusa a toda autoridade, redescoberto nas ruas da revolução. **Sarah Ahnou** lê o filme como poesia política, herdeira de uma tradição árabe que aprendeu a falar por figuras sob ditaduras. Passou por Veneza e Toronto e ainda procura distribuidor na França.",
+   "autor": "Sarah Ahnou",
+   "figura": "Muhammed Hamdy, Parfumé à la menthe",
+   "veiculo": "Orient XXI",
+   "url": "https://orientxxi.info/Parfume-a-la-menthe-Ombres-et-memoire-de-Tahrir",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema",
+    "poesia"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "regiao_obs": "Egito; veículo francês"
+  },
+  {
+   "id": "n5-21",
+   "secao": "para-ler-com-calma",
+   "papel": "principal",
+   "citacao": "O arquivo não é a última palavra.",
+   "conferencia": "Public Books, 3/12/2026, lido inteiro. Trecho original: “the archive is not the final word”. Acesso: aberto.",
+   "resumo": "Entre 1653 e 1808, mais de 63 mil pessoas sequestradas na África e no mundo do oceano Índico chegaram escravizadas ao Cabo, e essa história ainda some sob a do apartheid. A historiadora **Janette Yarwood** percorre o Iziko Slave Lodge, museu instalado no prédio onde a Companhia Holandesa das Índias Orientais alojava os cativos: um muro de lápides, umas com nome, outras só com os rótulos dos registros, e retratos de descendentes rebatizados com o mês em que desembarcaram. Na Cidade do Cabo ainda há muitos Februarie. Yarwood mostra como o museu lê os registros a contrapelo, perguntando o que eles calaram.",
+   "autor": "Janette Yarwood",
+   "figura": "Iziko Slave Lodge, escravidão no Cabo",
+   "veiculo": "Public Books",
+   "url": "https://www.publicbooks.org/at-the-slave-lodge-museum-rewriting-south-africas-past/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "história",
+    "museus"
+   ],
+   "regiao": "Áfricas",
+   "regiao_obs": "África do Sul; veículo dos EUA"
+  },
+  {
+   "id": "n5-22",
+   "secao": "estante-academica",
+   "papel": "principal",
+   "citacao": "Não acho que seja preciso expulsar os fantasmas; acho que é preciso entrar na roda deles em volta do fogo.",
+   "conferencia": "Charles Didier Noa, “Nomadismo y búsqueda de la verdad: de Bolaño a Sarr”, *Acta Poética* 47-2, jul.–dez. 2026, pp. 155–171, lido inteiro (PDF no visualizador da revista). A citação é de Musimbwa, personagem de Sarr, citada no artigo em francês: “Je ne pense pas qu’il faille chasser les fantômes ; je crois qu’il faut rejoindre leur ronde autour du feu” (Sarr 2021: 385); a tradução é nossa, do francês. Acesso: aberto. Título brasileiro do romance de Sarr citado de memória (Fósforo, 2023): conferir. Link aponta para a página do artigo; o enviado pela editora abre direto o texto (view/997/1520).",
+   "resumo": "Em *A mais recôndita memória dos homens* (2021), Mohamed Mbougar Sarr segue Roberto Bolaño: um jovem escritor senegalês sai atrás de um autor desaparecido, como os poetas de *Os detetives selvagens* atrás de Cesárea Tinajero. **Charles Didier Noa**, professor na Universidade de Gana, lê os dois romances lado a lado. Nos dois, o migrante não é vítima, é investigador. Mas em Bolaño a busca coletiva termina com a poeta morta; em Sarr, a busca solitária aprende a conviver com os mortos. Noa chama essa conversa sem centro de “estética da vizinhança”.",
+   "autor": "Charles Didier Noa",
+   "figura": "Bolaño e Mohamed Mbougar Sarr",
+   "veiculo": "Acta Poética",
+   "url": "https://revistas-filologicas.unam.mx/acta-poetica/index.php/ap/article/view/997",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura (artigo acadêmico)"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "autor camaronês, Gana; revista mexicana",
+   "veiculo_complemento": "UNAM"
+  }
+ ],
+ "lancamentos": [
+  {
+   "texto": "*Sobre os prazeres de viver em Gaza: relembrando um modo de vida agora destruído*, de Mohammed Omer (Autonomia Literária, trad. Gabriela Barizon), e *A menina que queimava livros em Gaza*, de Marcia Camargos, que estreia o selo jovem adulto da Cortez."
+  }
+ ],
+ "prazos": [
+  {
+   "nome": "BEPE Mestrado e Iniciação Científica",
+   "promotor": "FAPESP",
+   "publico": "estudantes de mestrado e IC",
+   "prazo": "2026-12-11",
+   "url": "https://fapesp.br/18417",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "XVIII Seleção Funarte Marc Ferrez de Fotografia",
+   "promotor": "Funarte",
+   "publico": "fotógrafos",
+   "prazo": "2026-12-18",
+   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-abertas/xviii-selecao-funarte-marc-ferrez-de-fotografia",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "IV Bolsa Funarte Solange Zúñiga, conservação fotográfica",
+   "promotor": "Funarte",
+   "publico": "conservadores",
+   "prazo": "2026-12-18",
+   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-abertas/iv-bolsa-funarte-de-estimulo-a-conservacao-fotografica-solange-zuniga",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "Painéis do VI Congresso da Associação de Brasilianistas na Europa (Varsóvia, setembro de 2027)",
+   "promotor": "ABRE",
+   "publico": "pesquisadores",
+   "prazo": "2026-12-20",
+   "url": "https://abre.eu/abre-vi/",
+   "rotulo_link": "edital",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Programa para pesquisadores da América do Sul",
+   "promotor": "FAPERJ",
+   "publico": "pesquisadores sul-americanos",
+   "prazo": "2026-12-21",
+   "url": "https://www.faperj.br/?id=1141.7.9",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "Pós-Doutorado Sênior (Edital 37/2026)",
+   "promotor": "FAPERJ",
+   "publico": "doutores",
+   "prazo": "2027-01-14",
+   "url": "https://www.faperj.br/?id=1167.7.4",
+   "rotulo_link": "edital",
+   "nova_na_semana": true
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Erich Fried.",
+   "texto": "O congolês **Fiston Mwanza Mujila**, autor de *Tram 83*, recebeu em Viena, em 15/11, o Prêmio Erich Fried, de 15 mil euros. É o primeiro escritor africano a ganhá-lo. *[Em inglês]*",
+   "url": "https://brittlepaper.com/2026/12/fiston-mwanza-mujila-receives-the-erich-fried-prize-at-a-ceremony-in-vienna-reflecting-on-the-songs-that-shaped-his-writing/",
+   "rotulo_link": "Brittle Paper"
+  },
+  {
+   "titulo": "Houellebecq suspenso.",
+   "texto": "A Flammarion suspendeu o próximo romance de **Michel Houellebecq**, previsto para o início de 2027, depois que o autor e Gérard Depardieu passaram a ser investigados por um suposto estupro coletivo no set de um filme, em 2018. *[Em inglês]*",
+   "url": "https://www.theguardian.com/books/2026/dec/04/french-author-michel-houellebecq-forthcoming-novel-suspended-rape-allegations",
+   "rotulo_link": "The Guardian"
+  },
+  {
+   "titulo": "Marrocos no Zayed.",
+   "texto": "Três dos catorze romances da lista longa do Prêmio Sheikh Zayed são marroquinos. Um deles, de **Chouaib Halifi**, investiga a incursão armada de março de 1973 no Médio Atlas. *[Em inglês]*",
+   "url": "https://arablit.org/2026/12/07/report-to-the-hoopoe-chouaib-halifi-goes-looking-for-march-1973/",
+   "rotulo_link": "ArabLit"
+  },
+  {
+   "titulo": "Febre em São Paulo.",
+   "texto": "A 37ª Bienal de São Paulo, de setembro de 2027 a janeiro de 2028, vai se chamar *Febre*. A curadoria é de Amanda Carneiro e Raphael Fonseca. *[Em espanhol]*",
+   "url": "https://rialta.org/fiebre-bienal-sao-paulo-anuncia-titulo-concepto/",
+   "rotulo_link": "Rialta"
+  },
+  {
+   "titulo": "Preço fixo na Hungria.",
+   "texto": "A Hungria quer revogar a lei do preço fixo do livro, em vigor desde 2024: os descontos voltariam a ser livres em 1º de março de 2027. Editores e livreiros apoiam; os independentes temem as grandes redes. *[Em inglês]*",
+   "url": "https://chytomo.com/en/hungary-moves-to-repeal-its-fixed-book-price-law/",
+   "rotulo_link": "Chytomo"
+  },
+  {
+   "titulo": "*NAZA* de graça.",
+   "texto": "*NAZA*, o documentário de Yuval Abraham e Rachel Szor sobre Gaza de que falamos no nº 3, agora pode ser visto de graça no mundo todo, pelo *Guardian*. *[Em inglês]*",
+   "url": "https://thefilmstage.com/naza-is-now-available-to-watch-globally-for-free/",
+   "rotulo_link": "The Film Stage"
+  },
+  {
+   "titulo": "Gaza para jovens.",
+   "texto": "Inspirada no relato de uma estudante que queimou a biblioteca da família para cozinhar durante o cerco, Marcia Camargos lança *A menina que queimava livros em Gaza*, que abre o selo jovem adulto da Cortez.",
+   "url": "https://www.publishnews.com.br/materias/2026/12/04/cortez-jovem-gaza/",
+   "rotulo_link": "PublishNews"
+  }
+ ],
+ "destaques_por_dia": {
+  "2026-12-09": [
+   "n5-t01",
+   "n5-t02",
+   "n5-t03"
+  ],
+  "2026-12-10": [
+   "n5-t04",
+   "n5-t10",
+   "n5-t09"
+  ],
+  "2026-12-11": [
+   "n5-t05",
+   "n5-t11",
+   "n5-t07"
+  ],
+  "2026-12-12": [
+   "n5-t14"
+  ],
+  "2026-12-13": [
+   "notas"
+  ],
+  "2026-12-14": [
+   "n5-t06",
+   "n5-t12"
+  ],
+  "2026-12-15": [
+   "n5-t13",
+   "n5-t08"
+  ]
+ },
+ "url_substack": ""
+}
