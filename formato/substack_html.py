@@ -45,6 +45,7 @@ def main(src, dst):
     V = {v['id']: v for v in E['verbetes']}
     out = ['<p style="text-align:center"><em>“Quem desconfia, fica sábio”</em></p>\n',
            '<p>' + md(E['abertura']) + '</p>\n',
+           *(['<p><strong>Editais e prazos.</strong> ' + md(E['chamada_editais']) + '</p>\n'] if E.get('chamada_editais') else []),
            '<p><em>Para quem lê com gosto: o Suplemento toda quarta, no seu e-mail. De graça.</em></p>\n',
            '<p>[BOTÃO DE INSCRIÇÃO AQUI]</p>\n']
     for s in E['secoes']:

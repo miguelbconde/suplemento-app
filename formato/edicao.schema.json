@@ -46,6 +46,10 @@
       "$ref": "#/$defs/texto",
       "description": "3 a 5 linhas, voz da redação."
     },
+    "chamada_editais": {
+      "$ref": "#/$defs/texto",
+      "description": "Chamada para o mural de editais, logo depois da abertura: até 2 linhas, destaca uma chamada e leva ao mural com um link [texto](https://suplemento.substack.com/p/editais-e-prazos). Desde o nº 6."
+    },
     "secoes": {
       "type": "array",
       "description": "Ordem em que as seções aparecem na edição.",

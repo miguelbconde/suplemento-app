@@ -13,6 +13,7 @@ Arquivos desta pasta:
 |---|---|
 | `numero`, `data`, `titulo`, `subtitulo`, `url_substack` | Identificação da edição. O título vai sem "Nº N ·". |
 | `abertura` | Texto da redação, de 3 a 5 linhas. |
+| `chamada_editais` | Opcional (desde o nº 6): até 2 linhas logo depois da abertura, destacando uma chamada e levando ao mural de editais com um link `[texto](https://suplemento.substack.com/p/editais-e-prazos)`. Sai no Substack como parágrafo "**Editais e prazos.** ..." e no app sob a abertura. |
 | `secoes` | As seções na ordem da edição, cada uma com `acesso`: `aberto` (aparece no Substack gratuito) ou `assinantes` (só no app). |
 | `topicos` | **1.1.** Os tópicos na ordem da edição (ver abaixo). |
 | `verbetes` | Um objeto por texto recomendado (ver abaixo). |

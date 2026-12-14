@@ -379,7 +379,8 @@
       topo(voltar[0], voltar[1]) +
       '<div class="capa-edicao"><span class="rubrica" style="color:var(--cinza)">Nº ' + ed.numero + ' · ' + esc(dataLonga(ed.data, false, true)) + '</span>' +
       '<h1>' + esc(ed.titulo) + '</h1><div class="fio-duplo"></div>' +
-      '<p class="abertura">' + md(ed.abertura) + '</p></div>' +
+      '<p class="abertura">' + md(ed.abertura) + '</p>' +
+      (ed.chamada_editais ? '<p class="chamada-editais"><span class="rubrica">Editais e prazos</span> ' + md(ed.chamada_editais) + '</p>' : '') + '</div>' +
       '<nav class="indice" aria-label="Seções da edição">' + chips + '</nav>' + blocos +
       '<footer class="colofao"><p class="lema">“Quem desconfia, fica sábio”</p>' +
       '<p>Riobaldo, em <em>Grande sertão: veredas</em>, de Guimarães Rosa (Nova Fronteira, 2006, p. 125).</p>' +

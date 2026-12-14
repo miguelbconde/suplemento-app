@@ -182,6 +182,9 @@ button { font: inherit; color: inherit; }
 .capa-edicao { padding: 6px 22px 0; display: flex; flex-direction: column; gap: 10px; }
 .capa-edicao h1 { margin: 0; font-size: 38px; line-height: 1.05; font-weight: 500; letter-spacing: -0.02em; font-variation-settings: 'opsz' 60; }
 .capa-edicao .abertura { margin: 6px 0 0; font-size: 18px; line-height: 1.6; }
+.capa-edicao .chamada-editais { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid currentColor; font-size: 16px; line-height: 1.5; }
+.capa-edicao .chamada-editais .rubrica { margin-right: 6px; }
+.capa-edicao .chamada-editais a { color: var(--rubrica); }
 .capa-edicao .abertura a, .bloco a { color: var(--rubrica); }
 .indice { position: sticky; top: 0; z-index: 2; margin-top: 22px; padding: 10px 22px; display: flex; gap: 8px; overflow-x: auto; border-top: 1px solid var(--fio); border-bottom: 1px solid var(--fio); background: var(--papel-2); scrollbar-width: none; }
 .indice::-webkit-scrollbar { display: none; }
