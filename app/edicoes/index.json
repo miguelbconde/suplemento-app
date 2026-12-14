@@ -1,6 +1,11 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-09",
+   "numero": 5,
+   "titulo": "Tipos de quem"
+  },
+  {
    "data": "2026-12-02",
    "numero": 4,
    "titulo": "Quem decide o que fica"

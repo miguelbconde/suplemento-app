@@ -3,8 +3,8 @@
  "numero": 5,
  "data": "2026-12-09",
  "titulo": "Tipos de quem",
- "subtitulo": "A conferência de Anne Carson, poemas de Gaza impressos em Gaza, a IA que prova o que ninguém entende e um museu que devolve nomes",
- "abertura": "Na conferência do Nobel, Anne Carson lê a *Ilíada* atrás de quem não tem nome: o lenhador, a fiandeira, o homem que vê uma cobra. Na mesma semana, um museu da Cidade do Cabo tenta devolver nomes a quem os registros de africanos escravizados chamaram de “menino forte” ou “velho”, e cinco jovens poetas de Gaza fazem da poesia um arquivo de cheiros, ruas e vozes de mãe. Do outro lado, a matemática ganhou uma prova da hipótese de Riemann que nenhum humano ainda entende. Esta edição fica do lado de quem quer saber quem.",
+ "subtitulo": "O discurso do Nobel de Anne Carson, poemas de Gaza impressos em Gaza, a IA que prova mas ninguém entende e um museu que tenta devolver nomes apagados",
+ "abertura": "Em seu discurso na cerimônia de entrega do Nobel de Literatura, Anne Carson lê a *Ilíada* atrás de quem não tem nome: o lenhador, a fiandeira, o homem que vê uma cobra. Na mesma semana, um museu da Cidade do Cabo tenta devolver nomes a quem os registros de pessoas escravizadas chamaram apenas de “menino forte” ou “velho”, e cinco jovens poetas de Gaza fazem da poesia um arquivo de cheiros, ruas e vozes de mãe. Do outro lado, a matemática ganhou uma prova da hipótese de Riemann que nenhum humano ainda entende. Esta edição fica do lado de quem quer saber quem.",
  "secoes": [
   {
    "id": "repare",
@@ -39,7 +39,7 @@
   },
   {
    "id": "lancamentos-e-prazos",
-   "nome": "Lançamentos e prazos",
+   "nome": "Editais, congressos e revistas",
    "acesso": "aberto"
   },
   {
@@ -52,7 +52,7 @@
   {
    "id": "n5-t01",
    "secao": "repare",
-   "titulo": "Gaza que se lê",
+   "titulo": "Sobre Gaza, impresso em Gaza",
    "verbetes": [
     "n5-01",
     "n5-02"
@@ -139,7 +139,7 @@
   {
    "id": "n5-t11",
    "secao": "a-contrapelo",
-   "titulo": "A herança em cena",
+   "titulo": "O nazismo no teatro de Bernhard",
    "verbetes": [
     "n5-18",
     "n5-19"
@@ -177,7 +177,7 @@
    "papel": "principal",
    "citacao": "O livro palestino sempre gozou de uma liberdade de movimento negada ao corpo palestino.",
    "conferencia": "ArabLit, texto de Alaa Alqaisi (o feed atribuía a mlynxqualey), 3/12/2026, lido inteiro. Trecho original: “The Palestinian book has historically enjoyed a freedom of movement denied to the Palestinian body.” Acesso: aberto, leitura direta. Quatro cinco um: apresentação e começo do trecho de *Sobre os prazeres de viver em Gaza: relembrando um modo de vida agora destruído* (Autonomia Literária, nov. 2026, trad. Gabriela Barizon); o resto não abriu sem login. Marca *[paywall]* por precaução (ver Pendências).",
-   "resumo": "Boa parte da literatura palestina moderna saiu de gráficas de Beirute, do Cairo ou de Damasco. *Há uma cidade*, poemas de cinco jovens que mal saíram da escola, nasceu em Gaza: é o primeiro livro que a editora Gaza Publications imprime dentro da Faixa, por insistência dos próprios poetas. Na página de créditos, abaixo do ano, os editores anotaram outra medida do tempo: o terceiro ano do genocídio israelense. A tradutora **Alaa Alqaisi**, também de Gaza, lê a antologia como arquivo do que não cabe em relatório nenhum: um almoço de sardinhas e pão dormido à beira-mar, a mãe que sabe onde estão as coisas perdidas, a criança que pergunta se acabou a farinha. Alqaisi desconfia das flores que brotam de túmulos e das promessas de renascimento, imagens herdadas que soam cedo demais num livro escrito por quem ainda chora seus mortos. E termina com um desejo que dá o que pensar: que esses poetas vivam o bastante para ter direito ao esquecimento.",
+   "resumo": "Boa parte da literatura palestina moderna saiu de gráficas de Beirute, do Cairo ou de Damasco. *Há uma cidade*, volume com poemas de cinco jovens que mal saíram da escola, nasceu em Gaza. É o primeiro livro que a editora Gaza Publications imprime dentro da Faixa, por insistência dos próprios poetas. Na página de créditos, abaixo do ano, os editores anotaram outra medida do tempo: o terceiro ano do genocídio israelense. A tradutora **Alaa Alqaisi**, também de Gaza, lê a antologia como arquivo da vida que não cabe em relatório nenhum, um almoço de sardinhas e pão dormido à beira-mar, a mãe que sabe onde estão as coisas perdidas, a criança que pergunta se acabou a farinha. Alqaisi desconfia das flores que brotam de túmulos e das promessas de renascimento, imagens herdadas que soam cedo demais num livro escrito por quem ainda chora seus mortos. E termina com um desejo que dá o que pensar: que esses poetas vivam o bastante para ter direito ao esquecimento.",
    "autor": "Alaa Alqaisi",
    "figura": "Há uma cidade, poetas de Gaza",
    "veiculo": "ArabLit",
@@ -193,13 +193,13 @@
    "id": "n5-02",
    "secao": "repare",
    "papel": "tambem",
-   "linha": "nascido em Rafah, o jornalista **Mohammed Omer** recusa os dois papéis reservados aos palestinos, terrorista ou vítima, e escreve sobre os prazeres cotidianos de Gaza; trecho do livro recém-lançado aqui.",
+   "linha": "nascido em Rafah, o jornalista **Mohammed Omer** recusa os dois papéis reservados aos palestinos, terrorista ou vítima. Em seu livro “Sobre os prazeres de viver em Gaza” (Autonomia Literária, tradução de Gabriela Barizon), recém-lançado aqui, Omer escreve sobre o que há de alegria em meio à, e apesar da, destruição.",
    "autor": "Mohammed Omer",
    "figura": "Sobre os prazeres de viver em Gaza",
    "veiculo": "Quatro cinco um",
    "url": "https://quatrocincoum.com.br/trechos/trechos/a-gaza-que-poucos-conhecem/",
    "lingua": "pt",
-   "acesso_fonte": "paywall",
+   "acesso_fonte": "aberto",
    "area": [
     "literatura"
    ],
@@ -210,9 +210,9 @@
    "id": "n5-03",
    "secao": "para-ler-ja",
    "papel": "principal",
-   "citacao": "Homero é mais interessante que seus heróis.",
-   "conferencia": "“Kinds of Who”, Nobel Prize lecture, nobelprize.org, publicada em 7/12/2026 (o vídeo da cerimônia completa está na mesma página), lida inteira. Trecho original: “But Homer is more interesting than his heroes.” Acesso: aberto. WLT, 7/12/2026, lido inteiro no navegador, sem bloqueio.",
-   "resumo": "A conferência do Nobel de **Anne Carson** começa e termina com uma litânia de expressões com “quem”. No meio, a *Ilíada*: o grego *tis*, “quem”, vira “quem quer que seja” quando se junta a um relativo, e um inimigo genérico é mais fácil de matar. Aquiles, que antes tinha trocado o troiano Licáon por um resgate, agora o mata como categoria. Mas Homero olha para outro lado. Nos símiles longos, a guerra se abre para gente sem nome, o lenhador que para ao meio-dia, a fiandeira que pesa a lã por um salário miserável. Gente necessária, que sustenta o mundo dos heróis. E há dois patos num mar parado da Islândia.",
+   "citacao": "*Tis*, quem?, é uma palavra fácil e franzina, fácil de contornar, fácil de empurrar para o lado, para ‘quem quer que seja’, ou para baixo, para ‘inimigo’.",
+   "conferencia": "“Kinds of Who”, Nobel Prize lecture, nobelprize.org, publicada em 7/12/2026 (o vídeo da cerimônia completa está na mesma página), lida inteira. Trecho original: “But Homer is more interesting than his heroes.” Acesso: aberto. WLT, 7/12/2026, lido inteiro no navegador, sem bloqueio. Na publicação, a editora trocou a citação pela atual (do começo da conferência); trecho original a registrar na próxima conferência.",
+   "resumo": "A conferência do Nobel de **Anne Carson** começa e termina com uma série de expressões da língua inglesa com “who”, “quem”. No meio, a *Ilíada*: o grego *tis*, “quem”, vira “quem quer que seja” quando se junta a um pronome relativo. Um inimigo genérico é mais fácil de matar. Aquiles trata o troiano Licaon como um “quem” ao poupá-lo da morte; depois o mata como categoria. Mas Homero olha para outro lado. Nos símiles longos, a guerra se abre para gente sem nome, o lenhador que para o trabalho ao meio-dia para comer seu doce almoço, a fiandeira que tece a lã por um salário miserável que lhe permita dar de comer aos filhos. Gente necessária, que sustenta o mundo dos heróis. E há dois patos num mar parado da Islândia.",
    "autor": "Anne Carson",
    "figura": "Conferência do Nobel, Ilíada",
    "veiculo": "Nobel Prize",
@@ -282,9 +282,9 @@
    "id": "n5-07",
    "secao": "para-ler-ja",
    "papel": "principal",
-   "citacao": "Rios, banhados e matas não são cenários, mas arquivos de memória.",
+   "citacao": "Rios, várzeas e matas não são cenários, mas arquivos de memória.",
    "conferencia": "Revista Ñ, Lucía Dozo, 4/12/2026, lido inteiro no navegador. Trecho original (fala de López Brach): “Los ríos, humedales y montes no son escenarios, sino archivos de memoria.” Acesso: abriu inteiro, mas o Clarín tem cota (como no nº 3). Letras Libres, Fernando García Ramírez, 3/12/2026, lido inteiro, aberto; o texto não informa editora e ano do livro de Zaid. The World of Chinese, 2/12/2026, sem autor no feed, lido inteiro; aberto (só o áudio é para assinantes).",
-   "resumo": "Blas Jaime morreu em setembro, aos 92 anos, em Paraná, à beira do rio. Era o último falante nativo do chaná, língua que aprendeu com a mãe, que por sua vez a recebeu de outras mulheres da família. **Lucía Dozo** volta a ele pelas fotos de **Sebastián López Brach**, que o retratou ao lado da filha Evangelina, hoje quem transmite a língua, e de um caderno de vocabulário escrito à mão. O poeta Mario Castells completa o mapa: no Delta do Paraná, os nomes dos rios e arroios guardam línguas que ninguém mais fala em casa.",
+   "resumo": "Blas Jaime morreu em setembro, aos 92 anos, à beira do rio Paraná. Era o último falante nativo do chaná, língua que aprendeu com a mãe, que por sua vez a recebeu de outras mulheres da família. **Lucía Dozo** volta a ele pelas fotos de **Sebastián López Brach**, que o retratou ao lado da filha Evangelina, hoje quem transmite a língua, e de um caderno de vocabulário escrito à mão. O poeta Mario Castells completa o mapa: no Delta do Paraná, os nomes dos rios e arroios guardam línguas que ninguém mais fala em casa.",
    "autor": "Lucía Dozo",
    "figura": "Blas Jaime e a língua chaná",
    "veiculo": "Revista Ñ",
@@ -452,9 +452,9 @@
    "id": "n5-16",
    "secao": "a-contrapelo",
    "papel": "principal",
-   "citacao": "É a filosofia certa para alimentar os sonhos dos bancários.",
-   "conferencia": "Le parole e le cose, Benvenuto, 1/12/2026, lido inteiro. Trecho original (fala de um amigo do autor): “È la filosofia giusta per nutrire i sogni degli impiegati di banca”. Acesso: aberto. Croce, 7/12/2026, lido inteiro, aberto.",
-   "resumo": "Há uma década Gilles Deleuze voltou à moda, e o psicanalista **Sergio Benvenuto**, nascido em 1948, tem a sensação de já ter visto o filme. Nos anos 1970, uma amiga ouviu dos colegas o conselho de virar rizoma e respondeu com outra pergunta: e como pago o aluguel? Benvenuto lê o deleuzismo como fantasia consoladora da classe média baixa, e acha que, numa democracia sitiada por Trump, Putin e Xi, a academia discute o sexo dos anjos. A frase da citação é de um amigo filósofo, depois de ler o *Anti-Édipo*.",
+   "citacao": "Façam rizoma.” “Sim, mas como eu pago o aluguel?",
+   "conferencia": "Le parole e le cose, Benvenuto, 1/12/2026, lido inteiro. Trecho original (fala de um amigo do autor): “È la filosofia giusta per nutrire i sogni degli impiegati di banca”. Acesso: aberto. Croce, 7/12/2026, lido inteiro, aberto. Na publicação, a editora trocou a citação pelo diálogo dos anos 1970 (colegas de uma amiga do autor e a resposta dela) e encurtou o resumo.",
+   "resumo": "Há uma década Gilles Deleuze voltou à moda, e o psicanalista **Sergio Benvenuto**, nascido em 1948, tem a sensação de já ter visto o filme. Benvenuto lê o deleuzianismo como fantasia consoladora da classe média baixa, e acha que, numa democracia sitiada por Trump, Putin e Xi, a academia discute o sexo dos anjos.",
    "autor": "Sergio Benvenuto",
    "figura": "Deleuze",
    "veiculo": "Le parole e le cose",
@@ -486,8 +486,8 @@
    "id": "n5-18",
    "secao": "a-contrapelo",
    "papel": "principal",
-   "citacao": "Mas o que mais aparece, me parece, é o tema da herança.",
-   "conferencia": "Doppiozero, 4/12/2026, lido inteiro. Trecho original (fala de Pleuteri): “Ma ciò che più emerge mi sembra il tema dell’eredità.” Acesso: aberto. Frontline, “When books burned in Berlin and Kolkata”, lido inteiro no navegador sem login; o veículo é parcial (ver Acesso a conferir).",
+   "citacao": "O que mais aparece é o tema da herança.",
+   "conferencia": "Doppiozero, 4/12/2026, lido inteiro. Trecho original (fala de Pleuteri): “Ma ciò che più emerge mi sembra il tema dell’eredità.” Acesso: aberto. Frontline, “When books burned in Berlin and Kolkata”, lido inteiro no navegador sem login; o veículo é parcial (ver Acesso a conferir). Na publicação, a citação foi encurtada (sem “Mas” e “me parece”).",
    "resumo": "Na Turim de 2026, quatro recém-formados encenam as peças curtas e venenosas de Thomas Bernhard sobre torturadores nazistas absolvidos na Alemanha democrática. É um dos espetáculos da mostra que **Diego Pleuteri**, 28 anos, dramaturgo e diretor artístico júnior do Teatro Stabile, montou com artistas de menos de 35. Em entrevista a **Massimo Marino**, ele conta que foi reprovado em escola de teatro, trabalhou como garçom e escreveu nas horas vagas. E observa que os novos autores italianos falam de crise ambiental e tecnologia, mas sobretudo do que as gerações anteriores deixaram, seja uma casa, seja o mundo.",
    "autor": "Massimo Marino (entrevista)",
    "figura": "Diego Pleuteri, nova dramaturgia italiana",
@@ -545,7 +545,7 @@
    "papel": "principal",
    "citacao": "O arquivo não é a última palavra.",
    "conferencia": "Public Books, 3/12/2026, lido inteiro. Trecho original: “the archive is not the final word”. Acesso: aberto.",
-   "resumo": "Entre 1653 e 1808, mais de 63 mil pessoas sequestradas na África e no mundo do oceano Índico chegaram escravizadas ao Cabo, e essa história ainda some sob a do apartheid. A historiadora **Janette Yarwood** percorre o Iziko Slave Lodge, museu instalado no prédio onde a Companhia Holandesa das Índias Orientais alojava os cativos: um muro de lápides, umas com nome, outras só com os rótulos dos registros, e retratos de descendentes rebatizados com o mês em que desembarcaram. Na Cidade do Cabo ainda há muitos Februarie. Yarwood mostra como o museu lê os registros a contrapelo, perguntando o que eles calaram.",
+   "resumo": "Entre 1653 e 1808, mais de 63 mil pessoas sequestradas na África e no mundo do oceano Índico chegaram escravizadas ao Cabo, e essa história ainda é ofuscada pela do apartheid. A historiadora **Janette Yarwood** percorre o Iziko Slave Lodge, museu instalado no prédio onde a Companhia Holandesa das Índias Orientais alojava os cativos: um muro de lápides, umas com nome, outras só com os rótulos dos registros, e retratos de descendentes rebatizados com o mês em que desembarcaram. Na Cidade do Cabo ainda há muitos Februarie. Yarwood mostra como o museu lê os registros a contrapelo, perguntando o que eles calaram.",
    "autor": "Janette Yarwood",
    "figura": "Iziko Slave Lodge, escravidão no Cabo",
    "veiculo": "Public Books",
@@ -580,11 +580,7 @@
    "veiculo_complemento": "UNAM"
   }
  ],
- "lancamentos": [
-  {
-   "texto": "*Sobre os prazeres de viver em Gaza: relembrando um modo de vida agora destruído*, de Mohammed Omer (Autonomia Literária, trad. Gabriela Barizon), e *A menina que queimava livros em Gaza*, de Marcia Camargos, que estreia o selo jovem adulto da Cortez."
-  }
- ],
+ "lancamentos": [],
  "prazos": [
   {
    "nome": "BEPE Mestrado e Iniciação Científica",
@@ -670,7 +666,7 @@
   },
   {
    "titulo": "*NAZA* de graça.",
-   "texto": "*NAZA*, o documentário de Yuval Abraham e Rachel Szor sobre Gaza de que falamos no nº 3, agora pode ser visto de graça no mundo todo, pelo *Guardian*. *[Em inglês]*",
+   "texto": "*NAZA*, o documentário de Yuval Abraham e Rachel Szor sobre Gaza, agora pode ser visto de graça no mundo todo. *[Em inglês]*",
    "url": "https://thefilmstage.com/naza-is-now-available-to-watch-globally-for-free/",
    "rotulo_link": "The Film Stage"
   },
@@ -712,5 +708,5 @@
    "n5-t08"
   ]
  },
- "url_substack": ""
+ "url_substack": "https://suplemento.substack.com/p/n-5-tipos-de-quem"
 }
