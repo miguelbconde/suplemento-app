@@ -1,0 +1,40 @@
+# Leva para o app (osuplemento.com.br) cada número que sai no Substack.
+# Procura o post novo, traz o rascunho do ramo nN para a main e grava o link do post.
+# O commit na main faz a Cloudflare publicar o site.
+name: Publicar do Substack
+
+on:
+  schedule:
+    # Quartas, de 6h a 13h40 (Brasília), a cada 20 minutos.
+    - cron: '0,20,40 9-16 * * 3'
+    # Nos outros dias, uma vez por dia, para pegar publicação fora de hora.
+    - cron: '17 14 * * 0,1,2,4,5,6'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar-do-substack
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema
+      - name: Publicar números novos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Robô do Suplemento"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python formato/publicar_do_substack.py
