@@ -3,9 +3,9 @@
  "numero": 6,
  "data": "2026-12-16",
  "titulo": "Jovens na tela, jovens na rua",
- "subtitulo": "Os protestos que o cinema francês não filmou e uma turma de escola em Pompeia, a imprensa anticolonial que mordia, um carnaval equatoriano sem idílio e as fitas clandestinas de Coltrane",
- "abertura": "Os secundaristas franceses foram às ruas, e o cinema do país, que passou o ano filmando adolescentes, não viu o movimento chegar. A exceção, para a *Cahiers du cinéma*, é *La Gradiva*, de Marine Atlan: uma turma de escola em viagem a Pompeia, onde as ruínas despertam desejos que os alunos não sabiam ter. A Antiguidade também guarda segredos num livro de 1919 que a Gallimard acaba de relançar: nele, Claude Cahun e Marcel Moore, companheiras de vida, celebram o próprio amor sob o disfarce de cenas gregas e romanas. Nan Goldin fez o caminho inverso: em *The Ballad of Sexual Dependency*, abriu a vida íntima dos amigos num diário fotográfico pioneiro no modo de tratar a intimidade como matéria de arte. Mais de quarenta anos depois, a exposição de si obedece a outra lógica, e é contra esse pano de fundo que a obra volta a ser vista.",
- "chamada_editais": "O Prince Claus Fund dá € 5 mil a cem artistas do Sul global e do Leste Europeu em início de carreira (até 11/01), e o Prêmio Francisco Ayala paga € 6 mil e publica uma novela curta inédita em espanhol, de autor de qualquer nacionalidade (até 31/01). Tudo no [mural de editais](https://suplemento.substack.com/p/editais-e-prazos).",
+ "subtitulo": "Os protestos que o cinema francês não imaginou, jornais com dentes afiados, o Equador da dolarização visto por quem não emigrou e as fitas clandestinas de Coltrane",
+ "abertura": "Os secundaristas franceses foram às ruas, e o cinema do país, que passou o ano filmando adolescentes, não viu o movimento chegar. A exceção, para a *Cahiers du cinéma*, é *La Gradiva*, de Marine Atlan: uma turma de escola em viagem a Pompeia, onde as ruínas despertam desejos que os alunos não sabiam ter. A Antiguidade também guarda segredos num livro de 1919 que a Gallimard acaba de relançar: nele, Claude Cahun e Marcel Moore, companheiras de vida, celebram o próprio amor sob o disfarce de cenas gregas e romanas. Nan Goldin fez o caminho inverso: em *The Ballad of Sexual Dependency*, abriu a vida íntima dos amigos num diário fotográfico pioneiro no modo de tratar a intimidade como matéria de arte. Mais de quarenta anos depois, a exposição de si virou estratégia comercial de influencers e empresas nas redes, e é contra esse pano de fundo que a obra é revista num ensaio digital de Naomi Fry.",
+ "chamada_editais": "O Prince Claus Fund oferece € 5 mil a cem artistas do Sul global e do Leste Europeu em início de carreira (até 11/01), e o Prêmio Francisco Ayala paga € 6 mil e publica uma novela curta inédita em espanhol, de autor de qualquer nacionalidade (até 31/01). Tudo no [mural de editais](https://suplemento.substack.com/p/editais-e-prazos).",
  "secoes": [
   {
    "id": "repare",
@@ -672,7 +672,7 @@
  ],
  "notas": [
   {
-   "titulo": "Raoni (c. 1930–2026).",
+   "titulo": "Raoni (c. 1932–2026).",
    "texto": "Morreu na segunda, 14, em Peixoto de Azevedo (MT), o líder mẽbêngôkre que fez da defesa da Amazônia o combate de uma vida. Este ano, suas *Memórias do cacique* (Companhia das Letras), narradas em mẽbêngôkre e traduzidas por uma equipe indígena coordenada pelo antropólogo Fernando Niemeyer, ganharam o Prêmio Biblioteca Nacional na categoria Histórias de Tradição Oral.",
    "url": "https://www.publishnews.com.br/materias/2026/12/15/livro-de-memorias-do-cacique-raoni/",
    "rotulo_link": "PublishNews"
@@ -757,5 +757,6 @@
    "n6-t14",
    "n6-t06"
   ]
- }
+ },
+ "url_substack": "https://suplemento.substack.com/p/n-6-jovens-na-tela-jovens-na-rua"
 }
