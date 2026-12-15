@@ -1,0 +1,757 @@
+{
+ "formato": "1.1",
+ "numero": 6,
+ "data": "2026-12-16",
+ "titulo": "Entre a máscara e o desvelamento",
+ "subtitulo": "Os adolescentes que o cinema francês não viu chegar, um amor de 1919 disfarçado de Antiguidade, Nan Goldin quarenta anos depois e as fitas clandestinas de Coltrane",
+ "abertura": "Os secundaristas franceses foram às ruas, e o cinema do país, que passou o ano filmando adolescentes, não viu o movimento chegar. A exceção, para a *Cahiers du cinéma*, é *La Gradiva*, de Marine Atlan: uma turma de escola em viagem a Pompeia, onde as ruínas despertam desejos que os alunos não sabiam ter. A Antiguidade também guarda segredos num livro de 1919 que a Gallimard acaba de relançar: nele, Claude Cahun e Marcel Moore, companheiras de vida, celebram o próprio amor sob o disfarce de cenas gregas e romanas. Nan Goldin fez o caminho inverso: em *The Ballad of Sexual Dependency*, abriu a vida íntima dos amigos num diário fotográfico pioneiro no modo de tratar a intimidade como matéria de arte. Mais de quarenta anos depois, a exposição de si obedece a outra lógica, e é contra esse pano de fundo que a obra volta a ser vista.",
+ "chamada_editais": "O Prince Claus Fund dá € 5 mil a cem artistas do Sul global e do Leste Europeu em início de carreira (até 11/01), e o Prêmio Francisco Ayala paga € 6 mil e publica uma novela curta inédita em espanhol, de autor de qualquer nacionalidade (até 31/01). Tudo no [mural de editais](https://suplemento.substack.com/p/editais-e-prazos).",
+ "secoes": [
+  {
+   "id": "repare",
+   "nome": "Repare",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-ja",
+   "nome": "Para ler já",
+   "acesso": "aberto"
+  },
+  {
+   "id": "livros",
+   "nome": "Livros",
+   "acesso": "aberto"
+  },
+  {
+   "id": "a-contrapelo",
+   "nome": "A contrapelo",
+   "acesso": "aberto",
+   "linha_do_fio": "Buscar mal, sonhar com a direita, ler a pintura pela revolução."
+  },
+  {
+   "id": "para-ler-com-calma",
+   "nome": "Para ler com calma",
+   "acesso": "aberto"
+  },
+  {
+   "id": "estante-academica",
+   "nome": "Da estante acadêmica",
+   "acesso": "aberto"
+  },
+  {
+   "id": "lancamentos-e-prazos",
+   "nome": "Prazos",
+   "acesso": "aberto"
+  },
+  {
+   "id": "notas",
+   "nome": "Notas da semana",
+   "acesso": "aberto"
+  }
+ ],
+ "topicos": [
+  {
+   "id": "n6-t01",
+   "secao": "repare",
+   "titulo": "Intimidade à vista",
+   "verbetes": [
+    "n6-01",
+    "n6-02"
+   ]
+  },
+  {
+   "id": "n6-t02",
+   "secao": "para-ler-ja",
+   "titulo": "Jovens na tela, jovens na rua",
+   "verbetes": [
+    "n6-03",
+    "n6-04"
+   ]
+  },
+  {
+   "id": "n6-t03",
+   "secao": "para-ler-ja",
+   "titulo": "Flores do cárcere",
+   "verbetes": [
+    "n6-05"
+   ]
+  },
+  {
+   "id": "n6-t04",
+   "secao": "para-ler-ja",
+   "titulo": "Jazz para o além",
+   "verbetes": [
+    "n6-06",
+    "n6-07"
+   ]
+  },
+  {
+   "id": "n6-t05",
+   "secao": "para-ler-ja",
+   "titulo": "Rilke, cem anos",
+   "verbetes": [
+    "n6-08",
+    "n6-09"
+   ]
+  },
+  {
+   "id": "n6-t06",
+   "secao": "para-ler-ja",
+   "titulo": "Autoria no streaming",
+   "verbetes": [
+    "n6-10",
+    "n6-11"
+   ]
+  },
+  {
+   "id": "n6-t07",
+   "secao": "para-ler-ja",
+   "titulo": "Outras histórias do Brasil",
+   "verbetes": [
+    "n6-12",
+    "n6-13"
+   ]
+  },
+  {
+   "id": "n6-t08",
+   "secao": "para-ler-ja",
+   "titulo": "Kieślowski reescrito",
+   "verbetes": [
+    "n6-14"
+   ]
+  },
+  {
+   "id": "n6-t09",
+   "secao": "livros",
+   "titulo": "Bachmann por inteiro",
+   "verbetes": [
+    "n6-15"
+   ]
+  },
+  {
+   "id": "n6-t10",
+   "secao": "livros",
+   "titulo": "Máquinas celibatárias",
+   "verbetes": [
+    "n6-16"
+   ]
+  },
+  {
+   "id": "n6-t11",
+   "secao": "a-contrapelo",
+   "titulo": "Procurar com olhar bicha",
+   "verbetes": [
+    "n6-17"
+   ]
+  },
+  {
+   "id": "n6-t12",
+   "secao": "a-contrapelo",
+   "titulo": "A máquina de sonhos da direita",
+   "verbetes": [
+    "n6-18"
+   ]
+  },
+  {
+   "id": "n6-t13",
+   "secao": "a-contrapelo",
+   "titulo": "O 18 Brumário da arte",
+   "verbetes": [
+    "n6-19"
+   ]
+  },
+  {
+   "id": "n6-t14",
+   "secao": "para-ler-com-calma",
+   "titulo": "A fotografia que ia e voltava",
+   "verbetes": [
+    "n6-20"
+   ]
+  },
+  {
+   "id": "n6-t15",
+   "secao": "estante-academica",
+   "titulo": "Edimilson, o poema que responde",
+   "verbetes": [
+    "n6-21",
+    "n6-22"
+   ]
+  }
+ ],
+ "verbetes": [
+  {
+   "id": "n6-01",
+   "secao": "repare",
+   "papel": "principal",
+   "citacao": "Estamos o tempo todo entre a máscara e o desvelamento.",
+   "conferencia": "Odile Hunoult, En attendant Nadeau, 08/12/2026, lido inteiro (texto colado pela editora). Trecho original: “on est bien sans cesse entre masque et dévoilement”. Livro: Vues et visions, Gallimard, 128 p., reprodução da edição de 1919 (Crès). Acesso: aberto.",
+   "resumo": "Expor a vida íntima e, no mesmo gesto, guardá-la. Em 1919, Lucy Schwob e Suzanne Malherbe, companheiras de vida, publicaram um livro a dois com os nomes que tinham inventado para si: **Claude Cahun** escreveu as prosas, **Marcel Moore** fez os desenhos. *Vues et visions* volta pela Gallimard, e **Odile Hunoult** mostra como ele se arma em 25 páginas duplas: à esquerda, uma vista da baía de Le Croisic, no litoral bretão; à direita, uma visão da Antiguidade. A Antiguidade é o biombo. Atrás dele, um banquete romano celebra o casamento de dois homens, e o último desenho mostra a estátua de dois rapazes sobre um túmulo, com uma inscrição meio apagada, “MO… KL…”, em que Hunoult arrisca ler Moore e Claude. O que o biombo esconde, diz ela, não é tragédia: é alegria. E num rosto andrógino dos desenhos já aparece a Cahun dos autorretratos que, nos anos 1930, a aproximariam dos surrealistas.",
+   "autor": "Odile Hunoult",
+   "figura": "Claude Cahun e Marcel Moore, Vues et visions",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/08/jeu-de-claude-cahun-et-marcel-moore/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "fotografia",
+    "literatura"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-02",
+   "secao": "repare",
+   "papel": "tambem",
+   "linha": "**Naomi Fry** revê *The Ballad of Sexual Dependency*, de **Nan Goldin**, segue a herança dela na moda e nas redes e pergunta o que sobra de uma estética descolada de suas origens.",
+   "conferencia": "Naomi Fry, série Touchstones, lido inteiro pela extensão do Chrome (relido em 15/12). A pergunta está no texto: “what happens once an aesthetic is detached from its origins and goes out into the world?”. Acesso: abriu na aba anônima da editora; a New Yorker tem cota.",
+   "autor": "Naomi Fry",
+   "figura": "Nan Goldin, The Ballad of Sexual Dependency",
+   "veiculo": "The New Yorker",
+   "url": "https://www.newyorker.com/culture/touchstones/nan-goldins-ballad-of-sexual-dependency",
+   "lingua": "en",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "fotografia"
+   ],
+   "regiao": "América do Norte"
+  },
+  {
+   "id": "n6-03",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Os adolescentes raramente são levados a sério como sujeitos políticos.",
+   "conferencia": "Élie Raufaste, Cahiers du cinéma, 11/12/2026 (nº 837), lido inteiro pela extensão do Chrome. Trecho original: “les adolescents sont rarement pris au sérieux comme sujets politiques”. Acesso: aberto, conferido pela editora em aba anônima.",
+   "resumo": "Os secundaristas franceses foram às ruas, e o cinema do país, que passou o ano cheio de adolescentes, não viu o movimento chegar. **Élie Raufaste** parte de uma observação do editor Marcos Uzal e revisa a safra: jovens militantes que só provocam sorriso, “jovens velhos” sem nada de real, marionetes em que se projetam histórias antigas, de Jarmusch ao espanhol Jaime Rosales. A exceção é *La Gradiva*, de **Marine Atlan**, que devolve a uma turma de escola sua força de caixa de ressonância política, mas ainda escuta os alunos com distância de etnógrafo. No tempo de Truffaut, o cinema infantilizava os jovens; hoje, diz Raufaste, os envelhece.",
+   "autor": "Élie Raufaste",
+   "figura": "La Gradiva, jovens no cinema francês",
+   "veiculo": "Cahiers du cinéma",
+   "url": "https://cahiersducinema.com/fr-fr/article/actualites/vous-navez-rien-contre-la-jeunesse-2",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-04",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "*La Gradiva* ficou em quarto lugar na lista de melhores do ano da *Sight and Sound*, e **Sophia Satchell-Baeza** conta a viagem da turma a Pompeia, a novela de Wilhelm Jensen que deu título ao filme e fascinou Freud e os surrealistas, e um final em que o determinismo social cai como cinza de vulcão.",
+   "conferencia": "Sophia Satchell-Baeza, Sight and Sound, 09/12/2026, lida inteira pela extensão do Chrome. O 4º lugar está na lista publicada em 2/12. Acesso: aberto.",
+   "autor": "Sophia Satchell-Baeza",
+   "figura": "La Gradiva, de Marine Atlan",
+   "veiculo": "Sight and Sound",
+   "url": "https://www.bfi.org.uk/sight-and-sound/reviews/la-gradiva-marine-atlans-rich-debut-traces-adolescent-search-identity-with-compassion",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-05",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Luxemburgo não resolve essa contradição: mora nela.",
+   "conferencia": "Federica Pedace, Le parole e le cose, 10/12/2026, lido inteiro (texto colado pela editora). Trecho original: “Luxemburg non scioglie questa contraddizione, la abita.” Acesso: aberto.",
+   "resumo": "O herbário de **Rosa Luxemburgo** passou quase noventa anos perdido e reapareceu em 2009 num arquivo de Varsóvia por um acaso macabro: buscava-se ali material para identificar um corpo sem cabeça que um legista de Berlim suspeitava ser o dela. São 18 cadernos e uns 400 exemplares, muitos colhidos em pátios de prisão durante a Primeira Guerra. Nas cartas do cárcere, editadas agora na Itália (*Un ardente desiderio di primavera*), **Federica Pedace** encontra uma revolucionária que se dizia mais próxima dos chapins que dos “camaradas” e que via na natureza beleza e crueldade, sem idílio. Só que herbário é também saber que arranca e imobiliza.",
+   "autor": "Federica Pedace",
+   "figura": "Rosa Luxemburgo, herbário",
+   "veiculo": "Le parole e le cose",
+   "url": "https://www.leparoleelecose.it/lerbario-ritrovato-di-rosa-luxemburg/",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "história",
+    "política das ideias"
+   ],
+   "regiao": "Europa Ocidental",
+   "regiao_obs": "veículo italiano; Rosa Luxemburgo, polonesa"
+  },
+  {
+   "id": "n6-06",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Ele não estava libertando o jazz, mas a si mesmo.",
+   "conferencia": "Richard Brody, The New Yorker, 09/12/2026, lido inteiro pela extensão do Chrome. Trecho original: “He was freeing not jazz but himself.” Acesso: abriu na aba anônima da editora; a New Yorker tem cota.",
+   "resumo": "No centenário de **John Coltrane**, a Impulse! lança *The Tiberi Tapes*, garimpadas em 26 horas que o músico Frank Tiberi gravou às escondidas em clubes de Nova York e da Filadélfia entre 1960 e 1964, com a banda fazendo vista grossa. O som é abafado; a música, bem mais arriscada que a dos estúdios. **Richard Brody** ouve ali a guinada de um artista que trocou o aplauso por uma busca espiritual: frases em transe, notas rasgadas até virar puro som, um “Resolution” muito mais selvagem que o de *A Love Supreme*. “Free jazz” lhe parece rótulo apressado. Brody prefere outra comparação: o São Francisco de Rossellini, disposto a parecer absurdo.",
+   "autor": "Richard Brody",
+   "figura": "John Coltrane, The Tiberi Tapes",
+   "veiculo": "The New Yorker",
+   "url": "https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey",
+   "lingua": "en",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "música"
+   ],
+   "regiao": "América do Norte"
+  },
+  {
+   "id": "n6-07",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "do Caribe, **Rodolf Étienne** lembra que **Sun Ra** dizia vir de Saturno e aproxima a Arkestra do estúdio do jamaicano Lee “Scratch” Perry.",
+   "conferencia": "Rodolf Étienne, Madinin'Art, 13/12/2026, lido inteiro (texto colado pela editora). Acesso: aberto.",
+   "autor": "Rodolf Étienne",
+   "figura": "Sun Ra",
+   "veiculo": "Madinin’Art",
+   "url": "https://www.madinin-art.net/sun-ra-le-jazz-qui-venait-de-saturne/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música"
+   ],
+   "regiao": "Caribe"
+  },
+  {
+   "id": "n6-08",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Há uma bênção divina/ no esquecimento",
+   "conferencia": "Ana Hatherly, Rilkeana, poemas e trecho do prefácio de Serena Cacchioli, Le parole e le cose, 13/12/2026, lido inteiro (texto colado pela editora). A citação é do poema “Os apressados”, no original português publicado na página. “Plagiotropia” aparece na nota de Vincenzo Frungillo, que a atribui à introdução de Cacchioli; a menção a Haroldo de Campos é nossa. Acesso: aberto.",
+   "resumo": "A portuguesa **Ana Hatherly** (1929–2015), poeta, artista visual e estudiosa do barroco, ouviu as *Elegias de Duíno* no rádio, adolescente, nos anos 1950, e chegou a musicar algumas. Décadas depois escreveu *Rilkeana*: cada poema leva como título um verso de Rilke em alemão, começa por traduzi-lo e segue em improviso. A tradutora italiana, **Serena Cacchioli**, chama o método de “plagiotropia”, o nome que Haroldo de Campos deu à tradução que não anda em linha reta. A revista publica quatro poemas em italiano, três deles também no original português, e um trecho do prefácio. Às vésperas do centenário da morte de Rilke (29/12), uma maneira de lê-lo sem incenso.",
+   "autor": "Ana Hatherly",
+   "figura": "Rilkeana, Rilke",
+   "veiculo": "Le parole e le cose",
+   "url": "https://www.leparoleelecose.it/rilkeana/",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia",
+    "tradução"
+   ],
+   "regiao": "Europa (margens)",
+   "regiao_obs": "poeta portuguesa; veículo italiano",
+   "assinatura": "Ana Hatherly"
+  },
+  {
+   "id": "n6-09",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "o Rilke menos solene: **Sandra Richter** conta as sessões espíritas em Duino que o mandaram a Toledo atrás de uma Mulher Desconhecida. Ela não apareceu; ficaram El Greco, as cabras de Ronda e o começo da Sexta Elegia.",
+   "conferencia": "Sandra Richter, trecho da biografia de 2025 traduzido por Alexander Wells, The Public Domain Review, 09/12/2026, lido inteiro (texto colado pela editora). Acesso: aberto.",
+   "autor": "Sandra Richter",
+   "figura": "Rilke na Espanha",
+   "veiculo": "The Public Domain Review",
+   "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-10",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "No fim, é capitalismo cultural.",
+   "conferencia": "Juan Manuel Mannarino, Revista Ñ (Clarín), 10/12/2026 (data confirmada pela editora), lido inteiro (texto colado pela editora). A citação é de Simón Mesa Soto, citado no texto: “Al final, es capitalismo cultural.” Acesso: abriu na aba anônima; o Clarín tem cota.",
+   "resumo": "Enquanto os fundos públicos minguam (o INCAA argentino é o caso extremo), o cinema de autor latino-americano foi buscar abrigo nas plataformas. **Juan Manuel Mannarino** monta o mapa e encontra parentescos: escritores e revisoras deslocados em *Corina* (Prime) e *Un poeta* (HBO Max), o sagrado e o fantástico em *La Virgen de la Tosquera* e *Magic Farm*, infâncias à beira do horror em *La misteriosa mirada del flamenco* e *Moscas* (MUBI). Os brasileiros estão lá: *Marinero de las montañas*, de Karim Aïnouz, e *O agente secreto*, de Kleber Mendonça Filho. O tom comum é o humor seco, sem final feliz. A frase de cima é do colombiano **Simón Mesa Soto**, sobre o preço dessa liberdade.",
+   "autor": "Juan Manuel Mannarino",
+   "figura": "cinema de autor latino-americano nas plataformas",
+   "veiculo": "Revista Ñ",
+   "veiculo_complemento": "Clarín",
+   "url": "https://www.clarin.com/revista-n/cine-latinoamericano-autor-plataformas-libertad-creativa-desafios-industria_0_18KVLpy9RO.html",
+   "lingua": "es",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "América Latina",
+   "assinatura": "Simón Mesa Soto, citado por Juan Manuel Mannarino"
+  },
+  {
+   "id": "n6-11",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "no contraponto comercial, **Carol Durão**, de *Os 12 signos de Valentina* (Netflix), defende a comédia popular e lembra que as mulheres não chegam a 20% da direção.",
+   "conferencia": "Entrevista à Marie Claire, dezembro de 2026, lida inteira pela extensão do Chrome. O dado dos 20% é da Ancine, citado por ela. Acesso: aberto, conferido pela editora em aba anônima.",
+   "autor": "—",
+   "figura": "Carol Durão",
+   "veiculo": "Marie Claire",
+   "url": "https://revistamarieclaire.globo.com/cultura/noticia/2026/12/carol-durao-a-diretora-que-tem-conquistado-os-millenials-ao-apostar-em-humor-cronicamente-online.ghtml",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n6-12",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Não se trata de explicar a revolta, mas de reabrir seu direito à imaginação.",
+   "conferencia": "Pedro Christoff, Carbono (revista estudantil da UFRGS), 11/12/2026, lido inteiro pela extensão do Chrome; citação literal. Acesso: aberto.",
+   "resumo": "**Antônio Pitanga** levou três décadas para fazer *Malês*, que dirigiu aos 86 anos: o levante de 1835 em Salvador, planejado por africanos muçulmanos alfabetizados em árabe e esmagado em poucas horas. **Pedro Christoff** lê o filme a partir do lugar onde foi rodado: o Recôncavo não é cenário, é escolha de método, e a luta pelo corpo e pelo território antecipa o que hoje se chama racismo ambiental. Não é resenha de elogio. Christoff aponta a cena da mesquita, esvaziada pelos cortes, e a Sabina de Camila Pitanga, que some no meio do filme e só volta para delatar.",
+   "autor": "Pedro Christoff",
+   "figura": "Malês, de Antônio Pitanga",
+   "veiculo": "Carbono",
+   "veiculo_complemento": "UFRGS",
+   "url": "https://www.ufrgs.br/carbono/2026/12/11/o-levante-que-nao-se-deixa-arquivar/",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema",
+    "história"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n6-13",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "outro projeto que a ditadura interrompeu: **Catherine Murphy** fala de *Lendo o mundo*, sobre as 40 horas de **Paulo Freire** em Angicos, agora na Netflix.",
+   "conferencia": "Entrevista de Siddarth Muralidharan, Frontline, 09/12/2026, lida inteira (texto colado pela editora). Acesso: aberto, conferido pela editora em aba anônima.",
+   "autor": "Siddarth Muralidharan",
+   "figura": "Paulo Freire, Lendo o mundo",
+   "veiculo": "Frontline",
+   "url": "https://frontline.thehindu.com/arts-and-culture/cinema/paulo-freire-literacy-democracy-documentary-interview/article71794758.ece",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema",
+    "educação"
+   ],
+   "regiao": "Ásia",
+   "regiao_obs": "veículo indiano; tema brasileiro"
+  },
+  {
+   "id": "n6-14",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Farhadi se demora na imitação do modelo, e a primeira parte do filme sente o peso.",
+   "conferencia": "Luca Ragazzo, Doppiozero, 10/12/2026, lido inteiro (texto colado pela editora). Trecho original: “Farhadi indugia sull’imitazione del suo modello di partenza e la prima parte del film ne risente.” Acesso: aberto.",
+   "resumo": "O produtor polonês Maciej Musiał anda convidando diretores de fora a reescrever o *Decálogo* de Kieślowski. **Asghar Farhadi** partiu do sexto episódio, o do rapaz que espia a vizinha, e fez de *Storie parallele* a história de uma escritora em crise que, de luneta, observa os técnicos de ruído do estúdio em frente e os transforma em personagens, até que um imigrante sem-teto entra na vida deles. **Luca Ragazzo** acha a primeira parte presa à imitação e o imigrante, a melhor ideia do filme, só esboçado. A comparação que importa vem no fim: Lee Chang-dong, no mesmo projeto, cita quase nada do modelo e entende melhor sua lição política, num filme da Netflix.",
+   "autor": "Luca Ragazzo",
+   "figura": "Asghar Farhadi, Storie parallele",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/riscrivere-kieslowski-le-storie-parallele-di-farhadi",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-15",
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "Nenhum mundo novo sem uma língua nova.",
+   "conferencia": "Alex Tan, The Baffler, 10/12/2026, lido inteiro (texto colado pela editora). Citação de Bachmann reproduzida no texto: “No new world without a new language.” Livro: The Complete Stories, New Directions, 2026. Acesso: aberto.",
+   "resumo": "No centenário de nascimento de **Ingeborg Bachmann** (1926–1973), os contos completos saem num só volume em inglês (*The Complete Stories*, New Directions, tradução de Philip Boehm e Tess Lewis), alguns pela primeira vez. **Alex Tan** quer tirar a austríaca da sombra da lenda trágica, a da morte por queimaduras depois de adormecer com um cigarro aceso, para ler a escritora. Essa Bachmann viu o fascismo sobreviver à guerra dentro da relação entre homem e mulher. Preferiu Wittgenstein a Heidegger e, contra o silêncio de Celan, apostou numa outra língua que arde sob esta. Tan a põe ao lado de Rachel Cusk e Ottessa Moshfegh e conclui que ela fez tudo antes, e melhor.",
+   "autor": "Alex Tan",
+   "figura": "Ingeborg Bachmann, The Complete Stories",
+   "veiculo": "The Baffler",
+   "url": "https://thebaffler.com/latest/seeing-into-hell-tan",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "América do Norte",
+   "assinatura": "Ingeborg Bachmann, citada por Alex Tan"
+  },
+  {
+   "id": "n6-16",
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "Só o primeiro, com sua enorme maquinaria, soube ter humor.",
+   "conferencia": "Jérôme Duwa, En attendant Nadeau, 08/12/2026, lido inteiro (texto colado pela editora). Trecho original: “seul le premier, avec son énorme machinerie, a su faire preuve d’humour.” Livro: Machines célibataires. La fabrique du posthumain, Macula, 2026. Acesso: aberto.",
+   "resumo": "Em 1954, três anos depois de sair do grupo surrealista, o escritor católico Michel Carrouges chamou de “máquinas celibatárias” o *Grande vidro* de Duchamp e seus parentes em Kafka, Roussel e Jarry. O historiador da arte **Arnauld Pierre** tira o conceito do esquecimento (o livro de Carrouges não é reeditado desde 1976) e o persegue do simbolismo à cultura pop: manequins e autômatos, a mulher-máquina da publicidade, os carros batidos que Ballard expôs em 1970, *Tetsuo*, *Titane*, *Ghost in the Shell*, em 280 imagens. **Jérôme Duwa** admira a erudição e fecha com um aviso aos profetas do pós-humano: comparados ao pai da noiva, Duchamp, falta-lhes humor.",
+   "autor": "Jérôme Duwa",
+   "figura": "Arnauld Pierre, Machines célibataires",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/08/avant-garde-posthumaniste-arnauld-pierre/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "artes visuais"
+   ],
+   "regiao": "Europa Ocidental"
+  },
+  {
+   "id": "n6-17",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Passamos vários anos procurando errado.",
+   "conferencia": "Valeria Urán Sierra, Revista Anfibia, 13/12/2026, lida inteira (texto colado pela editora). A frase é de María Camila Agudelo, da UBPD: “Llevábamos varios años buscando mal.” Acesso: aberto.",
+   "resumo": "Em abril de 1997, homens armados levaram um adolescente de uma rua de Medellín. A família e o Estado colombiano o procuraram por quase trinta anos pelo nome de registro, Laura Carolina. Só quando a prima deu à unidade oficial de busca o nome que ele escolhera, **Brayan Ernesto**, uma foto e a lembrança da faixa com que apertava o peito, os peritos o encontraram: morto a facadas em Bogotá em 1998, enterrado numa cova registrada como feminina. **Valeria Urán Sierra** reconstitui o caso e o método que nasceu dele, buscar com “olhar bicha”. A frase de cima é de uma funcionária da própria unidade, que agora perde verba.",
+   "autor": "Valeria Urán Sierra",
+   "figura": "Brayan Ernesto, busca de desaparecidos LGBTIQ+",
+   "veiculo": "Revista Anfibia",
+   "url": "https://www.revistaanfibia.com/buscar-a-los-desaparecidos-con-ojo-marica/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "crônica",
+    "direitos humanos"
+   ],
+   "regiao": "América Latina",
+   "assinatura": "María Camila Agudelo, citada por Valeria Urán Sierra"
+  },
+  {
+   "id": "n6-18",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Esses trabalhadores não querem ver o mundo arder nem têm sede de sangue.",
+   "conferencia": "Rodrigo D. E. Campos, Dissent, 10/12/2026, lido inteiro (texto colado pela editora). Trecho original: “These workers don’t want to see the world burn, nor do they yearn for blood.” Acesso: aberto, conferido pela editora em aba anônima.",
+   "resumo": "A vitória de Lula sobre Flávio Bolsonaro não muda a conta de fundo: os evangélicos passaram de 9% para 27% dos brasileiros desde 1990. **Rodrigo D. E. Campos**, que pesquisa o ativismo evangélico nas polícias, entrou num templo da Universal no subúrbio do Rio e viu, ao lado da teologia da prosperidade, uma rede de cuidado: em minutos, as obreiras acolheram, vestiram e abrigaram uma adolescente que fugia da violência em casa. Com Rosana Pinheiro-Machado, Campos argumenta que a extrema direita mobiliza pertencimento e esperança, não só ódio. A lição para a esquerda seria o trabalho de base; a proposta final, uma “teologia política” laica, vai dividir leitores.",
+   "autor": "Rodrigo D. E. Campos",
+   "figura": "evangélicos e extrema direita no Brasil",
+   "veiculo": "Dissent",
+   "url": "https://dissentmagazine.org/online_articles/brazil-evangelical-politics-far-right/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "política das ideias",
+    "religião"
+   ],
+   "regiao": "Brasil",
+   "regiao_obs": "veículo dos EUA"
+  },
+  {
+   "id": "n6-19",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "A maré montante do novo sistema de produção das mercadorias.",
+   "conferencia": "Didier Pinaud, Diacritik, 11/12/2026, lido inteiro (texto colado pela editora). A citação é de Luiz Renato Martins, citado por Pinaud: “la marée montante du nouveau système de production des marchandises”. Livro: La Conspiration de l’art moderne, Éditions Amsterdam, trad. de Baptiste Grasset. Acesso: aberto.",
+   "resumo": "Saiu na França, traduzido do português, *La Conspiration de l’art moderne*, do brasileiro **Luiz Renato Martins** (Éditions Amsterdam): a pintura de David a Rothko relida à luz da Revolução e do capitalismo industrial. Contra a crítica que fez de Manet o pioneiro da pintura que desmonta a ilusão, Martins vê na *Olímpia* uma trabalhadora do prazer, e no espectador, o passante diante da vitrine que logo esbarra no preço. **Didier Pinaud** junta o livro a outros dois, de Georges Vigarello e Annie Cohen-Solal, e não esconde a ironia: o crítico Jean Louis Schefer zombava do esquema em que a guerra produz o cubismo; Martins o toma ao pé da letra.",
+   "autor": "Didier Pinaud",
+   "figura": "Luiz Renato Martins, La Conspiration de l’art moderne",
+   "veiculo": "Diacritik",
+   "url": "https://diacritik.com/2026/12/11/le-18-brumaire-de-lhistoire-de-lart-renato-martins-vigarello-dannie-cohen-solal/",
+   "lingua": "fr",
+   "acesso_fonte": "aberto",
+   "area": [
+    "artes visuais"
+   ],
+   "regiao": "Brasil",
+   "regiao_obs": "autor brasileiro; veículo francês",
+   "assinatura": "Luiz Renato Martins, citado por Didier Pinaud"
+  },
+  {
+   "id": "n6-20",
+   "secao": "para-ler-com-calma",
+   "papel": "principal",
+   "citacao": "Se a imagem fotográfica havia voltado, ela não vinha para ficar, mas para ir novamente.",
+   "conferencia": "André Pitol, Revista ZUM, 11/12/2026, lido inteiro (texto colado pela editora); citação literal. Acesso: aberto.",
+   "resumo": "Entre 1949 e 1952, em Lisboa, **Fernando Lemos** fez fotografias surrealistas que hoje são clássicas: amigos posando no ateliê, experiências com transparência. Pouco depois mudou-se para o Brasil, virou designer, pintor, tecelão, muralista e poeta, e a fotografia quase sumiu. **André Pitol** sugere um motivo: no país do concretismo, o surrealismo passava por retrógrado. As fotos lisboetas só foram vistas aqui em 2004, na Pinacoteca. Já septuagenário, Lemos voltou ao meio pelas *Ex-fotos* (2001–2009): postais rejeitados por parecerem amadores, riscados, pintados, cortados e rebatizados com títulos como “Foi banho demais!” e “Esta, não mostro para a família”. Pitol lê esse vaivém com o paradigma indiciário de Carlo Ginzburg, morto em junho, e admite no fim que ainda não sabe qual era a de Lemos com a fotografia. O ensaio acompanha a exposição *Quanto mais desejo, mais invento o que vejo*, no IMS Paulista até 7 de fevereiro.",
+   "autor": "André Pitol",
+   "figura": "Fernando Lemos, Ex-fotos",
+   "veiculo": "Revista ZUM",
+   "url": "https://revistazum.com.br/ensaios/fernando-lemos-historia-e-fotografia/",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "fotografia"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n6-21",
+   "secao": "estante-academica",
+   "papel": "principal",
+   "citacao": "Isso responde, e não porque o eu quer.",
+   "conferencia": "Carolina Anglada (UFOP), “O que responde são hipóteses: a resposta-em-poema de Edimilson de Almeida Pereira”, Remate de Males, v. 46, 2026, publicado em 14/09/2026, PDF lido inteiro; citação literal (p. 8). Acesso: aberto.",
+   "resumo": "Na semana em que **Edimilson de Almeida Pereira** ganhou o Oceanos, a *Remate de Males* traz dois artigos sobre ele, num dossiê sobre escritas da resposta. **Carolina Anglada** parte de uma distinção do próprio poeta, no ensaio *Entre Orf(exu) e Exunouveau*: diante da violência da diáspora, há uma poética que negocia até a síntese e outra que sustenta a angústia do impasse. A dele é a segunda. Nos versos, quem responde quase nunca é o eu: “o tempo responde por todos”, “o chão/ responde ao preço da vida”, e o desejo indaga, mas “o que responde são hipóteses”. Com Lacan, Blanchot e Derrida, Anglada termina no leitor, a quem cabe escutar o que não foi escrito.",
+   "autor": "Carolina Anglada",
+   "figura": "Edimilson de Almeida Pereira",
+   "veiculo": "Remate de Males",
+   "veiculo_complemento": "Unicamp",
+   "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/remate/article/view/8682336",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia",
+    "crítica"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n6-22",
+   "secao": "estante-academica",
+   "papel": "tambem",
+   "linha": "no mesmo dossiê, **Paulo Benites de Moraes** lê “Esse rio depois”, poema de *A morte também aprecia o jazz* (2023) dedicado a **Paul Celan**, que se matou no Sena: ossos que fazem dique na história e uma resposta que, por chegar tarde, se torna responsável.",
+   "conferencia": "Paulo Eduardo Benites de Moraes (UTFPR), Remate de Males, v. 46, 2026, publicado em 18/08/2026, PDF lido inteiro. Acesso: aberto.",
+   "autor": "Paulo Eduardo Benites de Moraes",
+   "figura": "Edimilson de Almeida Pereira e Paul Celan",
+   "veiculo": "Remate de Males",
+   "veiculo_complemento": "Unicamp",
+   "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/remate/article/view/8682553",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "poesia",
+    "crítica"
+   ],
+   "regiao": "Brasil"
+  }
+ ],
+ "lancamentos": [],
+ "prazos": [
+  {
+   "nome": "XVIII Seleção Funarte Marc Ferrez de Fotografia",
+   "promotor": "Funarte",
+   "publico": "fotógrafos",
+   "prazo": "2026-12-18",
+   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-abertas/xviii-selecao-funarte-marc-ferrez-de-fotografia",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "IV Bolsa Funarte Solange Zúñiga, de conservação fotográfica",
+   "promotor": "Funarte",
+   "publico": "conservação fotográfica",
+   "prazo": "2026-12-18",
+   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-abertas/iv-bolsa-funarte-de-estimulo-a-conservacao-fotografica-solange-zuniga",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "VI Congresso da ABRE, Varsóvia: propostas de painel",
+   "promotor": "ABRE",
+   "publico": "estudos brasileiros",
+   "prazo": "2026-12-20",
+   "url": "https://abre.eu/abre-vi/",
+   "rotulo_link": "chamada"
+  },
+  {
+   "nome": "Programa de Atração de Grupos de Pesquisa do Cone Sul",
+   "promotor": "FAPERJ",
+   "publico": "pesquisadores do RJ",
+   "prazo": "2026-12-21",
+   "url": "https://www.faperj.br/?id=1141.7.9",
+   "rotulo_link": "edital"
+  },
+  {
+   "nome": "coletânea *Como estudamos as violências?*: capítulos",
+   "promotor": "CLAEC e-Books",
+   "publico": "pesquisadores",
+   "prazo": "2026-12-31",
+   "url": "https://publicar.claec.org/editora/pt_BR/chapter-calls/como-estudamos-as-violencias/submit",
+   "rotulo_link": "chamada",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "11ª Conferência Europeia de Estudos Africanos, Lisboa: comunicações",
+   "promotor": "ECAS",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-04",
+   "url": "https://www.ecasconference.org/2027/call-for-papers/",
+   "rotulo_link": "chamada",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "59º Congresso Internacional de Americanistas, Medellín: simpósio sobre artes da América Latina e do Caribe",
+   "promotor": "Universidad Pontificia Bolivariana",
+   "publico": "pesquisadores e artistas",
+   "prazo": "2027-01-10",
+   "url": "https://contemporaryand.com/ptbr/opportunities/artistic-resonances-in-latin-america-and-the-caribbean-politics-identities-and-practices-in-the-arts-from-the-pre-colonial-to-the-contemporary",
+   "rotulo_link": "chamada",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "IV Prêmio Internacional de Novela Curta Francisco Ayala, para inéditos em espanhol",
+   "promotor": "Editorial Verbum",
+   "publico": "escritores",
+   "prazo": "2027-01-31",
+   "url": "https://www.escritores.org/recursos-para-escritores/42295-iv-premio-internacional-de-novela-corta-francisco-ayala",
+   "rotulo_link": "bases",
+   "nova_na_semana": true
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Oceanos.",
+   "texto": "O mineiro Edimilson de Almeida Pereira, com *Porte Étoile* (Cobalto), e a portuguesa Judite Canha Fernandes, com *O mel sem abelhas* (Gradiva), venceram o Oceanos 2026, anunciado na sexta, 11, no Itaú Cultural. Cada um leva R$ 150 mil. A partir de 2027, o prêmio passa à Fundação Itaú.",
+   "url": "https://quatrocincoum.com.br/noticias/premios-literarios/edimilson-de-almeida-pereira-e-judite-canha-fernandes-ganham-o-premio-oceanos-2026/",
+   "rotulo_link": "Quatro Cinco Um"
+  },
+  {
+   "titulo": "Saramago.",
+   "texto": "O portuense Miguel D’Alte ganhou o Prêmio José Saramago, de € 40 mil, com o romance inédito *O lugar onde tudo se desvanece*, que a Record publica no Brasil em 2027.",
+   "url": "https://quatrocincoum.com.br/noticias/premios-literarios/miguel-dalte-vence-o-premio-jose-saramago-2026/",
+   "rotulo_link": "Quatro Cinco Um"
+  },
+  {
+   "titulo": "Uma diretora na RAE.",
+   "texto": "A filóloga Inés Fernández-Ordóñez foi eleita em 10/12 a primeira mulher a dirigir a Real Academia Espanhola em seus 313 anos. Venceu o jornalista Juan Luis Cebrián e assume em 14 de janeiro.",
+   "url": "https://rtvc.es/ines-fernadez-ordonez-primera-mujer-directora-rae-10-diciembre-2026/",
+   "rotulo_link": "RTVC"
+  },
+  {
+   "titulo": "Medalha Naguib Mahfouz.",
+   "texto": "O palestino Mohammed Jebaiti, nascido em Tulkarem em 1993, venceu com *No Mail to Gaza*, sobre um jovem coveiro de Gaza que encontra liberdade no *parkour*. O prêmio da AUC Press inclui a tradução para o inglês.",
+   "url": "https://arablit.org/2026/12/10/mohammed-jebaiti-wins-2026-naguib-mahfouz-medal-for-no-mail-to-gaza/",
+   "rotulo_link": "ArabLit"
+  },
+  {
+   "titulo": "Turner.",
+   "texto": "Simeon Barclay ganhou o Turner Prize com *The Ruin*, performance falada de uma hora sobre classe, raça e masculinidade no Norte industrial da Inglaterra.",
+   "url": "https://artreview.com/news-simeon-barclay-wins-2026-turner-prize/",
+   "rotulo_link": "ArtReview"
+  },
+  {
+   "titulo": "Emmanuel Nassar (1949–2026).",
+   "texto": "Morreu no sábado, 12, em Belém, aos 77 anos, o pintor paraense que misturou a estética popular, a publicidade e a cultura amazônica.",
+   "url": "https://www.oliberal.com/belem/morre-emmanuel-nassar-icone-das-artes-plasticas-do-para-e-do-brasil-1.1203813",
+   "rotulo_link": "O Liberal"
+  },
+  {
+   "titulo": "Rushdie.",
+   "texto": "Hadi Matar, que esfaqueou Salman Rushdie em 2022, foi condenado em 10/12 pela Justiça federal americana a mais dez anos de prisão por terrorismo, a cumprir depois dos 25 da pena estadual.",
+   "url": "https://www.al-monitor.com/originals/2026/12/rushdie-attacker-sentenced-additional-10-years-us-prison",
+   "rotulo_link": "Al-Monitor (AFP)"
+  },
+  {
+   "titulo": "Montegrande sem biblioteca.",
+   "texto": "A terra de Gabriela Mistral, no Chile, continua sem biblioteca pública; vizinhos mantêm uma comunitária em regime de voluntários e esperam desde junho uma resposta da prefeitura.",
+   "url": "https://www.latercera.com/culto/noticia/montegrande-la-amada-tierra-de-gabriela-mistral-sigue-sin-biblioteca/",
+   "rotulo_link": "La Tercera"
+  },
+  {
+   "titulo": "Os melhores do ano.",
+   "texto": "A lista da *Sight and Sound*, votada por 132 críticos e publicada em 2/12, pôs no topo *Fatherland*, de Paweł Pawlikowski, sobre a viagem de Thomas e Erika Mann à Alemanha de 1949. O filme de Lee Chang-dong para a Netflix, *Possible Love*, ficou em 5º; entre os latino-americanos, *O agente secreto*, de Kleber Mendonça Filho, ficou em 23º, e o documentário de cinco horas de Mariano Llinás sobre Borges, em 36º.",
+   "url": "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026",
+   "rotulo_link": "Sight and Sound"
+  }
+ ],
+ "destaques_por_dia": {
+  "2026-12-16": [
+   "n6-t01",
+   "n6-t03",
+   "n6-t12"
+  ],
+  "2026-12-17": [
+   "n6-t02",
+   "n6-t10",
+   "n6-t07"
+  ],
+  "2026-12-18": [
+   "n6-t09",
+   "n6-t04",
+   "n6-t11"
+  ],
+  "2026-12-19": [
+   "n6-t15"
+  ],
+  "2026-12-20": [
+   "notas"
+  ],
+  "2026-12-21": [
+   "n6-t13",
+   "n6-t05",
+   "n6-t08"
+  ],
+  "2026-12-22": [
+   "n6-t14",
+   "n6-t06"
+  ]
+ }
+}
