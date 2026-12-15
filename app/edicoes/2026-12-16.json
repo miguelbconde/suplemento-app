@@ -69,6 +69,23 @@
    ]
   },
   {
+   "id": "n6-t06",
+   "secao": "para-ler-ja",
+   "titulo": "Autoria no streaming",
+   "verbetes": [
+    "n6-10",
+    "n6-11"
+   ]
+  },
+  {
+   "id": "n6-t08",
+   "secao": "para-ler-ja",
+   "titulo": "Carnaval em Esmeraldas",
+   "verbetes": [
+    "n6-14"
+   ]
+  },
+  {
    "id": "n6-t03",
    "secao": "para-ler-ja",
    "titulo": "Flores do cárcere",
@@ -95,29 +112,12 @@
    ]
   },
   {
-   "id": "n6-t06",
-   "secao": "para-ler-ja",
-   "titulo": "Autoria no streaming",
-   "verbetes": [
-    "n6-10",
-    "n6-11"
-   ]
-  },
-  {
    "id": "n6-t07",
    "secao": "para-ler-ja",
    "titulo": "Outras histórias do Brasil",
    "verbetes": [
     "n6-12",
     "n6-13"
-   ]
-  },
-  {
-   "id": "n6-t08",
-   "secao": "para-ler-ja",
-   "titulo": "Carnaval em Esmeraldas",
-   "verbetes": [
-    "n6-14"
    ]
   },
   {
@@ -252,6 +252,64 @@
    "regiao": "Europa Ocidental"
   },
   {
+   "id": "n6-10",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "No fim, é capitalismo cultural.",
+   "conferencia": "Juan Manuel Mannarino, Revista Ñ (Clarín), 10/12/2026 (data confirmada pela editora), lido inteiro (texto colado pela editora). A citação é de Simón Mesa Soto, citado no texto: “Al final, es capitalismo cultural.” Acesso: abriu na aba anônima; o Clarín tem cota.",
+   "resumo": "Enquanto os fundos públicos minguam (o INCAA argentino é o caso extremo), o cinema de autor latino-americano foi buscar abrigo nas plataformas. **Juan Manuel Mannarino** monta o mapa e encontra parentescos: escritores e revisoras deslocados em *Corina* (Prime) e *Un poeta* (HBO Max), o sagrado e o fantástico em *La Virgen de la Tosquera* e *Magic Farm*, infâncias à beira do horror em *La misteriosa mirada del flamenco* e *Moscas* (MUBI). Os brasileiros estão lá: *Marinero de las montañas*, de Karim Aïnouz, e *O agente secreto*, de Kleber Mendonça Filho. O tom comum é o humor seco, sem final feliz. A frase de cima é do colombiano **Simón Mesa Soto**, sobre o preço dessa liberdade.",
+   "autor": "Juan Manuel Mannarino",
+   "figura": "cinema de autor latino-americano nas plataformas",
+   "veiculo": "Revista Ñ",
+   "veiculo_complemento": "Clarín",
+   "url": "https://www.clarin.com/revista-n/cine-latinoamericano-autor-plataformas-libertad-creativa-desafios-industria_0_18KVLpy9RO.html",
+   "lingua": "es",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "América Latina",
+   "assinatura": "Simón Mesa Soto, citado por Juan Manuel Mannarino"
+  },
+  {
+   "id": "n6-11",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "no contraponto comercial, **Carol Durão**, de *Os 12 signos de Valentina* (Netflix), defende a comédia popular e lembra que as mulheres não chegam a 20% da direção.",
+   "conferencia": "Entrevista à Marie Claire, dezembro de 2026, lida inteira pela extensão do Chrome. O dado dos 20% é da Ancine, citado por ela. Acesso: aberto, conferido pela editora em aba anônima.",
+   "autor": "—",
+   "figura": "Carol Durão",
+   "veiculo": "Marie Claire",
+   "url": "https://revistamarieclaire.globo.com/cultura/noticia/2026/12/carol-durao-a-diretora-que-tem-conquistado-os-millenials-ao-apostar-em-humor-cronicamente-online.ghtml",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Brasil"
+  },
+  {
+   "id": "n6-14",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Nunca compactuei com a romantização do cuidado.",
+   "conferencia": "Entrevista de Gina Velázquez, Nexos (seção En boca propia), 15/12/2026, lida inteira pela extensão do Chrome. Trecho original: “Nunca he comulgado con la romantización del cuidado”. Romance: Fiebre de carnaval, Concreto Editorial (México); saiu em 2022. Feriado bancário e dolarização, ilha rural entre Colômbia e Equador, matrilinearidade e associações de pescadores, resorts e água: tudo na entrevista; o sucre é contexto nosso. Acesso: aberto.",
+   "resumo": "Em 1999, o Equador congelou os depósitos bancários e, no ano seguinte, trocou o sucre pelo dólar; veio uma onda de emigração sem precedentes. **Yuliana Ortiz Ruano**, poeta afro-equatoriana nascida em 1992 numa ilha rural da fronteira com a Colômbia, quis contar a crise do lado de quem ficou. Em *Fiebre de carnaval*, que acaba de sair no México, quem narra é Ainhoa, uma menina de Esmeraldas, cidade negra do litoral onde as mulheres chefiam as casas e as associações de pescadores e onde os resorts encarecem a água e tomam a praia. À editora Gina Velázquez, ela troca o mapa nacional pelo do Caribe (Sarduy, Maryse Condé, Nicanor Parra) e explica por que o matriarcado do livro não tem nada de idílico.",
+   "autor": "Gina Velázquez",
+   "figura": "Yuliana Ortiz Ruano, Fiebre de carnaval",
+   "veiculo": "Nexos",
+   "url": "https://www.nexos.com.mx/la-poesia-es-el-manantial-de-donde-bebo-para-pensar-entrevista-a-yuliana-ortiz-ruano/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura"
+   ],
+   "regiao": "América Latina",
+   "regiao_obs": "autora equatoriana; veículo mexicano",
+   "assinatura": "Yuliana Ortiz Ruano, entrevistada por Gina Velázquez"
+  },
+  {
    "id": "n6-05",
    "secao": "para-ler-ja",
    "papel": "principal",
@@ -346,44 +404,6 @@
    "regiao": "Europa Ocidental"
   },
   {
-   "id": "n6-10",
-   "secao": "para-ler-ja",
-   "papel": "principal",
-   "citacao": "No fim, é capitalismo cultural.",
-   "conferencia": "Juan Manuel Mannarino, Revista Ñ (Clarín), 10/12/2026 (data confirmada pela editora), lido inteiro (texto colado pela editora). A citação é de Simón Mesa Soto, citado no texto: “Al final, es capitalismo cultural.” Acesso: abriu na aba anônima; o Clarín tem cota.",
-   "resumo": "Enquanto os fundos públicos minguam (o INCAA argentino é o caso extremo), o cinema de autor latino-americano foi buscar abrigo nas plataformas. **Juan Manuel Mannarino** monta o mapa e encontra parentescos: escritores e revisoras deslocados em *Corina* (Prime) e *Un poeta* (HBO Max), o sagrado e o fantástico em *La Virgen de la Tosquera* e *Magic Farm*, infâncias à beira do horror em *La misteriosa mirada del flamenco* e *Moscas* (MUBI). Os brasileiros estão lá: *Marinero de las montañas*, de Karim Aïnouz, e *O agente secreto*, de Kleber Mendonça Filho. O tom comum é o humor seco, sem final feliz. A frase de cima é do colombiano **Simón Mesa Soto**, sobre o preço dessa liberdade.",
-   "autor": "Juan Manuel Mannarino",
-   "figura": "cinema de autor latino-americano nas plataformas",
-   "veiculo": "Revista Ñ",
-   "veiculo_complemento": "Clarín",
-   "url": "https://www.clarin.com/revista-n/cine-latinoamericano-autor-plataformas-libertad-creativa-desafios-industria_0_18KVLpy9RO.html",
-   "lingua": "es",
-   "acesso_fonte": "parcial",
-   "nota_acesso": "cota de textos grátis no site",
-   "area": [
-    "cinema"
-   ],
-   "regiao": "América Latina",
-   "assinatura": "Simón Mesa Soto, citado por Juan Manuel Mannarino"
-  },
-  {
-   "id": "n6-11",
-   "secao": "para-ler-ja",
-   "papel": "tambem",
-   "linha": "no contraponto comercial, **Carol Durão**, de *Os 12 signos de Valentina* (Netflix), defende a comédia popular e lembra que as mulheres não chegam a 20% da direção.",
-   "conferencia": "Entrevista à Marie Claire, dezembro de 2026, lida inteira pela extensão do Chrome. O dado dos 20% é da Ancine, citado por ela. Acesso: aberto, conferido pela editora em aba anônima.",
-   "autor": "—",
-   "figura": "Carol Durão",
-   "veiculo": "Marie Claire",
-   "url": "https://revistamarieclaire.globo.com/cultura/noticia/2026/12/carol-durao-a-diretora-que-tem-conquistado-os-millenials-ao-apostar-em-humor-cronicamente-online.ghtml",
-   "lingua": "pt",
-   "acesso_fonte": "aberto",
-   "area": [
-    "cinema"
-   ],
-   "regiao": "Brasil"
-  },
-  {
    "id": "n6-12",
    "secao": "para-ler-ja",
    "papel": "principal",
@@ -421,26 +441,6 @@
    ],
    "regiao": "Ásia",
    "regiao_obs": "veículo indiano; tema brasileiro"
-  },
-  {
-   "id": "n6-14",
-   "secao": "para-ler-ja",
-   "papel": "principal",
-   "citacao": "Nunca compactuei com a romantização do cuidado.",
-   "conferencia": "Entrevista de Gina Velázquez, Nexos (seção En boca propia), 15/12/2026, lida inteira pela extensão do Chrome. Trecho original: “Nunca he comulgado con la romantización del cuidado”. Romance: Fiebre de carnaval, Concreto Editorial (México); saiu em 2022. Feriado bancário e dolarização, ilha rural entre Colômbia e Equador, matrilinearidade e associações de pescadores, resorts e água: tudo na entrevista; o sucre é contexto nosso. Acesso: aberto.",
-   "resumo": "Em 1999, o Equador congelou os depósitos bancários e, no ano seguinte, trocou o sucre pelo dólar; veio uma onda de emigração sem precedentes. **Yuliana Ortiz Ruano**, poeta afro-equatoriana nascida em 1992 numa ilha rural da fronteira com a Colômbia, quis contar a crise do lado de quem ficou. Em *Fiebre de carnaval*, que acaba de sair no México, quem narra é Ainhoa, uma menina de Esmeraldas, cidade negra do litoral onde as mulheres chefiam as casas e as associações de pescadores e onde os resorts encarecem a água e tomam a praia. À editora Gina Velázquez, ela troca o mapa nacional pelo do Caribe (Sarduy, Maryse Condé, Nicanor Parra) e explica por que o matriarcado do livro não tem nada de idílico.",
-   "autor": "Gina Velázquez",
-   "figura": "Yuliana Ortiz Ruano, Fiebre de carnaval",
-   "veiculo": "Nexos",
-   "url": "https://www.nexos.com.mx/la-poesia-es-el-manantial-de-donde-bebo-para-pensar-entrevista-a-yuliana-ortiz-ruano/",
-   "lingua": "es",
-   "acesso_fonte": "aberto",
-   "area": [
-    "literatura"
-   ],
-   "regiao": "América Latina",
-   "regiao_obs": "autora equatoriana; veículo mexicano",
-   "assinatura": "Yuliana Ortiz Ruano, entrevistada por Gina Velázquez"
   },
   {
    "id": "n6-15",
