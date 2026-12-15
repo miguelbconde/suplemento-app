@@ -115,7 +115,7 @@
   {
    "id": "n6-t08",
    "secao": "para-ler-ja",
-   "titulo": "Kieślowski reescrito",
+   "titulo": "Carnaval em Esmeraldas",
    "verbetes": [
     "n6-14"
    ]
@@ -131,7 +131,7 @@
   {
    "id": "n6-t10",
    "secao": "livros",
-   "titulo": "Máquinas celibatárias",
+   "titulo": "A imprensa que mordia",
    "verbetes": [
     "n6-16"
    ]
@@ -426,19 +426,21 @@
    "id": "n6-14",
    "secao": "para-ler-ja",
    "papel": "principal",
-   "citacao": "Farhadi se demora na imitação do modelo, e a primeira parte do filme sente o peso.",
-   "conferencia": "Luca Ragazzo, Doppiozero, 10/12/2026, lido inteiro (texto colado pela editora). Trecho original: “Farhadi indugia sull’imitazione del suo modello di partenza e la prima parte del film ne risente.” Acesso: aberto.",
-   "resumo": "O produtor polonês Maciej Musiał anda convidando diretores de fora a reescrever o *Decálogo* de Kieślowski. **Asghar Farhadi** partiu do sexto episódio, o do rapaz que espia a vizinha, e fez de *Storie parallele* a história de uma escritora em crise que, de luneta, observa os técnicos de ruído do estúdio em frente e os transforma em personagens, até que um imigrante sem-teto entra na vida deles. **Luca Ragazzo** acha a primeira parte presa à imitação e o imigrante, a melhor ideia do filme, só esboçado. A comparação que importa vem no fim: Lee Chang-dong, no mesmo projeto, cita quase nada do modelo e entende melhor sua lição política, num filme da Netflix.",
-   "autor": "Luca Ragazzo",
-   "figura": "Asghar Farhadi, Storie parallele",
-   "veiculo": "Doppiozero",
-   "url": "https://www.doppiozero.com/riscrivere-kieslowski-le-storie-parallele-di-farhadi",
-   "lingua": "it",
+   "citacao": "Nunca compactuei com a romantização do cuidado.",
+   "conferencia": "Entrevista de Gina Velázquez, Nexos (seção En boca propia), 15/12/2026, lida inteira pela extensão do Chrome. Trecho original: “Nunca he comulgado con la romantización del cuidado”. Romance: Fiebre de carnaval, Concreto Editorial (México); saiu em 2022. Feriado bancário e dolarização, ilha rural entre Colômbia e Equador, matrilinearidade e associações de pescadores, resorts e água: tudo na entrevista; o sucre é contexto nosso. Acesso: aberto.",
+   "resumo": "Em 1999, o Equador congelou os depósitos bancários e, no ano seguinte, trocou o sucre pelo dólar; veio uma onda de emigração sem precedentes. **Yuliana Ortiz Ruano**, poeta afro-equatoriana nascida em 1992 numa ilha rural da fronteira com a Colômbia, quis contar a crise do lado de quem ficou. Em *Fiebre de carnaval*, que acaba de sair no México, quem narra é Ainhoa, uma menina de Esmeraldas, cidade negra do litoral onde as mulheres chefiam as casas e as associações de pescadores e onde os resorts encarecem a água e tomam a praia. À editora Gina Velázquez, ela troca o mapa nacional pelo do Caribe (Sarduy, Maryse Condé, Nicanor Parra) e explica por que o matriarcado do livro não tem nada de idílico.",
+   "autor": "Gina Velázquez",
+   "figura": "Yuliana Ortiz Ruano, Fiebre de carnaval",
+   "veiculo": "Nexos",
+   "url": "https://www.nexos.com.mx/la-poesia-es-el-manantial-de-donde-bebo-para-pensar-entrevista-a-yuliana-ortiz-ruano/",
+   "lingua": "es",
    "acesso_fonte": "aberto",
    "area": [
-    "cinema"
+    "literatura"
    ],
-   "regiao": "Europa Ocidental"
+   "regiao": "América Latina",
+   "regiao_obs": "autora equatoriana; veículo mexicano",
+   "assinatura": "Yuliana Ortiz Ruano, entrevistada por Gina Velázquez"
   },
   {
    "id": "n6-15",
@@ -463,19 +465,21 @@
    "id": "n6-16",
    "secao": "livros",
    "papel": "principal",
-   "citacao": "Só o primeiro, com sua enorme maquinaria, soube ter humor.",
-   "conferencia": "Jérôme Duwa, En attendant Nadeau, 08/12/2026, lido inteiro (texto colado pela editora). Trecho original: “seul le premier, avec son énorme machinerie, a su faire preuve d’humour.” Livro: Machines célibataires. La fabrique du posthumain, Macula, 2026. Acesso: aberto.",
-   "resumo": "Em 1954, três anos depois de sair do grupo surrealista, o escritor católico Michel Carrouges chamou de “máquinas celibatárias” o *Grande vidro* de Duchamp e seus parentes em Kafka, Roussel e Jarry. O historiador da arte **Arnauld Pierre** tira o conceito do esquecimento (o livro de Carrouges não é reeditado desde 1976) e o persegue do simbolismo à cultura pop: manequins e autômatos, a mulher-máquina da publicidade, os carros batidos que Ballard expôs em 1970, *Tetsuo*, *Titane*, *Ghost in the Shell*, em 280 imagens. **Jérôme Duwa** admira a erudição e fecha com um aviso aos profetas do pós-humano: comparados ao pai da noiva, Duchamp, falta-lhes humor.",
-   "autor": "Jérôme Duwa",
-   "figura": "Arnauld Pierre, Machines célibataires",
-   "veiculo": "En attendant Nadeau",
-   "url": "https://www.en-attendant-nadeau.fr/2026/12/08/avant-garde-posthumaniste-arnauld-pierre/",
-   "lingua": "fr",
+   "citacao": "Os jornais dos anos 1930 na África Ocidental e no Caribe eram uma baderna.",
+   "conferencia": "Rose Nneoma Abba, Africa Is a Country, 15/12/2026, lida inteira pela extensão do Chrome. Trecho original: “The newspapers of the 1930s across West Africa and the Caribbean were a riot.” Livro: Leslie James, The Moving Word: How the West African and Caribbean Press Shaped Black Political Thought, 1935–1960, Harvard University Press, 16/12/2025. Tom Tinkle no West African Pilot, 19/08/1938; 41 jornais; Webster, Marson e Bailey; Abba colaborou na pesquisa em 2018 e discorda da conclusão. Acesso: aberto.",
+   "resumo": "Em 1938, o colunista anônimo do *West African Pilot*, de Lagos, ameaçava virar um enxame de mosquitos para picar os inimigos do “africano renascente”. Em *The Moving Word* (Harvard), **Leslie James** leu os 41 jornais que circularam entre os anos 1930 e 1950 em Trinidad, na Jamaica, na Costa do Ouro e na Nigéria: folhas pobres e inventivas, que se liam umas às outras através do Atlântico e tratavam o império como escravidão, caso das jamaicanas Una Marson e Amy Bailey. No fim dos anos 1950, os que sobreviveram estavam engravatados, prontos para herdar o Estado colonial. **Rose Nneoma Abba**, que trabalhou na pesquisa, vê aí o dilema de todo movimento que se institucionaliza, e discorda do final do livro.",
+   "autor": "Rose Nneoma Abba",
+   "figura": "Leslie James, The Moving Word",
+   "veiculo": "Africa Is a Country",
+   "url": "https://africasacountry.com/2026/12/what-does-it-cost-to-inherit-the-state",
+   "lingua": "en",
    "acesso_fonte": "aberto",
    "area": [
-    "artes visuais"
+    "história",
+    "imprensa"
    ],
-   "regiao": "Europa Ocidental"
+   "regiao": "Áfricas",
+   "regiao_obs": "África Ocidental e Caribe"
   },
   {
    "id": "n6-17",
@@ -668,6 +672,12 @@
  ],
  "notas": [
   {
+   "titulo": "Raoni (c. 1930–2026).",
+   "texto": "Morreu na segunda, 14, em Peixoto de Azevedo (MT), o líder mẽbêngôkre que fez da defesa da Amazônia o combate de uma vida. Este ano, suas *Memórias do cacique* (Companhia das Letras), narradas em mẽbêngôkre e traduzidas por uma equipe indígena coordenada pelo antropólogo Fernando Niemeyer, ganharam o Prêmio Biblioteca Nacional na categoria Histórias de Tradição Oral.",
+   "url": "https://www.publishnews.com.br/materias/2026/12/15/livro-de-memorias-do-cacique-raoni/",
+   "rotulo_link": "PublishNews"
+  },
+  {
    "titulo": "Oceanos.",
    "texto": "O mineiro Edimilson de Almeida Pereira, com *Porte Étoile* (Cobalto), e a portuguesa Judite Canha Fernandes, com *O mel sem abelhas* (Gradiva), venceram o Oceanos 2026, anunciado na sexta, 11, no Itaú Cultural. Cada um leva R$ 150 mil. A partir de 2027, o prêmio passa à Fundação Itaú.",
    "url": "https://quatrocincoum.com.br/noticias/premios-literarios/edimilson-de-almeida-pereira-e-judite-canha-fernandes-ganham-o-premio-oceanos-2026/",
@@ -708,12 +718,6 @@
    "texto": "Hadi Matar, que esfaqueou Salman Rushdie em 2022, foi condenado em 10/12 pela Justiça federal americana a mais dez anos de prisão por terrorismo, a cumprir depois dos 25 da pena estadual.",
    "url": "https://www.al-monitor.com/originals/2026/12/rushdie-attacker-sentenced-additional-10-years-us-prison",
    "rotulo_link": "Al-Monitor (AFP)"
-  },
-  {
-   "titulo": "Montegrande sem biblioteca.",
-   "texto": "A terra de Gabriela Mistral, no Chile, continua sem biblioteca pública; vizinhos mantêm uma comunitária em regime de voluntários e esperam desde junho uma resposta da prefeitura.",
-   "url": "https://www.latercera.com/culto/noticia/montegrande-la-amada-tierra-de-gabriela-mistral-sigue-sin-biblioteca/",
-   "rotulo_link": "La Tercera"
   },
   {
    "titulo": "Os melhores do ano.",
