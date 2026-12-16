@@ -187,6 +187,8 @@
     var datas = Object.keys(atual.destaques_por_dia || {}).sort();
     return '<nav class="dias" aria-label="Dias da edição">' + datas.map(function (d) {
       var sem = new Intl.DateTimeFormat('pt-BR', { timeZone: 'UTC', weekday: 'short' }).format(new Date(d + 'T12:00:00Z')).replace('.', '');
+      // dias que ainda não chegaram aparecem na faixa, mas sem link: as leituras saem no dia
+      if (d > hojeData) return '<span class="futuro" aria-disabled="true" aria-label="' + esc(dataLonga(d, true)) + ', ainda não chegou">' + sem + '<b>' + Number(d.slice(8)) + '</b></span>';
       return '<a href="' + (d === hojeData ? '#/' : '#/dia/' + d) + '"' + (d === diaVisto ? ' aria-current="true"' : '') + (d === hojeData ? ' class="hoje"' : '') +
         ' aria-label="' + esc(dataLonga(d, true)) + (d === hojeData ? ', hoje' : '') + '">' + sem + '<b>' + Number(d.slice(8)) + '</b></a>';
     }).join('') + '</nav>';
@@ -246,6 +248,7 @@
   function telaHoje(dia) {
     navAtiva('hoje');
     ed = atual;
+    if (dia && dia > hojeData) { location.replace('#/'); return; }   // dia futuro: volta para hoje
     diaVisto = dia && atual.destaques_por_dia && atual.destaques_por_dia[dia] ? dia : hojeData;
     idsVistos = idsDoDia(diaVisto);
     var ehHoje = diaVisto === hojeData;

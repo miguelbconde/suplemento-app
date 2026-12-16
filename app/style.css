@@ -346,8 +346,9 @@ body.previa .pagina, .exemplo .pagina { padding-top: 0; }
 
 /* ---- faixa dos dias da edição ---- */
 .dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; padding: 16px 16px 0; }
-.dias a { min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 12px; border: 1px solid transparent; color: var(--cinza); font-size: 12px; }
-.dias a b { font-size: 19px; font-weight: 600; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.dias a, .dias .futuro { min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 12px; border: 1px solid transparent; color: var(--cinza); font-size: 12px; }
+.dias a b, .dias .futuro b { font-size: 19px; font-weight: 600; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.dias .futuro { opacity: .38; cursor: default; }
 .dias a.hoje b { color: var(--rubrica); }
 .dias a.hoje::after { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--rubrica); }
 .dias a[aria-current="true"] { background: var(--tinta); color: var(--papel); }
