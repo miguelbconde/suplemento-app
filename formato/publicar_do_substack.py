@@ -16,6 +16,12 @@ Roda no GitHub Actions (.github/workflows/publicar-do-substack.yml), na `main`:
    GitHub), para a redação acertar o JSON depois. A edição entra no site
    mesmo assim: o app desatualizado é pior que uma vírgula a acertar.
 
+4. Se o Substack não responder (ele também limita a Cloudflare, HTTP 429),
+   o robô publica pelo horário: um ramo `nN` cuja edição já tem
+   `url_substack` (post agendado) entra no site a partir das 8h de Brasília
+   do dia da edição (`data`), hora em que o post já saiu. A conferência do
+   texto fica para quando o Substack voltar a responder.
+
 Sem o ramo `nN`, nada é publicado e o job falha com um aviso.
 Uso local: python formato/publicar_do_substack.py [--sem-push]
 """
@@ -27,6 +33,9 @@ PONTE = os.environ.get('SUPLEMENTO_PONTE', 'https://osuplemento.com.br/api/subst
 RAIZ = Path(__file__).resolve().parent.parent
 EDICOES = RAIZ / 'app' / 'edicoes'
 INDEX = EDICOES / 'index.json'
+# Hora (Brasília) a partir da qual uma edição agendada entra no site quando o
+# Substack não responde. Os números saem entre 6h e 7h.
+HORA_PELO_HORARIO = int(os.environ.get('SUPLEMENTO_HORA', '8'))
 UA = {'User-Agent': 'suplemento-app/1.0 (+https://osuplemento.com.br)'}
 
 
@@ -93,6 +102,38 @@ def posts_do_substack():
         m = re.match(r'\s*N[ºo°]\s*(\d+)', titulo)
         if m:
             out.append((int(m.group(1)), url.split('?')[0], slug, titulo))
+    return out
+
+
+def pelo_horario(publicados):
+    """Sem o Substack: [(numero, url, slug, titulo)] dos ramos nN agendados cuja hora já passou."""
+    from datetime import datetime, date
+    from zoneinfo import ZoneInfo
+    agora = datetime.now(ZoneInfo('America/Sao_Paulo'))
+    r = git('ls-remote', '--heads', 'origin', 'refs/heads/n*', check=False)
+    out = []
+    for linha in r.stdout.splitlines():
+        m = re.search(r'refs/heads/n(\d+)$', linha)
+        if not m:
+            continue
+        numero = int(m.group(1))
+        if numero in publicados or numero < 3:
+            continue
+        if git('fetch', '--depth=50', 'origin', 'n' + str(numero), check=False).returncode:
+            continue
+        caminho = edicao_no_ramo('n' + str(numero), numero)
+        if not caminho:
+            continue
+        d = json.loads(git('show', 'FETCH_HEAD:' + caminho).stdout)
+        url = (d.get('url_substack') or '').split('?')[0]
+        if not url.startswith(SUBSTACK + '/p/'):
+            print('Nº ' + str(numero) + ': ramo sem url_substack (post ainda não agendado); espero.')
+            continue
+        hora = datetime.combine(date.fromisoformat(d['data']), datetime.min.time(), ZoneInfo('America/Sao_Paulo')).replace(hour=HORA_PELO_HORARIO)
+        if agora < hora:
+            print('Nº ' + str(numero) + ': agendado; entra no site a partir de ' + hora.strftime('%d/%m %Hh') + '.')
+            continue
+        out.append((numero, url, url.rstrip('/').rsplit('/', 1)[-1], 'Nº ' + str(numero) + ' · ' + d.get('titulo', '')))
     return out
 
 
@@ -170,19 +211,24 @@ def main():
     push = '--sem-push' not in sys.argv
     indice = json.loads(INDEX.read_text(encoding='utf-8'))
     publicados = {e['numero'] for e in indice['edicoes']}
+    substack_ok = True
     try:
         posts = posts_do_substack()
     except Exception as e:
-        print('ERRO: ' + str(e))
-        return 1
+        print('O Substack não respondeu; sigo pelo horário dos números agendados.\n' + str(e))
+        substack_ok = False
+        posts = pelo_horario(publicados)
     pendentes = sorted(p for p in posts if p[0] not in publicados and p[0] >= 3)
     if not pendentes:
-        print('Nada novo: o site já tem todos os números do Substack.')
+        print('Nada novo para publicar.')
         return 0
     falhou = False
     for numero, url, slug, titulo in pendentes:
         ramo = 'n' + str(numero)
-        print('Nº ' + str(numero) + ' está no Substack (' + url + ') e não no site.')
+        if substack_ok:
+            print('Nº ' + str(numero) + ' está no Substack (' + url + ') e não no site.')
+        else:
+            print('Nº ' + str(numero) + ' estava agendado para ' + url + ' e a hora já passou.')
         if git('fetch', '--depth=50', 'origin', ramo, check=False).returncode:
             abrir_aviso('Nº ' + str(numero) + ' saiu no Substack, mas não há rascunho para o site',
                         'O post ' + url + ' saiu, mas o ramo `' + ramo + '` não existe no repositório. '
@@ -219,7 +265,11 @@ def main():
             falhou = True
             continue
         git('add', 'app/edicoes')
-        git('commit', '-m', 'Publica o nº ' + str(numero) + ' (' + d['data'] + '), automático a partir do Substack\n\n' + url)
+        como = 'automático a partir do Substack' if substack_ok else 'automático pelo horário do post agendado'
+        git('commit', '-m', 'Publica o nº ' + str(numero) + ' (' + d['data'] + '), ' + como + '\n\n' + url)
+        if not substack_ok:
+            print('Conferência com o post não feita: o Substack não respondeu.')
+            continue
         faltam, erro = conferir(arq, slug)
         if erro:
             abrir_aviso('Nº ' + str(numero) + ': conferência com o post não feita', erro)
