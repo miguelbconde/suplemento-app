@@ -19,7 +19,7 @@ Roda no GitHub Actions (.github/workflows/publicar-do-substack.yml), na `main`:
 Sem o ramo `nN`, nada é publicado e o job falha com um aviso.
 Uso local: python formato/publicar_do_substack.py [--sem-push]
 """
-import json, os, re, subprocess, sys, html, urllib.request, tempfile
+import json, os, re, subprocess, sys, html, urllib.request, urllib.error, tempfile
 from pathlib import Path
 
 SUBSTACK = 'https://suplemento.substack.com'
@@ -53,6 +53,15 @@ def ler_substack(qual):
     for url in (PONTE + '/' + qual, direto):
         try:
             return baixar(url)
+        except urllib.error.HTTPError as e:
+            detalhe = ''
+            try:
+                detalhe = ' [' + ', '.join(k + '=' + v for k, v in e.headers.items()
+                                           if k.lower() in ('x-substack-status', 'retry-after', 'server', 'cf-ray')) + '] '
+                detalhe += re.sub(r'\s+', ' ', e.read(600).decode('utf-8', 'replace'))[:300]
+            except Exception:
+                pass
+            erros.append(url + ': ' + str(e) + detalhe)
         except Exception as e:
             erros.append(url + ': ' + str(e))
     raise RuntimeError('não consegui ler o Substack (' + qual + '):\n  ' + '\n  '.join(erros))
