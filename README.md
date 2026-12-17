@@ -21,11 +21,11 @@ A edição sai toda quarta em [suplemento.substack.com](https://suplemento.subst
 
 ## Publicação automática a partir do Substack
 
-O robô `.github/workflows/publicar-do-substack.yml` (script `formato/publicar_do_substack.py`) olha o Substack às quartas, das 6h às 13h40 de Brasília, a cada 20 minutos, e uma vez por dia nos outros dias. Quando acha um post "Nº N · ..." que ainda não está no site, traz o rascunho do ramo `nN` para a `main`, grava o `url_substack`, acrescenta a entrada no `index.json` e roda o validador; o commit faz a Cloudflare publicar. Depois confere o texto do post contra o JSON e, se a editora corrigiu algo na hora de publicar, abre uma issue com as frases que mudaram, para o JSON ser acertado. Sem o ramo `nN`, ou se o validador recusar, nada é publicado e uma issue avisa. Para rodar na hora: aba Actions → "Publicar do Substack" → Run workflow.
+O robô `.github/workflows/publicar-do-substack.yml` (script `formato/publicar_do_substack.py`) olha o Substack às quartas, das 6h às 14h de Brasília, a cada 20 minutos, e uma vez por dia nos outros dias. O Substack recusa (HTTP 403) pedidos vindos das máquinas do GitHub, por isso o robô lê o Substack pela ponte do próprio site, `https://osuplemento.com.br/api/substack/` (`worker/index.js`, que só atende esse caminho e só lê o Substack); se a ponte falhar, tenta direto. Quando acha um post "Nº N · ..." que ainda não está no site, traz o rascunho do ramo `nN` para a `main`, grava o `url_substack`, acrescenta a entrada no `index.json` e roda o validador; o commit faz a Cloudflare publicar. Depois confere o texto do post contra o JSON e, se a editora corrigiu algo na hora de publicar, abre uma issue com as frases que mudaram, para o JSON ser acertado. Sem o ramo `nN`, ou se o validador recusar, nada é publicado e uma issue avisa. Para rodar na hora: aba Actions → "Publicar do Substack" → Run workflow.
 
 ## Publicação
 
-A Cloudflare (Workers Static Assets) publica a pasta `app/` a cada commit na `main`, conforme `wrangler.jsonc`. O resto do repositório não vai para o site. Endereço: https://suplemento-app.mbconde.workers.dev/
+A Cloudflare (Workers Static Assets) publica a pasta `app/` a cada commit na `main`, conforme `wrangler.jsonc`, junto com o pequeno Worker `worker/index.js`, que só responde em `/api/substack/*` (a ponte do robô). O resto do repositório não vai para o site. Endereço: https://suplemento-app.mbconde.workers.dev/
 
 ## Princípios do app
 

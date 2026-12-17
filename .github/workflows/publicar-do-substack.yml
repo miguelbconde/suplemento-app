@@ -5,10 +5,11 @@ name: Publicar do Substack
 
 on:
   schedule:
-    # Quartas, de 6h a 13h40 (Brasília), a cada 20 minutos.
-    - cron: '0,20,40 9-16 * * 3'
+    # Quartas, das 6h às 14h (Brasília), a cada 20 minutos. Minutos "quebrados"
+    # de propósito: o GitHub atrasa ou pula os agendamentos na hora cheia.
+    - cron: '11,31,51 9-16 * * 3'
     # Nos outros dias, uma vez por dia, para pegar publicação fora de hora.
-    - cron: '17 14 * * 0,1,2,4,5,6'
+    - cron: '43 13 * * 0,1,2,4,5,6'
   workflow_dispatch: {}
 
 permissions:

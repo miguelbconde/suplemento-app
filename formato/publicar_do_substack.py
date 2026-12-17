@@ -4,7 +4,10 @@
 Roda no GitHub Actions (.github/workflows/publicar-do-substack.yml), na `main`:
 
 1. Lê os posts do Substack (API do arquivo; se falhar, o RSS) e pega os que
-   têm título "Nº N · ...".
+   têm título "Nº N · ...". O Substack recusa (HTTP 403) pedidos vindos das
+   máquinas do GitHub, por isso a leitura passa primeiro pela ponte do próprio
+   site (osuplemento.com.br/api/substack/..., worker/index.js), que lê o
+   Substack a partir da rede da Cloudflare; só se ela falhar tenta direto.
 2. Para cada número que ainda não está em app/edicoes/index.json, procura o
    ramo de rascunho `nN`, traz o JSON da edição para a `main`, grava o
    `url_substack`, acrescenta a entrada no index e roda o validador.
@@ -20,6 +23,7 @@ import json, os, re, subprocess, sys, html, urllib.request, tempfile
 from pathlib import Path
 
 SUBSTACK = 'https://suplemento.substack.com'
+PONTE = os.environ.get('SUPLEMENTO_PONTE', 'https://osuplemento.com.br/api/substack')
 RAIZ = Path(__file__).resolve().parent.parent
 EDICOES = RAIZ / 'app' / 'edicoes'
 INDEX = EDICOES / 'index.json'
@@ -39,22 +43,42 @@ def git(*args, check=True):
     return r
 
 
+def ler_substack(qual):
+    """Texto de `qual` ('arquivo', 'feed' ou 'post/<slug>'): pela ponte, ou direto."""
+    direto = {
+        'arquivo': SUBSTACK + '/api/v1/archive?sort=new&limit=12',
+        'feed': SUBSTACK + '/feed',
+    }.get(qual) or SUBSTACK + '/api/v1/posts/' + qual.split('/', 1)[1]
+    erros = []
+    for url in (PONTE + '/' + qual, direto):
+        try:
+            return baixar(url)
+        except Exception as e:
+            erros.append(url + ': ' + str(e))
+    raise RuntimeError('não consegui ler o Substack (' + qual + '):\n  ' + '\n  '.join(erros))
+
+
 def posts_do_substack():
     """Lista [(numero, url, slug, titulo)] dos números publicados."""
     achados = []
     try:
-        arq = json.loads(baixar(SUBSTACK + '/api/v1/archive?sort=new&limit=12'))
+        arq = json.loads(ler_substack('arquivo'))
+        if isinstance(arq, dict):
+            arq = arq.get('posts') or []
         for p in arq:
-            achados.append((p.get('title', ''), p.get('canonical_url') or SUBSTACK + '/p/' + p['slug'], p.get('slug')))
+            if isinstance(p, dict) and p.get('slug'):
+                achados.append((p.get('title', ''), p.get('canonical_url') or SUBSTACK + '/p/' + p['slug'], p['slug']))
+        if not achados:
+            raise ValueError('a API do arquivo veio sem posts')
     except Exception as e:
         print('aviso: API do arquivo falhou (' + str(e) + '); tentando o RSS')
-        rss = baixar(SUBSTACK + '/feed')
+        rss = ler_substack('feed')
         for item in re.findall(r'<item>(.*?)</item>', rss, re.S):
             t = re.search(r'<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>', item, re.S)
             l = re.search(r'<link>(.*?)</link>', item, re.S)
             if t and l:
                 url = l.group(1).strip()
-                achados.append((html.unescape(t.group(1).strip()), url, url.rstrip('/').rsplit('/', 1)[-1]))
+                achados.append((html.unescape(t.group(1).strip()), url, url.split('?')[0].rstrip('/').rsplit('/', 1)[-1]))
     out = []
     for titulo, url, slug in achados:
         m = re.match(r'\s*N[ºo°]\s*(\d+)', titulo)
@@ -97,7 +121,7 @@ def frases(txt):
 def conferir(caminho_json, slug):
     """Frases do post que não aparecem no HTML gerado do JSON."""
     try:
-        post = json.loads(baixar(SUBSTACK + '/api/v1/posts/' + slug))
+        post = json.loads(ler_substack('post/' + slug))
         corpo = post.get('body_html') or ''
     except Exception as e:
         return None, 'não consegui ler o post para conferir (' + str(e) + ')'
@@ -137,7 +161,12 @@ def main():
     push = '--sem-push' not in sys.argv
     indice = json.loads(INDEX.read_text(encoding='utf-8'))
     publicados = {e['numero'] for e in indice['edicoes']}
-    pendentes = sorted(p for p in posts_do_substack() if p[0] not in publicados and p[0] >= 3)
+    try:
+        posts = posts_do_substack()
+    except Exception as e:
+        print('ERRO: ' + str(e))
+        return 1
+    pendentes = sorted(p for p in posts if p[0] not in publicados and p[0] >= 3)
     if not pendentes:
         print('Nada novo: o site já tem todos os números do Substack.')
         return 0

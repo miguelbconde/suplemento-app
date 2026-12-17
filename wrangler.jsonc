@@ -3,9 +3,14 @@
 	// O nome precisa ser igual ao do Worker criado no painel.
 	"name": "suplemento-app",
 	"compatibility_date": "2026-11-22",
+	// Só atende /api/substack/* (ponte do robô com o Substack); o resto do site
+	// sai direto da pasta app/, como antes.
+	"main": "./worker/index.js",
 	"assets": {
 		// Só a pasta app/ é publicada: formato/ e scripts ficam fora do site.
 		"directory": "./app",
-		"not_found_handling": "single-page-application"
+		"binding": "ASSETS",
+		"not_found_handling": "single-page-application",
+		"run_worker_first": ["/api/*"]
 	}
 }
