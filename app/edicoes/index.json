@@ -1,6 +1,11 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-23",
+   "numero": 7,
+   "titulo": "Piratas e guilhotinas"
+  },
+  {
    "data": "2026-12-16",
    "numero": 6,
    "titulo": "Jovens na tela, jovens na rua"

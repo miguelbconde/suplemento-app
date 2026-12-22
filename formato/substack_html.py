@@ -56,6 +56,21 @@ def main(src, dst):
                 for l in E['lancamentos']:
                     lk = (' → <a href="' + l['url'] + '">' + html.escape(l.get('rotulo_link','ler')) + '</a>') if l.get('url') else ''
                     out.append('<p><strong>Lançamentos.</strong> ' + md(l['texto']) + lk + '</p>\n')
+            if any(p.get('grupo') for p in E['prazos']):
+                # Desde o nº 7: prazos agrupados por leitor, com uma linha sobre o que cada chamada oferece
+                grupos = []
+                for p in E['prazos']:
+                    if p.get('grupo') not in grupos: grupos.append(p.get('grupo'))
+                def lig(p):
+                    pr = 'fluxo contínuo' if p['prazo'] == 'fluxo contínuo' else data_br(p['prazo'])
+                    desc = (': ' + md(p['descricao'])) if p.get('descricao') else ''
+                    return ('<li><strong>' + md(p['nome']) + '</strong> (' + md(p['promotor']) + ')' + desc +
+                            '. <strong>' + pr + '</strong> → <a href="' + p['url'] + '">' + html.escape(p.get('rotulo_link','edital')) + '</a></li>\n')
+                for g in grupos:
+                    ps = sorted([p for p in E['prazos'] if p.get('grupo') == g], key=lambda p: (p['prazo'] == 'fluxo contínuo', p['prazo']))
+                    out.append('<p><strong>' + html.escape(g or 'Outras chamadas') + '</strong></p>\n<ul>\n' + ''.join(lig(p) for p in ps) + '</ul>\n')
+                out.append('<p>Todas as chamadas abertas da área, com os links oficiais, estão na página <a href="https://suplemento.substack.com/p/editais-e-prazos">Editais e prazos</a>.</p>\n')
+                continue
             novas = [p for p in E['prazos'] if p.get('nova_na_semana')]
             resto = sorted([p for p in E['prazos'] if not p.get('nova_na_semana')], key=lambda p: p['prazo'])
             def li(p):

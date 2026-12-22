@@ -404,6 +404,14 @@
         "nova_na_semana": {
           "type": "boolean",
           "description": "Chamada que entrou nesta semana (vai sob 'Novas na semana')."
+        },
+        "grupo": {
+          "type": "string",
+          "description": "Opcional (desde o nº 7): grupo de leitores da chamada, como aparece no bloco de prazos (\"Para quem escreve\", \"Para artistas e gente da cultura\", \"Para quem pesquisa\"). Quando algum prazo tem grupo, o bloco sai agrupado."
+        },
+        "descricao": {
+          "type": "string",
+          "description": "Opcional (desde o nº 7): uma linha sobre o que a chamada oferece e a quem se destina."
         }
       }
     },

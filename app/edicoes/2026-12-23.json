@@ -1,0 +1,746 @@
+{
+ "formato": "1.1",
+ "numero": 7,
+ "data": "2026-12-23",
+ "titulo": "Piratas e guilhotinas",
+ "subtitulo": "Uma biblioteca clandestina some da rede, a Meta desmonta milhões de livros para treinar IA, e um rapper palestino conta três gerações da sua cidade",
+ "abertura": "Um livro pode sumir de muitos jeitos: tirado do ar, cortado ao meio para virar dado, esquecido numa cinemateca sem verba. E pode voltar, quando alguém se dá ao trabalho de guardá-lo, restaurá-lo ou simplesmente lê-lo de novo. Boa parte deste número anda nesse vaivém entre o que se perde e o que se resgata, do fim do Anna’s Archive aos manuscritos de Proust, dos filmes de Sara Gómez aos ensaios de Auerbach que reaparecem quase oitenta anos depois.",
+ "chamada_editais": "A Fundació Finestres oferece três bolsas de 25 mil euros, com temporada numa residência, a quem tem um ensaio em gestação, e um prêmio venezuelano paga 100 mil dólares a um romance em espanhol. Essas e mais de vinte chamadas para quem escreve, traduz, edita, cria e pesquisa estão no [nosso mural](https://suplemento.substack.com/p/editais-e-prazos).",
+ "secoes": [
+  {
+   "id": "repare",
+   "nome": "Repare",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-ja",
+   "nome": "Para ler já",
+   "acesso": "aberto"
+  },
+  {
+   "id": "livros",
+   "nome": "Livros",
+   "acesso": "aberto"
+  },
+  {
+   "id": "a-contrapelo",
+   "nome": "A contrapelo",
+   "acesso": "aberto",
+   "linha_do_fio": "O que a elite despreza, o que a máquina imita."
+  },
+  {
+   "id": "para-ler-com-calma",
+   "nome": "Para ler com calma",
+   "acesso": "aberto"
+  },
+  {
+   "id": "estante-academica",
+   "nome": "Da estante acadêmica",
+   "acesso": "aberto"
+  },
+  {
+   "id": "lancamentos-e-prazos",
+   "nome": "Prazos",
+   "acesso": "aberto"
+  },
+  {
+   "id": "notas",
+   "nome": "Notas da semana",
+   "acesso": "aberto"
+  }
+ ],
+ "topicos": [
+  {
+   "id": "n7-t01",
+   "secao": "repare",
+   "titulo": "Auerbach no exílio",
+   "verbetes": [
+    "n7-01"
+   ]
+  },
+  {
+   "id": "n7-t02",
+   "secao": "para-ler-ja",
+   "titulo": "Entre o pirata e a lâmina",
+   "verbetes": [
+    "n7-02",
+    "n7-03",
+    "n7-04"
+   ]
+  },
+  {
+   "id": "n7-t03",
+   "secao": "para-ler-ja",
+   "titulo": "Sara Gómez em quinze filmes",
+   "verbetes": [
+    "n7-05"
+   ]
+  },
+  {
+   "id": "n7-t04",
+   "secao": "para-ler-ja",
+   "titulo": "O futuro como refém",
+   "verbetes": [
+    "n7-06",
+    "n7-07"
+   ]
+  },
+  {
+   "id": "n7-t05",
+   "secao": "para-ler-ja",
+   "titulo": "Filmar para sobreviver",
+   "verbetes": [
+    "n7-08"
+   ]
+  },
+  {
+   "id": "n7-t06",
+   "secao": "para-ler-ja",
+   "titulo": "Quem fotografou Allende",
+   "verbetes": [
+    "n7-09"
+   ]
+  },
+  {
+   "id": "n7-t07",
+   "secao": "para-ler-ja",
+   "titulo": "Édipo no Líbano",
+   "verbetes": [
+    "n7-10"
+   ]
+  },
+  {
+   "id": "n7-t08",
+   "secao": "livros",
+   "titulo": "Marcelo Cohen fora de si",
+   "verbetes": [
+    "n7-11"
+   ]
+  },
+  {
+   "id": "n7-t09",
+   "secao": "livros",
+   "titulo": "Toni Morrison, editora",
+   "verbetes": [
+    "n7-12"
+   ]
+  },
+  {
+   "id": "n7-t10",
+   "secao": "livros",
+   "titulo": "Janet Malcolm, ausente",
+   "verbetes": [
+    "n7-13"
+   ]
+  },
+  {
+   "id": "n7-t11",
+   "secao": "a-contrapelo",
+   "titulo": "A Copa da Cúmbia",
+   "verbetes": [
+    "n7-14"
+   ]
+  },
+  {
+   "id": "n7-t12",
+   "secao": "a-contrapelo",
+   "titulo": "Frank Miller no escuro",
+   "verbetes": [
+    "n7-15"
+   ]
+  },
+  {
+   "id": "n7-t13",
+   "secao": "a-contrapelo",
+   "titulo": "Poesia sem poeta",
+   "verbetes": [
+    "n7-16"
+   ]
+  },
+  {
+   "id": "n7-t14",
+   "secao": "para-ler-com-calma",
+   "titulo": "Malinowski e as condições do relato",
+   "verbetes": [
+    "n7-17"
+   ]
+  },
+  {
+   "id": "n7-t15",
+   "secao": "estante-academica",
+   "titulo": "Sontag e o tempo da aids",
+   "verbetes": [
+    "n7-18"
+   ]
+  }
+ ],
+ "verbetes": [
+  {
+   "secao": "repare",
+   "papel": "principal",
+   "citacao": "A notícia é esta: há onze textos novos de Auerbach!",
+   "conferencia": "Francesco Valagussa, Doppiozero, lido inteiro por leitura direta. Trecho original: «La notizia è questa: ci sono undici nuovi testi di Auerbach!». Autoria corrigida: o feed atribuía o texto a Anita Romanello. Acesso: aberto.",
+   "resumo": "**Francesco Valagussa** apresenta *Letteratura, guerra e storia dell’Europa. Saggi dall’esilio*, que a Marsilio acaba de lançar com organização de **Christian Rivoletti**: onze textos de **Erich Auerbach** escritos em Istambul entre 1938 e 1947, enquanto o filólogo judeu alemão esperava a Europa acabar de se destruir. São conferências e ensaios para o público turco em que a crítica literária vira diagnóstico histórico. A literatura aparece ali como coisa material, que precisa ser produzida e vendida. A guerra deixa de ser assunto de generais e passa a ser de todos. Valagussa mostra um Auerbach mais áspero e mais político do que o de *Mimesis*, que pensa o romance e a nação sob ameaça. A pergunta que fica é se o grande livro sobre a representação da realidade nasceu como resposta a ela.",
+   "autor": "Francesco Valagussa",
+   "figura": "Erich Auerbach, Letteratura, guerra e storia dell’Europa",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/auerbach-dalla-turchia",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "crítica",
+    "teoria literária"
+   ],
+   "regiao": "Europa Ocidental",
+   "regiao_obs": "textos escritos no exílio turco",
+   "id": "n7-01"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Uma das realidades incômodas de construir um bem comum digital é que o capital também tem acesso a ele.",
+   "conferencia": "JD Scott, “In Defense of Stealing My Books”, Substack, 20/12/2026, newsletter lida inteira no e-mail da redação. Trecho original: “One of the uncomfortable realities of constructing a digital commons is that capital has access to it, too.” Fim do Anna’s Archive: anúncio de 17/12; os operadores dizem ter perdido o acesso a servidores e dados, sem saber quem está por trás. Acesso: aberto.",
+   "resumo": "O Anna’s Archive, o maior buscador de livros e artigos piratas da internet, anunciou que vai sair do ar depois de perder o acesso a seus servidores. Ainda não se sabe quem está por trás disso. O escritor americano **JD Scott**, autor de contos e poemas que circulam nesses acervos, não defende a pirataria como modelo, mas aponta onde está o problema maior. As empresas de inteligência artificial usaram os mesmos acervos para treinar seus modelos e agora cobram pelo resultado. O leitor que baixa um livro que não pode comprar e a empresa que se apropria de milhões deles, argumenta, não fazem a mesma coisa.",
+   "autor": "JD Scott",
+   "figura": "Anna’s Archive, bibliotecas piratas",
+   "veiculo": "JD Scott",
+   "veiculo_complemento": "Substack",
+   "url": "https://jdscott.substack.com/p/in-defense-of-stealing-my-books",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "edição",
+    "tecnologia"
+   ],
+   "regiao": "América do Norte",
+   "id": "n7-02"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "a Meta trocou a pirataria pela guilhotina. Documentos que vieram a público na semana passada, num processo movido por autores contra a empresa, revelam o Projeto Vellum: comprar até 20 milhões de livros impressos, cortar a lombada, escanear as páginas para treinar IA e destruir os exemplares em seguida. A mudança de rota veio depois que a Justiça americana decidiu, em 2025, no caso contra a Anthropic, que escanear livros comprados é uso legítimo e usar livros piratas não é. Até outubro de 2025, 1,23 milhão de livros já tinham passado pela lâmina.",
+   "conferencia": "PublishNews, Redação, 17/12/2026, leitura direta. Kadrey v. Meta; documentos revelados pela 404 Media e pelo Guardian em 16/12. Plano de até 20 milhões de livros; 2,39 milhões comprados e 1,23 milhão digitalizados até outubro de 2025; virada ligada à decisão de 2025 no caso contra a Anthropic. Acesso: aberto.",
+   "autor": "Redação PublishNews",
+   "figura": "Meta, Projeto Vellum",
+   "veiculo": "PublishNews",
+   "url": "https://www.publishnews.com.br/materias/2026/12/17/meta-processo-livros/",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "edição",
+    "tecnologia"
+   ],
+   "regiao": "Brasil",
+   "regiao_obs": "veículo brasileiro; caso nos EUA",
+   "id": "n7-03"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "nos anos 2000, o Brasil tentou outro caminho. **Célio Turino**, secretário no ministério de Gilberto Gil, lembra o programa que deu estúdios com software livre a milhares de Pontos de Cultura e pôs licenças Creative Commons no site do governo, até ser desmontado em 2011.",
+   "conferencia": "Célio Turino, “Cultura Digital: Quando o Brasil ousou”, Outras Palavras, 18/12/2026, leitura direta. Rede de cerca de 100 Pontos na primeira etapa a 3.500 em 2010; licenças Creative Commons retiradas do site do MinC em 1º/01/2011. Acesso: aberto.",
+   "autor": "Célio Turino",
+   "figura": "Cultura Digital, Pontos de Cultura",
+   "veiculo": "Outras Palavras",
+   "url": "https://outraspalavras.net/descolonizacoes/cultura-digital-quando-o-brasil-ousou/",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "políticas culturais",
+    "tecnologia"
+   ],
+   "regiao": "Brasil",
+   "id": "n7-04"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Recuperar uma obra dispersa e vulnerável mais de cinco décadas depois.",
+   "conferencia": "Rialta Staff, 21/12/2026, texto colado pelo editor e lido inteiro. Trecho original: “recuperar una obra dispersa y vulnerable más de cinco décadas después”. Acesso: aberto.",
+   "resumo": "A Criterion lançou em blu-ray *Sara Gómez’s Revolutionary Cuba*, número 50 da série Eclipse, com quinze filmes de **Sara Gómez** (1942–1974), a primeira cubana a dirigir um longa de ficção. Estão ali *De cierta manera*, que ela não chegou a terminar: morreu aos 31 anos, e os colegas concluíram o filme, lançado em 1977. E catorze documentários curtos, de 1964 a 1973, que interrogam raça, gênero e classe na Cuba posterior a 1959. A restauração reuniu arquivos de vários países. A *Rialta* lembra que preservar esse cinema tem sido uma batalha dentro da própria Cuba, onde os acervos do ICAIC enfrentam décadas de precariedade.",
+   "autor": "Redação Rialta",
+   "assinatura": "Redação da Rialta",
+   "figura": "Sara Gómez",
+   "veiculo": "Rialta",
+   "url": "https://rialta.org/sara-gomez-revolutionary-cuba-criterion-collection/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Caribe",
+   "id": "n7-05"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Sinto que o futuro está sendo mantido refém.",
+   "conferencia": "Entrevista de Tamer Nafar a Bhakti Shringarpure, Radical Books Collective, 18/12/2026, leitura direta. Trecho original (Nafar): “I feel like the future is being held hostage.” Acesso: aberto.",
+   "resumo": "O rapper palestino **Tamer Nafar**, há duas décadas uma das vozes do hip-hop árabe, estreia na escrita com *3Gs: An Imaginary Memoir*. O livro é narrado por três gerações: o pai, nascido três anos depois da Nakba de 1948, o próprio Nafar e uma filha imaginada, que nas últimas páginas vive num futuro especulativo. Em entrevista a **Bhakti Shringarpure**, ele fala de Lyd, a cidade onde cresceu, perto de Tel Aviv, de raiva e masculinidade, e de pais e filhos que não conseguiam conversar. E diz, sem rodeios, que tem medo do que vem agora.",
+   "autor": "Bhakti Shringarpure",
+   "assinatura": "Tamer Nafar, em conversa com Bhakti Shringarpure",
+   "figura": "Tamer Nafar, 3Gs: An Imaginary Memoir",
+   "veiculo": "Radical Books Collective",
+   "url": "https://www.radicalbookscollective.com/p/the-future-is-being-held-hostage",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música",
+    "literatura"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "id": "n7-06"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "linha": "no Uruguai, um tambor fez papel parecido. **Mariana Giacobbe** ouve tamboreiros e pesquisadores do candombe, a tradição afro-uruguaia que, como diz um deles, falava quando não havia liberdade de expressão.",
+   "conferencia": "Mariana Giacobbe, “Is candombe left wing?”, Africa Is a Country, leitura direta. Trecho: “when there was no freedom of speech, the drum spoke”. Acesso: aberto.",
+   "autor": "Mariana Giacobbe",
+   "figura": "candombe",
+   "veiculo": "Africa Is a Country",
+   "url": "https://africasacountry.com/2026/12/is-candombe-left-wing",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música"
+   ],
+   "regiao": "América Latina",
+   "id": "n7-07"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "A esperança não significa que algo bom aconteça.",
+   "conferencia": "Entrevista de Pegah Ahangarani a Aloma Rodríguez, Letras Libres, 18/12/2026, leitura direta. Trecho original: “La esperanza no significa que algo bueno suceda.” Acesso: aberto.",
+   "resumo": "A atriz e cineasta iraniana **Pegah Ahangarani** conversa com **Aloma Rodríguez** sobre filmar quando o próprio país se fecha. O cinema aparece para ela como a única ligação que ainda lhe resta com o Irã, e o filme novo, como uma carta à filha. Sem grandes declarações, a entrevista mostra o custo cotidiano de fazer arte sob vigilância e longe de casa, e uma ideia de esperança que não depende de final feliz. É também um bom antídoto para a imagem única que chega daqui sobre o cinema iraniano.",
+   "autor": "Aloma Rodríguez",
+   "assinatura": "Pegah Ahangarani, em conversa com Aloma Rodríguez",
+   "figura": "Pegah Ahangarani",
+   "veiculo": "Letras Libres",
+   "url": "https://letraslibres.com/cine-tv/entrevista-con-pegah-ahangarani-filmar-es-la-unica-cosa-que-tengo-ahora-para-sobrevivir-y-conectarme-con-mi-pais/18/12/2026/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "cinema"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "regiao_obs": "Irã",
+   "id": "n7-08"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "Deixe a câmera, companheiro, e pegue uma metralhadora.",
+   "conferencia": "Pedro Schwarze, El País (Chile), 21/12/2026, texto colado pelo editor e lido inteiro. Trecho original (Allende, segundo Vargas na gravação): “deje la cámara, compañero, y tome una metralleta”. Acesso: cota a conferir na aba anônima.",
+   "resumo": "A foto de **Salvador Allende** de capacete e fuzil em La Moneda, em 11 de setembro de 1973, ganhou o World Press Photo de 1974 sem autor conhecido. Em 2007, o crédito foi dado a Orlando Lagos, fotógrafo da presidência. **Pedro Schwarze** reconstitui a investigação de Pascale Bonnefoy, no *Ciper*, que aponta outro nome: **Leopoldo Víctor Vargas**, sargento da Força Aérea, que vendeu as imagens às escondidas ao *New York Times* por três mil dólares. Há uma fita com o testemunho dele e o relato do correspondente que pagou. O World Press Photo recuou, mas só até “atribuição disputada”. Falta um passo para fechar a história de uma das imagens mais célebres do século.",
+   "autor": "Pedro Schwarze",
+   "figura": "Salvador Allende",
+   "veiculo": "El País",
+   "url": "https://elpais.com/chile/2026-12-21/la-fotografia-de-allende-que-dio-la-vuelta-al-mundo-y-una-autoria-que-sigue-sin-resolverse.html",
+   "lingua": "es",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "fotografia",
+    "história"
+   ],
+   "regiao": "América Latina",
+   "id": "n7-09"
+  },
+  {
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "citacao": "A guerra cega.",
+   "conferencia": "Massimo Marino, “Edipo in Libano”, Doppiozero, leitura direta. Trecho original: “La guerra accieca.” Acesso: aberto.",
+   "resumo": "**Massimo Marino** viu a montagem de **Marco Lorenzi** para *Incendi*, de **Wajdi Mouawad**: dois gêmeos seguem as pistas deixadas pela mãe e descobrem, na guerra civil libanesa, uma origem que repete Édipo ponto por ponto. Marino lê a peça como tragédia em que a verdade fica escondida e não se pode confessar, e em que as identidades são caminhos, cruzamentos e violências, e não essências. A crítica acompanha as escolhas da encenação e pergunta o que esse mito contado em árabe e francês ainda tem a dizer a uma plateia italiana.",
+   "autor": "Massimo Marino",
+   "figura": "Wajdi Mouawad, Incendi",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/edipo-in-libano",
+   "lingua": "it",
+   "acesso_fonte": "aberto",
+   "area": [
+    "teatro"
+   ],
+   "regiao": "Oriente Médio e mundo árabe",
+   "regiao_obs": "Líbano, em montagem italiana",
+   "id": "n7-10"
+  },
+  {
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "O estilo era o lugar decisivo da ética.",
+   "conferencia": "Darío Steimberg e Diego Peller, Otra Parte, leitura direta. Trecho original: “el estilo era el lugar decisivo de la ética, a la vez emblema, posición e identidad; el primer compromiso del escritor” (reduzido na tradução). Acesso: aberto.",
+   "resumo": "Tradutor prolífico e romancista de mundos inventados, **Marcelo Cohen** é um dos escritores argentinos mais singulares e menos lidos no Brasil. Por ocasião de *Fuera de sí* (Entropía, 2026), reunião de seus escritos sobre narrativa, **Darío Steimberg** e **Diego Peller** conversam sobre a obra dele em forma de diálogo, com afinidades, implicâncias e uma boa dose de humor portenho. O centro da conversa é uma ideia que Cohen sustenta há décadas: escrever bem não é enfeite, é posição no mundo. Para quem ainda não leu Cohen, serve de porta de entrada; para quem leu, de briga.",
+   "autor": "Darío Steimberg e Diego Peller",
+   "figura": "Marcelo Cohen, Fuera de sí",
+   "veiculo": "Otra Parte",
+   "url": "https://www.revistaotraparte.com/discusion/salir-de-si-un-dialogo-incesante-a-proposito-de-los-escritos-sobre-narrativa-de-marcelo-cohen/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "literatura",
+    "crítica"
+   ],
+   "regiao": "América Latina",
+   "id": "n7-11"
+  },
+  {
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "Até pouco tempo atrás, a passagem de Toni Morrison como editora na Random House era um mistério.",
+   "conferencia": "Tiana Reid, “Word-Work”, n+1, n. 55; só a abertura é aberta, o resto foi colado pelo editor. Trecho original: “Until recently, Toni Morrison’s time editing at Random House was something of a mystery.” Acesso: paywall.",
+   "resumo": "Antes de ser a autora de *Amada*, **Toni Morrison** passou anos editando livros dos outros, sobretudo de autores negros, na Random House. **Tiana Reid** reconstitui esse trabalho de bastidor e mostra uma Morrison que se recusava a posar de líder e preferia falar em “trabalho de palavra”, uma força coletiva em que o compromisso com os outros vinha antes do nome na capa. O ensaio ajuda a pensar a edição como forma de política e o editor como coautor invisível.",
+   "autor": "Tiana Reid",
+   "figura": "Toni Morrison",
+   "veiculo": "n+1",
+   "url": "https://www.nplusonemag.com/issue-55/reviews/word-work/",
+   "lingua": "en",
+   "acesso_fonte": "paywall",
+   "area": [
+    "edição",
+    "literatura"
+   ],
+   "regiao": "América do Norte",
+   "id": "n7-12"
+  },
+  {
+   "secao": "livros",
+   "papel": "principal",
+   "citacao": "Talvez Malcolm simplesmente entendesse bem o bastante o próprio produto para nunca se deixar virar personagem de ninguém.",
+   "conferencia": "Anthony Cummins, The Guardian, 21/12/2026, texto colado pelo editor e lido inteiro. Trecho original: “perhaps Malcolm simply understood her product well enough never to let herself become anyone else’s character”. Acesso: aberto.",
+   "resumo": "**Janet Malcolm** recusava entrevistas e dizia que sua obra falava por ela. **Eve Sneider**, que organizou o arquivo da jornalista em Yale quando era estudante, levou a recusa ao pé da letra e escreveu *The Absent Woman* a partir dos papéis e dos textos. **Anthony Cummins** não se convence. Para ele, o livro é uma visita deslumbrada ao currículo de Malcolm; o arquivo rende pouco, e a própria Sneider admite que ele é muitas vezes tedioso; e a prosa da biógrafa, cheia de clichês, destoa da frieza elegante da biografada. O melhor da resenha está no que o livro deixa solto: o processo de Jeffrey Masson, em que um longo monólogo foi montado a partir de dezenas de conversas, e o marido e editor que livrava os textos dela da checagem da *New Yorker*.",
+   "autor": "Anthony Cummins",
+   "figura": "Janet Malcolm, The Absent Woman",
+   "veiculo": "The Guardian",
+   "url": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "jornalismo",
+    "biografia"
+   ],
+   "regiao": "América do Norte",
+   "id": "n7-13"
+  },
+  {
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Os protagonistas são os próprios músicos, não tanto o cantor.",
+   "conferencia": "Felipe Maia, The Guardian, 16/12/2026, texto colado pelo editor e lido inteiro. Trecho original (Gerardo “El Gera” López): “the protagonists are the musicians themselves, not so much the frontman, the singer”. Acesso: aberto.",
+   "resumo": "Em Buenos Aires, a final mais disputada do fim de semana não tinha Messi. Tinha dois tecladistas de cúmbia frente a frente, numa jaula com barras de energia de videogame, diante de cerca de 15 mil pessoas com bandeiras e guarda-chuvas, como numa arquibancada. **Felipe Maia** conta como o Mundial de los Tecladistas saiu das festas do coletivo Sin Miedo e virou febre nas redes. Conta também como a cúmbia, tratada por décadas como brega pela elite portenha e até tirada da TV em 2001, volta ao centro sob a recessão de Milei. O texto lembra que a Argentina é maior que Buenos Aires.",
+   "autor": "Felipe Maia",
+   "figura": "Mundial de los Tecladistas, cúmbia",
+   "veiculo": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "música"
+   ],
+   "regiao": "América Latina",
+   "id": "n7-14"
+  },
+  {
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Em Miller, a escuridão é o palco em que um indivíduo pode exercer a própria lei.",
+   "conferencia": "Soledad Castro Lazaroff, “El monstruo ha muerto”, Brecha, leitura direta. Trecho original: “En Miller, en cambio, la oscuridad es el escenario en el que un individuo puede ejercer su propia ley.” Acesso: aberto.",
+   "resumo": "**Soledad Castro Lazaroff** começa pela confissão: há algo de vergonhoso, para uma feminista, no fascínio pela obra de **Frank Miller**. Com a morte do autor de *Sin City* e *O Cavaleiro das Trevas*, ela recusa tanto o elogio fúnebre quanto o cancelamento e volta aos quadrinhos para entender o que neles atrai e incomoda ao mesmo tempo: a cidade como sombra, o herói como juiz de si mesmo, a violência como estilo. O texto prefere deixar as contradições em aberto a resolvê-las.",
+   "autor": "Soledad Castro Lazaroff",
+   "figura": "Frank Miller",
+   "veiculo": "Brecha",
+   "url": "https://brecha.com.uy/el-monstruo-ha-muerto/",
+   "lingua": "es",
+   "acesso_fonte": "aberto",
+   "area": [
+    "quadrinhos"
+   ],
+   "regiao": "América Latina",
+   "id": "n7-15"
+  },
+  {
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "citacao": "Eu estava convencido de que meu próprio subterfúgio seria facilmente detectado.",
+   "conferencia": "Catherine Lalonde, Le Devoir, 17/12/2026, texto colado pelo editor e lido inteiro. Trecho original (Ouellette): “J’étais persuadé que mon propre subterfuge serait aisément repéré”. Acesso: cota a conferir na aba anônima.",
+   "resumo": "Um dos cinco finalistas do Prêmio de Poesia da Radio-Canada de 2026 foi escrito pelo ChatGPT e assinado por uma poeta innu que não existe. O autor da fraude, o escritor **Francis Ouellette**, já venceu o prêmio duas vezes. Ele quis testar o júri diante da IA e de um suposto viés a favor de certas identidades, e para isso pediu à máquina que imitasse autoras innus reais. **Catherine Lalonde** relata o caso e a confusão que veio depois: um finalista real teve de provar que escreve, e autoras innus se disseram indignadas. Fica a questão do que um júri julga quando lê às cegas.",
+   "autor": "Catherine Lalonde",
+   "figura": "Francis Ouellette, Prêmio de Poesia Radio-Canada",
+   "veiculo": "Le Devoir",
+   "url": "https://www.ledevoir.com/lire/1033193/poeme-ecrit-ia-finaliste-prix-creation-radio-canada",
+   "lingua": "fr",
+   "acesso_fonte": "parcial",
+   "nota_acesso": "cota de textos grátis no site",
+   "area": [
+    "poesia",
+    "tecnologia"
+   ],
+   "regiao": "América do Norte",
+   "id": "n7-16"
+  },
+  {
+   "secao": "para-ler-com-calma",
+   "papel": "principal",
+   "citacao": "Nenhum relato escapa às condições em que foi feito.",
+   "conferencia": "Vincent Ialenti, The MIT Press Reader, trecho adaptado de Longstorming, leitura direta. Trecho original: “No account escapes the conditions of its making.” Acesso: aberto.",
+   "resumo": "Nas monografias sobre as ilhas Trobriand, **Bronisław Malinowski** é o pai da antropologia moderna: paciente, metódico, atento ao ponto de vista do nativo. No diário publicado depois da morte dele, aparece outro homem, inquieto, irritadiço, ansioso, mesquinho e sozinho. **Vincent Ialenti** parte desse contraste, num trecho adaptado de *Longstorming*, para pensar o que o trabalho de campo deixa de fora dos textos que produz. Nas monografias, os espíritos falam, os fantasmas aparecem e os mortos ficam, e o antropólogo registra tudo isso com calma. No diário, a calma desaparece. Ialenti não quer derrubar Malinowski nem absolvê-lo. Quer mostrar que todo conhecimento traz as marcas de quem o produziu, do cansaço, da solidão e dos preconceitos do momento. E pergunta o que isso significa para quem hoje escreve sobre o futuro distante com a mesma confiança com que Malinowski escrevia sobre o outro. É um ensaio longo, de leitura lenta, que serve tanto a antropólogos quanto a quem escreve qualquer tipo de relato.",
+   "autor": "Vincent Ialenti",
+   "figura": "Bronisław Malinowski",
+   "veiculo": "The MIT Press Reader",
+   "url": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "antropologia"
+   ],
+   "regiao": "Global",
+   "regiao_obs": "Melanésia",
+   "id": "n7-17"
+  },
+  {
+   "secao": "estante-academica",
+   "papel": "principal",
+   "citacao": "O limite da melancolia é a imobilidade e a consequência da imobilidade é a cumplicidade com a consumação da tragédia.",
+   "conferencia": "Híkaro de Castro Dias Ferreira (UFRJ), “Susan Sontag à beira da história: figurações do tempo durante a crise da AIDS”, Ipotesi, v. 30, n. 1, 2026, PDF lido inteiro; citação literal. Acesso: aberto.",
+   "resumo": "Nos diários dos anos 1980, **Susan Sontag** anotou os nomes de 99 mortos pela aids. **Híkaro de Castro Dias Ferreira** lê essa lista e os textos de Sontag sobre a epidemia como um problema de tempo: como contar a história enquanto ela acontece, e acontece com você. A crise, argumenta, levou ao limite a melancolia como forma de enquadrar o tempo e a história, e obrigou Sontag a sair dela. O artigo junta crítica literária, teoria da história e escrita de si, e dá a uma frase do diário um peso inesperado: o tempo existe para que nem tudo aconteça de uma só vez.",
+   "autor": "Híkaro de Castro Dias Ferreira",
+   "figura": "Susan Sontag",
+   "veiculo": "Ipotesi",
+   "veiculo_complemento": "UFJF",
+   "url": "https://periodicos.ufjf.br/index.php/ipotesi/article/view/53326",
+   "lingua": "pt",
+   "acesso_fonte": "aberto",
+   "area": [
+    "crítica",
+    "teoria da história"
+   ],
+   "regiao": "Brasil",
+   "id": "n7-18"
+  }
+ ],
+ "lancamentos": [],
+ "prazos": [
+  {
+   "nome": "Bolsas Finestres de Ensaio",
+   "promotor": "Fundació Finestres",
+   "publico": "escritores",
+   "prazo": "2027-01-29",
+   "url": "https://www.escritores.org/recursos-para-escritores/42399-vii-becas-finestres-de-ensayo",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve",
+   "descricao": "três bolsas de 25 mil euros cada, mais uma temporada na residência literária da fundação, para desenvolver um projeto de ensaio ou crônica",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Prêmio Internacional de Novela Curta Francisco Ayala",
+   "promotor": "Editorial Verbum",
+   "publico": "escritores",
+   "prazo": "2027-01-31",
+   "url": "https://www.escritores.org/recursos-para-escritores/42295-iv-premio-internacional-de-novela-corta-francisco-ayala",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve",
+   "descricao": "novela inédita em espanhol, de qualquer nacionalidade; 6 mil euros e publicação"
+  },
+  {
+   "nome": "Prêmio Rómulo Gallegos",
+   "promotor": "CELARG, Venezuela",
+   "publico": "editoras e autores",
+   "prazo": "2027-02-28",
+   "url": "https://www.escritores.org/recursos-para-escritores/42403-xxii-premio-internacional-de-novela-romulo-gallegos",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve",
+   "descricao": "100 mil dólares para um romance publicado em espanhol em 2025 ou 2026; vale passar adiante para editoras e autores hispano-americanos",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Prêmio Aura Estrada",
+   "promotor": "Borchard Foundation",
+   "publico": "escritoras de 18 a 35 anos",
+   "prazo": "2027-05-02",
+   "url": "https://borchardlit.org/convocatoria",
+   "rotulo_link": "convocatória",
+   "grupo": "Para quem escreve",
+   "descricao": "para escritoras de 18 a 35 anos que vivam nas Américas e escrevam prosa em espanhol; 20 mil dólares em dois anos, residências de escrita e publicação na *Granta en español*",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Seed Award",
+   "promotor": "Prince Claus Fund",
+   "publico": "artistas do Sul global",
+   "prazo": "2027-01-11",
+   "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+   "rotulo_link": "chamada",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "5 mil euros para cem artistas e agentes culturais do Sul global com até cinco anos de carreira; fecha antes do prazo se chegar a 2 mil inscrições"
+  },
+  {
+   "nome": "Funarte Aberta: Livraria Mário de Andrade",
+   "promotor": "Funarte",
+   "publico": "escrita e edição",
+   "prazo": "2027-08-31",
+   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/programa-funarte-aberta/programa-funarte-aberta-2026-ocupacao-dos-espacos-culturais-da-funarte-livraria-mario-de-andrade",
+   "rotulo_link": "edital",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "propostas para ocupar a livraria em São Paulo com eventos de escrita e edição"
+  },
+  {
+   "nome": "Coletânea *Como estudamos as violências?*: capítulos",
+   "promotor": "CLAEC e-Books",
+   "publico": "pesquisadores",
+   "prazo": "2026-12-31",
+   "url": "https://publicar.claec.org/editora/pt_BR/chapter-calls/como-estudamos-as-violencias/submit",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "capítulos em português, espanhol, inglês ou francês"
+  },
+  {
+   "nome": "Conferência Europeia de Estudos Africanos, Lisboa: comunicações",
+   "promotor": "ECAS",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-04",
+   "url": "https://www.ecasconference.org/2027/call-for-papers/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "comunicações para painéis do congresso de julho de 2027"
+  },
+  {
+   "nome": "Edital Comunicar Ciência",
+   "promotor": "FAPESP",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-06",
+   "url": "https://fapesp.br/18498",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas de divulgação científica"
+  },
+  {
+   "nome": "Bolsas de Produtividade, Chamada 33/2026",
+   "promotor": "CNPq",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-07",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas de produtividade em pesquisa"
+  },
+  {
+   "nome": "Congresso Internacional de Americanistas, Medellín",
+   "promotor": "Universidad Pontificia Bolivariana",
+   "publico": "pesquisadores e artistas",
+   "prazo": "2027-01-10",
+   "url": "https://contemporaryand.com/ptbr/opportunities/artistic-resonances-in-latin-america-and-the-caribbean-politics-identities-and-practices-in-the-arts-from-the-pre-colonial-to-the-contemporary",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "simpósio sobre artes na América Latina e no Caribe, em julho de 2027"
+  },
+  {
+   "nome": "Pós-Doutorado Sênior",
+   "promotor": "FAPERJ",
+   "publico": "doutores",
+   "prazo": "2027-01-14",
+   "url": "https://www.faperj.br/?id=1167.7.4",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas com supervisão no estado do Rio"
+  },
+  {
+   "nome": "By the Book 12, “Publishing Futures”",
+   "promotor": "Oxford Brookes",
+   "publico": "pesquisadores e editores",
+   "prazo": "2027-01-22",
+   "url": "https://www.oxfordpublish.org/conference/by_the_book12/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "congresso sobre o futuro da edição de livros, aberto a pesquisadores, editores e professores"
+  },
+  {
+   "nome": "dossiê “Do Livro ao Palco”",
+   "promotor": "*Gragoatá*, UFF",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-31",
+   "url": "https://anpoll.org.br/2022/revista-gragoata-abre-chamada-de-artigos-para-o-dossie-do-livro-ao-palco-prosa-poesia-e-teatralidade/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "sobre prosa, poesia e teatralidade"
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Proust fica em Paris.",
+   "texto": "A Biblioteca Nacional da França comprou na Sotheby’s, por 7,7 milhões de euros, quase 900 manuscritos de Marcel Proust que estavam com os herdeiros de Suzy Mante-Proust. O Estado, a LVMH e a AXA ajudaram a pagar, e 3.145 doadores juntaram 546.946 euros numa subscrição pública. Com eles, a BnF passa a guardar cerca de 95% dos manuscritos de Proust, abertos a pesquisadores no segundo semestre de 2027 (16/12).",
+   "url": "https://rialta.org/biblioteca-nacional-francia-900-manuscritos-marcel-proust/",
+   "rotulo_link": "Rialta"
+  },
+  {
+   "titulo": "Riobaldo em inglês, de novo.",
+   "texto": "O *Grande sertão: veredas* ganha nova tradução para o inglês, de Alison Entrekin, com o título *Vastlands: The Crossing* e introdução de Colm Tóibín. Sai em 19 de janeiro pela Simon & Schuster nos Estados Unidos e pela Bloomsbury no Reino Unido, com 544 páginas. A tradução anterior, de 1963, se chamava *The Devil to Pay in the Backlands*.",
+   "url": "https://www.simonandschuster.com/books/Vastlands-The-Crossing/Joao-Guimaraes-Rosa/9781668091586",
+   "rotulo_link": "Simon & Schuster"
+  },
+  {
+   "titulo": "Márta Mészáros (1931–2026).",
+   "texto": "Morreu em 18/12, aos 95 anos, a cineasta húngara que foi a primeira mulher a ganhar o Urso de Ouro de Berlim, com *Adoção* (1975), e que levou o Grande Prêmio do Júri em Cannes com *Diário para meus filhos* (1984). Filmou como poucos a vida das mulheres sob o socialismo.",
+   "url": "https://www.budapestreporter.com/marta-meszaros-dies-95-golden-bear-cannes/",
+   "rotulo_link": "Budapest Reporter"
+  },
+  {
+   "titulo": "Mongane Wally Serote.",
+   "texto": "O poeta sul-africano, ex-poeta laureado do país e voz da poesia negra contra o apartheid, é lembrado por Kwame Dawes no *Brittle Paper* (18/12).",
+   "url": "https://brittlepaper.com/2026/12/mongane-wally-serote-a-remembrance-by-kwame-dawes/",
+   "rotulo_link": "Brittle Paper"
+  },
+  {
+   "titulo": "Nino Haratischwili premiada.",
+   "texto": "A escritora georgiano-alemã recebeu em Düsseldorf, em 12/12, o Prêmio Heinrich Heine, de 50 mil euros.",
+   "url": "https://chytomo.com/en/georgian-writer-nino-haratischwili-receives-germany-s-heinrich-heine-prize-for-exploring-post-soviet-repression/",
+   "rotulo_link": "Chytomo"
+  },
+  {
+   "titulo": "Venclova, poeta do ano.",
+   "texto": "O lituano Tomas Venclova venceu o Prêmio Internacional de Poesia Joan Margarit de 2026.",
+   "url": "https://chytomo.com/en/lithuanian-poet-and-former-soviet-dissident-who-wrote-about-russia-s-war-against-ukraine-wins-spain-s-international-poetry-prize/",
+   "rotulo_link": "Chytomo"
+  },
+  {
+   "titulo": "Cem livros africanos.",
+   "texto": "O *Brittle Paper* publicou em 21/12 sua nona lista anual dos 100 livros africanos notáveis do ano, com autores de 25 países.",
+   "url": "https://brittlepaper.com/2026/12/brittle-paper-announces-the-100-notable-african-books-of-2026/",
+   "rotulo_link": "Brittle Paper"
+  }
+ ],
+ "destaques_por_dia": {
+  "2026-12-23": [
+   "n7-t01",
+   "n7-t02",
+   "n7-t11"
+  ],
+  "2026-12-24": [
+   "n7-t04",
+   "n7-t09",
+   "n7-t13"
+  ],
+  "2026-12-25": [
+   "n7-t03",
+   "n7-t08",
+   "n7-t12"
+  ],
+  "2026-12-26": [
+   "n7-t15"
+  ],
+  "2026-12-27": [
+   "notas"
+  ],
+  "2026-12-28": [
+   "n7-t06",
+   "n7-t10",
+   "n7-t05"
+  ],
+  "2026-12-29": [
+   "n7-t14",
+   "n7-t07"
+  ]
+ },
+ "url_substack": "https://suplemento.substack.com/p/n-7-piratas-e-guilhotinas"
+}
