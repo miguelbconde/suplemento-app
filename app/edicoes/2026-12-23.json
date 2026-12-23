@@ -4,7 +4,7 @@
  "data": "2026-12-23",
  "titulo": "Piratas e guilhotinas",
  "subtitulo": "Uma biblioteca clandestina some da rede, a Meta desmonta milhões de livros para treinar IA, e um rapper palestino conta três gerações da sua cidade",
- "abertura": "Um livro pode sumir de muitos jeitos: tirado do ar, cortado ao meio para virar dado, esquecido numa cinemateca sem verba. E pode voltar, quando alguém se dá ao trabalho de guardá-lo, restaurá-lo ou simplesmente lê-lo de novo. Boa parte deste número anda nesse vaivém entre o que se perde e o que se resgata, do fim do Anna’s Archive aos manuscritos de Proust, dos filmes de Sara Gómez aos ensaios de Auerbach que reaparecem quase oitenta anos depois.",
+ "abertura": "Um livro pode sumir de muitos jeitos: tirado do ar, cortado ao meio para virar dado, esquecido numa cinemateca sem verba. E pode voltar, quando alguém se dá ao trabalho de guardá-lo, restaurá-lo ou simplesmente lê-lo de novo. Boa parte deste número anda nesse vaivém entre o que se perde e o que se resgata, do fim do Anna’s Archive aos manuscritos de Proust e aos filmes de Sara Gómez, restaurados mais de cinco décadas depois.",
  "chamada_editais": "A Fundació Finestres oferece três bolsas de 25 mil euros, com temporada numa residência, a quem tem um ensaio em gestação, e um prêmio venezuelano paga 100 mil dólares a um romance em espanhol. Essas e mais de vinte chamadas para quem escreve, traduz, edita, cria e pesquisa estão no [nosso mural](https://suplemento.substack.com/p/editais-e-prazos).",
  "secoes": [
   {
@@ -51,16 +51,8 @@
  ],
  "topicos": [
   {
-   "id": "n7-t01",
-   "secao": "repare",
-   "titulo": "Auerbach no exílio",
-   "verbetes": [
-    "n7-01"
-   ]
-  },
-  {
    "id": "n7-t02",
-   "secao": "para-ler-ja",
+   "secao": "repare",
    "titulo": "Entre o pirata e a lâmina",
    "verbetes": [
     "n7-02",
@@ -178,26 +170,6 @@
   {
    "secao": "repare",
    "papel": "principal",
-   "citacao": "A notícia é esta: há onze textos novos de Auerbach!",
-   "conferencia": "Francesco Valagussa, Doppiozero, lido inteiro por leitura direta. Trecho original: «La notizia è questa: ci sono undici nuovi testi di Auerbach!». Autoria corrigida: o feed atribuía o texto a Anita Romanello. Acesso: aberto.",
-   "resumo": "**Francesco Valagussa** apresenta *Letteratura, guerra e storia dell’Europa. Saggi dall’esilio*, que a Marsilio acaba de lançar com organização de **Christian Rivoletti**: onze textos de **Erich Auerbach** escritos em Istambul entre 1938 e 1947, enquanto o filólogo judeu alemão esperava a Europa acabar de se destruir. São conferências e ensaios para o público turco em que a crítica literária vira diagnóstico histórico. A literatura aparece ali como coisa material, que precisa ser produzida e vendida. A guerra deixa de ser assunto de generais e passa a ser de todos. Valagussa mostra um Auerbach mais áspero e mais político do que o de *Mimesis*, que pensa o romance e a nação sob ameaça. A pergunta que fica é se o grande livro sobre a representação da realidade nasceu como resposta a ela.",
-   "autor": "Francesco Valagussa",
-   "figura": "Erich Auerbach, Letteratura, guerra e storia dell’Europa",
-   "veiculo": "Doppiozero",
-   "url": "https://www.doppiozero.com/auerbach-dalla-turchia",
-   "lingua": "it",
-   "acesso_fonte": "aberto",
-   "area": [
-    "crítica",
-    "teoria literária"
-   ],
-   "regiao": "Europa Ocidental",
-   "regiao_obs": "textos escritos no exílio turco",
-   "id": "n7-01"
-  },
-  {
-   "secao": "para-ler-ja",
-   "papel": "principal",
    "citacao": "Uma das realidades incômodas de construir um bem comum digital é que o capital também tem acesso a ele.",
    "conferencia": "JD Scott, “In Defense of Stealing My Books”, Substack, 20/12/2026, newsletter lida inteira no e-mail da redação. Trecho original: “One of the uncomfortable realities of constructing a digital commons is that capital has access to it, too.” Fim do Anna’s Archive: anúncio de 17/12; os operadores dizem ter perdido o acesso a servidores e dados, sem saber quem está por trás. Acesso: aberto.",
    "resumo": "O Anna’s Archive, o maior buscador de livros e artigos piratas da internet, anunciou que vai sair do ar depois de perder o acesso a seus servidores. Ainda não se sabe quem está por trás disso. O escritor americano **JD Scott**, autor de contos e poemas que circulam nesses acervos, não defende a pirataria como modelo, mas aponta onde está o problema maior. As empresas de inteligência artificial usaram os mesmos acervos para treinar seus modelos e agora cobram pelo resultado. O leitor que baixa um livro que não pode comprar e a empresa que se apropria de milhões deles, argumenta, não fazem a mesma coisa.",
@@ -216,7 +188,7 @@
    "id": "n7-02"
   },
   {
-   "secao": "para-ler-ja",
+   "secao": "repare",
    "papel": "tambem",
    "linha": "a Meta trocou a pirataria pela guilhotina. Documentos que vieram a público na semana passada, num processo movido por autores contra a empresa, revelam o Projeto Vellum: comprar até 20 milhões de livros impressos, cortar a lombada, escanear as páginas para treinar IA e destruir os exemplares em seguida. A mudança de rota veio depois que a Justiça americana decidiu, em 2025, no caso contra a Anthropic, que escanear livros comprados é uso legítimo e usar livros piratas não é. Até outubro de 2025, 1,23 milhão de livros já tinham passado pela lâmina.",
    "conferencia": "PublishNews, Redação, 17/12/2026, leitura direta. Kadrey v. Meta; documentos revelados pela 404 Media e pelo Guardian em 16/12. Plano de até 20 milhões de livros; 2,39 milhões comprados e 1,23 milhão digitalizados até outubro de 2025; virada ligada à decisão de 2025 no caso contra a Anthropic. Acesso: aberto.",
@@ -235,7 +207,7 @@
    "id": "n7-03"
   },
   {
-   "secao": "para-ler-ja",
+   "secao": "repare",
    "papel": "tambem",
    "linha": "nos anos 2000, o Brasil tentou outro caminho. **Célio Turino**, secretário no ministério de Gilberto Gil, lembra o programa que deu estúdios com software livre a milhares de Pontos de Cultura e pôs licenças Creative Commons no site do governo, até ser desmontado em 2011.",
    "conferencia": "Célio Turino, “Cultura Digital: Quando o Brasil ousou”, Outras Palavras, 18/12/2026, leitura direta. Rede de cerca de 100 Pontos na primeira etapa a 3.500 em 2010; licenças Creative Commons retiradas do site do MinC em 1º/01/2011. Acesso: aberto.",
@@ -712,19 +684,19 @@
  ],
  "destaques_por_dia": {
   "2026-12-23": [
-   "n7-t01",
    "n7-t02",
-   "n7-t11"
+   "n7-t11",
+   "n7-t04"
   ],
   "2026-12-24": [
-   "n7-t04",
    "n7-t09",
-   "n7-t13"
+   "n7-t13",
+   "n7-t03"
   ],
   "2026-12-25": [
-   "n7-t03",
    "n7-t08",
-   "n7-t12"
+   "n7-t12",
+   "n7-t05"
   ],
   "2026-12-26": [
    "n7-t15"
@@ -735,11 +707,10 @@
   "2026-12-28": [
    "n7-t06",
    "n7-t10",
-   "n7-t05"
+   "n7-t07"
   ],
   "2026-12-29": [
-   "n7-t14",
-   "n7-t07"
+   "n7-t14"
   ]
  },
  "url_substack": "https://suplemento.substack.com/p/n-7-piratas-e-guilhotinas"
