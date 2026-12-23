@@ -55,6 +55,7 @@
    "secao": "repare",
    "titulo": "Entre o pirata e a lâmina",
    "verbetes": [
+    "n7-01",
     "n7-02",
     "n7-03",
     "n7-04"
@@ -170,11 +171,31 @@
   {
    "secao": "repare",
    "papel": "principal",
-   "citacao": "Uma das realidades incômodas de construir um bem comum digital é que o capital também tem acesso a ele.",
-   "conferencia": "JD Scott, “In Defense of Stealing My Books”, Substack, 20/12/2026, newsletter lida inteira no e-mail da redação. Trecho original: “One of the uncomfortable realities of constructing a digital commons is that capital has access to it, too.” Fim do Anna’s Archive: anúncio de 17/12; os operadores dizem ter perdido o acesso a servidores e dados, sem saber quem está por trás. Acesso: aberto.",
-   "resumo": "O Anna’s Archive, o maior buscador de livros piratas, anunciou que vai sair do ar depois de perder seus servidores, e ninguém sabe ao certo quem o derrubou. O escritor americano **JD Scott**, publicado por editoras pequenas, sai em defesa da pirataria, inclusive dos próprios livros: é ali que lê quem não tem universidade, dinheiro ou biblioteca por perto, ou quem procura um livro esgotado. Scott quer que escritores sejam pagos, pede a quem pode que compre de autores e livrarias independentes e entende que autores de best-sellers pensem diferente. Ambiguidade, nenhuma, quando chega às empresas de IA. A Anthropic e a Meta tiraram milhões de livros desses acervos, e a Amazon teria comprado livros raros para treinar modelos e depois os destruído. Para ele, é transformar bem comum em matéria-prima privada, coisa indefensável vinda de quem pode pagar os autores. O golpe na sua visão romântica vem do próprio Anna’s Archive, que deu acesso rápido a cerca de trinta empresas.",
-   "autor": "JD Scott",
+   "citacao": "Uma caixa de busca escondia uma quantidade notável de trabalho.",
+   "conferencia": "“The Afterlife of Anna’s Archive: From Shadow Libraries to Distributed Knowledge Infrastructures”, Erkan’s Field Diary (erkansaka.net), 19/12/2026, leitura direta. Assinatura no site: admin; blog de Erkan Saka. Trecho original: “A search box used to conceal a remarkable amount of labour.” Acesso: aberto.",
+   "resumo": "Em 16 de dezembro, o Anna’s Archive, o maior buscador de livros piratas, saiu do ar depois de perder seus servidores no que parece ter sido uma ação policial. As cópias sobreviveram, espalhadas entre voluntários, mas a busca que qualquer leitor usava acabou. O antropólogo turco **Erkan Saka** passou os dias seguintes testando o que surgiu no lugar e conta o que encontrou: não bibliotecas novas, mas ferramentas que reconstroem catálogos, medem quantas cópias restam e ajudam a decidir o que guardar quando falta espaço. Saka desconfia de quem vê nisso o triunfo da descentralização. Espalhar os arquivos não espalha o poder de escolher o que se guarda. E quem mais arrisca sumir são os livros de público pequeno, como uma etnografia esgotada, uma história local ou as monografias de ciências sociais em turco que ele acompanha.",
+   "autor": "Erkan Saka",
    "figura": "Anna’s Archive, bibliotecas piratas",
+   "veiculo": "Erkan’s Field Diary",
+   "url": "https://erkansaka.net/2026/12/19/annas-archive-alternatives/",
+   "lingua": "en",
+   "acesso_fonte": "aberto",
+   "area": [
+    "edição",
+    "tecnologia",
+    "bibliotecas"
+   ],
+   "regiao": "Europa (margens)",
+   "regiao_obs": "Turquia",
+   "id": "n7-01"
+  },
+  {
+   "secao": "repare",
+   "papel": "tambem",
+   "linha": "o escritor americano **JD Scott**, que se diz a favor da pirataria, inclusive dos próprios livros, esbarra num paradoxo: o Anna’s Archive deu acesso rápido a cerca de trinta empresas, e o bem comum também alimenta as empresas de IA que ele combate.",
+   "conferencia": "JD Scott, “In Defense of Stealing My Books”, Substack, 20/12/2026, leitura direta. “I am pro-piracy and pro-shadow-libraries.” Acesso: aberto.",
+   "autor": "JD Scott",
+   "figura": "pirataria, empresas de IA",
    "veiculo": "JD Scott",
    "veiculo_complemento": "Substack",
    "url": "https://jdscott.substack.com/p/in-defense-of-stealing-my-books",
