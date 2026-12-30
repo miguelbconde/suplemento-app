@@ -1,0 +1,968 @@
+{
+ "formato": "1.1",
+ "numero": 8,
+ "data": "2026-12-30",
+ "titulo": "Terreno instável",
+ "subtitulo": "Enchentes na Argentina, uma cidade erguida sobre um lago, os diários que precisaram deixar Ramallah e a saudade como arma política",
+ "abertura": "O último número de 2026 começa com água e termina com água. No nordeste argentino, o Paraná entra pelas casas às vésperas do Ano-Novo; na Cidade do México, um lago que mandaram secar há séculos ainda decide onde o chão treme. No caminho entre um e outro, há gente procurando onde se firmar: um palestino que põe os seus diários a salvo, uma artista exilada que posa como se a vida seguisse normal, jovens indianos que transformaram um insulto em partido. Que 2027 seja mais firme. Boa leitura, e até quarta que vem.",
+ "chamada_editais": "A Editora Cepe premia inéditos de brasileiros com 20 mil reais e publicação, até 18 de janeiro, e a Casa de Rui Barbosa oferece 252 bolsas a agentes de cultura afro-brasileira de cinco estados, até o dia 8. Essas e outras chamadas para quem escreve, traduz, filma, cria e pesquisa estão no [nosso mural](https://suplemento.substack.com/p/editais-e-prazos).",
+ "secoes": [
+  {
+   "id": "repare",
+   "nome": "Repare",
+   "acesso": "aberto"
+  },
+  {
+   "id": "para-ler-ja",
+   "nome": "Para ler já",
+   "acesso": "aberto"
+  },
+  {
+   "id": "livros",
+   "nome": "Livros",
+   "acesso": "aberto"
+  },
+  {
+   "id": "a-contrapelo",
+   "nome": "A contrapelo",
+   "acesso": "aberto",
+   "linha_do_fio": "Um insulto, um selo, um veredicto e uma saudade, todos virados do avesso."
+  },
+  {
+   "id": "para-ler-com-calma",
+   "nome": "Para ler com calma",
+   "acesso": "aberto"
+  },
+  {
+   "id": "estante-academica",
+   "nome": "Da estante acadêmica",
+   "acesso": "aberto"
+  },
+  {
+   "id": "lancamentos-e-prazos",
+   "nome": "Prazos",
+   "acesso": "aberto"
+  },
+  {
+   "id": "notas",
+   "nome": "Notas da semana",
+   "acesso": "aberto"
+  }
+ ],
+ "topicos": [
+  {
+   "id": "n8-t01",
+   "secao": "repare",
+   "titulo": "Quando o rio entra em casa",
+   "verbetes": [
+    "n8-01",
+    "n8-02"
+   ]
+  },
+  {
+   "id": "n8-t02",
+   "secao": "para-ler-ja",
+   "titulo": "Cuba em três tempos",
+   "verbetes": [
+    "n8-03",
+    "n8-04",
+    "n8-05"
+   ]
+  },
+  {
+   "id": "n8-t03",
+   "secao": "para-ler-ja",
+   "titulo": "O arquivista de Ramallah",
+   "verbetes": [
+    "n8-06"
+   ]
+  },
+  {
+   "id": "n8-t04",
+   "secao": "para-ler-ja",
+   "titulo": "A arte sob o nazismo",
+   "verbetes": [
+    "n8-07",
+    "n8-08"
+   ]
+  },
+  {
+   "id": "n8-t05",
+   "secao": "para-ler-ja",
+   "titulo": "O petróleo vai ao museu",
+   "verbetes": [
+    "n8-09"
+   ]
+  },
+  {
+   "id": "n8-t06",
+   "secao": "para-ler-ja",
+   "titulo": "Para quem se escreve a África?",
+   "verbetes": [
+    "n8-10"
+   ]
+  },
+  {
+   "id": "n8-t07",
+   "secao": "para-ler-ja",
+   "titulo": "Filmar o irmão",
+   "verbetes": [
+    "n8-11"
+   ]
+  },
+  {
+   "id": "n8-t08",
+   "secao": "para-ler-ja",
+   "titulo": "O branco e o rasgo",
+   "verbetes": [
+    "n8-12",
+    "n8-13"
+   ]
+  },
+  {
+   "id": "n8-t09",
+   "secao": "livros",
+   "titulo": "A dívida com o Haiti",
+   "verbetes": [
+    "n8-14"
+   ]
+  },
+  {
+   "id": "n8-t10",
+   "secao": "livros",
+   "titulo": "Um corpo que cai, no divã",
+   "verbetes": [
+    "n8-15"
+   ]
+  },
+  {
+   "id": "n8-t11",
+   "secao": "a-contrapelo",
+   "titulo": "A revolta das baratas",
+   "verbetes": [
+    "n8-16"
+   ]
+  },
+  {
+   "id": "n8-t12",
+   "secao": "a-contrapelo",
+   "titulo": "IA: do livro à tomada",
+   "verbetes": [
+    "n8-17",
+    "n8-18"
+   ]
+  },
+  {
+   "id": "n8-t13",
+   "secao": "a-contrapelo",
+   "titulo": "Mayotte Capécia, além de Fanon",
+   "verbetes": [
+    "n8-19"
+   ]
+  },
+  {
+   "id": "n8-t14",
+   "secao": "a-contrapelo",
+   "titulo": "Nostalgia, doença política",
+   "verbetes": [
+    "n8-20"
+   ]
+  },
+  {
+   "id": "n8-t15",
+   "secao": "para-ler-com-calma",
+   "titulo": "A cidade que ainda é um lago",
+   "verbetes": [
+    "n8-21"
+   ]
+  },
+  {
+   "id": "n8-t16",
+   "secao": "estante-academica",
+   "titulo": "Quem pode falar por Homero?",
+   "verbetes": [
+    "n8-22"
+   ]
+  },
+  {
+   "id": "n8-t17",
+   "secao": "estante-academica",
+   "titulo": "O terror como memória",
+   "verbetes": [
+    "n8-23"
+   ]
+  }
+ ],
+ "verbetes": [
+  {
+   "id": "n8-01",
+   "secao": "repare",
+   "papel": "principal",
+   "lingua": "es",
+   "regiao": "América Latina",
+   "veiculo": "Anfibia",
+   "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
+   "autor": "Alejo di Risio",
+   "conferencia": "Alejo di Risio, “Nos tapa el agua”, 30/12/2026, leitura direta. Trecho original: “Para el clima, la era del promedio terminó.” Dados do Fondo de Infraestructura Hídrica atribuídos no texto ao Chequeado; obras, ao CEPA. Acesso: aberto.",
+   "area": [
+    "meio ambiente",
+    "política"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Para o clima, a era da média acabou.",
+   "figura": "enchentes no nordeste argentino",
+   "resumo": "O ano termina com seis províncias argentinas em emergência, cerca de vinte mil pessoas fora de casa e o rio Paraná perto dos nove metros em Paso de la Patria. O ensaísta **Alejo di Risio** parte dessas enchentes para perguntar quando um evento climático vira desastre, e a resposta passa menos pela chuva do que pelas escolhas de quem governa. O fundo nacional criado para obras hídricas arrecadou 375 bilhões de pesos desde 2024 e gastou menos de um terço em obras; de 24 projetos iniciados desde 2023, quinze foram cancelados ou suspensos. Di Risio recusa, porém, a ideia de que tudo se resolva com engenharia. Vai a La Plata e a Bahía Blanca, cidades que já viveram a sua enchente, e encontra moradores que aprenderam a se organizar porque, na hora da água, a primeira ajuda vem de quem mora ao lado. O que está em jogo, sugere, é um modo de viver que se imaginou separado da natureza e agora precisa reaprender a conviver com o rio."
+  },
+  {
+   "id": "n8-02",
+   "secao": "repare",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "América Latina",
+   "veiculo": "Anfibia",
+   "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-chaco-el-nino/",
+   "autor": "Francesca Cantore",
+   "conferencia": "“El agua que arrasa”, 29/12/2026, leitura direta; fotos de Maximiliano R. Saborniano (Maxi R.S.), texto de Francesca Cantore (metadados da página). Acesso: aberto.",
+   "area": [
+    "fotografia"
+   ],
+   "acesso_fonte": "aberto",
+   "assinatura": "Maxi R.S. (fotos) e Francesca Cantore (texto)",
+   "figura": "Barranqueras, Chaco",
+   "linha": "a mesma água, agora em imagens. O fotógrafo **Maxi R.S.**, do Chaco, acompanha desde outubro as famílias de Barranqueras, que saem quando o Paraná sobe, voltam quando ele baixa e reconstroem a casa até a próxima cheia."
+  },
+  {
+   "id": "n8-03",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "es",
+   "regiao": "Caribe",
+   "veiculo": "Chuy",
+   "url": "https://revistas.untref.edu.ar/index.php/chuy/article/view/3087",
+   "autor": "José Antonio Núñez-Hernández",
+   "conferencia": "“‘El bongó contra Wall Street’: afrocubanidad, neocolonialismo y resistencia cultural en ¡Écue-Yamba-Ó!”, Chuy, v. 13, n. 21, 26/12/2026, PDF lido por leitura direta. Trecho original (Carpentier, no romance): “¡El bongó, antídoto de Wall Street!” Acesso: aberto.",
+   "area": [
+    "literatura",
+    "crítica"
+   ],
+   "acesso_fonte": "aberto",
+   "veiculo_complemento": "UNTREF",
+   "citacao": "O bongô, antídoto de Wall Street!",
+   "assinatura": "Alejo Carpentier, citado por José Antonio Núñez-Hernández",
+   "figura": "Alejo Carpentier, ¡Écue-Yamba-Ó!",
+   "resumo": "Na semana em que os Estados Unidos atacaram Cuba, vale abrir um romance que já media forças com Wall Street. **Alejo Carpentier** começou a escrever *¡Écue-Yamba-Ó!* em 1927, preso pela ditadura de Gerardo Machado, e o publicou em Madri em 1933. **José Antonio Núñez-Hernández**, da Universidade de Oklahoma, lê ali um confronto: de um lado, o engenho que engole a terra das famílias e os produtos e anúncios americanos que mudam a vida no campo; do outro, a música, a fala e a religião afro-cubanas. O tambor não derrota o capital, mas lhe nega a última palavra sobre o que é o país. O artigo desconfia também do próprio Carpentier, que admirava essa cultura de fora e às vezes a transformava em emblema."
+  },
+  {
+   "id": "n8-04",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "América Latina",
+   "veiculo": "La Tercera",
+   "url": "https://www.latercera.com/culto/noticia/victor-jara-y-su-cancion-a-cuba-cuando-el-cantautor-entro-en-la-contingencia/",
+   "autor": "Felipe Retamal",
+   "conferencia": "Felipe Retamal, 29/12/2026, leitura direta. Gravação em 1971, com Inti-Illimani e Patricio Castillo, no disco El derecho de vivir en paz; leitura do historiador Claudio Rolle. Acesso: aberto na leitura.",
+   "area": [
+    "música"
+   ],
+   "acesso_fonte": "aberto",
+   "figura": "Víctor Jara",
+   "linha": "o cantor chileno **Víctor Jara** gravou “A Cuba” em 1971. **Felipe Retamal** mostra que a canção elogia a revolução e marca a diferença: no Chile de Allende, a esquerda apostava no voto, não na luta armada."
+  },
+  {
+   "id": "n8-05",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "Caribe",
+   "veiculo": "Rialta",
+   "url": "https://rialta.org/jose-angel-vincench-arte-cubano-expo-cemi-artlab-habana/",
+   "autor": "Gustavo Torres",
+   "conferencia": "Gustavo Torres, 26/12/2026, leitura direta. Exposição “¿Un político abstracto o un abstracto político?”, CEMI Artlab, Havana. Acesso: aberto.",
+   "area": [
+    "artes visuais"
+   ],
+   "acesso_fonte": "aberto",
+   "figura": "José Ángel Vincench",
+   "linha": "em Havana, o artista **José Ángel Vincench** monta uma exposição inteira em torno da palavra “exílio”. Numa das peças, feita com a madeira de uma estante dos anos 1950, estão livros de cubanos exilados, e o visitante pode acrescentar outros."
+  },
+  {
+   "id": "n8-06",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "de",
+   "regiao": "Oriente Médio e mundo árabe",
+   "veiculo": "Republik",
+   "url": "https://www.republik.ch/2026/12/25/der-archivar-palaestinas",
+   "autor": "Franziska Grillmeier",
+   "conferencia": "Franziska Grillmeier, “Der Archivar Palästinas”, 25/12/2026, leitura direta. Trecho original (Shehadeh, diário de abril de 2002): “Ich fühle mich zunehmend wie ein Häftling in Einzelhaft.” Acesso: abriu inteiro na leitura direta; confirmar em aba anônima.",
+   "area": [
+    "memória",
+    "política"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Sinto-me cada vez mais como um preso na solitária.",
+   "assinatura": "Raja Shehadeh, citado por Franziska Grillmeier",
+   "figura": "Raja Shehadeh",
+   "resumo": "O escritor e advogado palestino **Raja Shehadeh** começou um diário em maio de 1967, aos 15 anos, três semanas antes da Guerra dos Seis Dias. Hoje tem 75 e ainda escreve todo dia. São cerca de cinco milhões de palavras sobre Ramallah, as colinas em volta e a ocupação israelense que as foi transformando. A jornalista **Franziska Grillmeier** conta como esse arquivo, que já não estava seguro ali, foi digitalizado em Jerusalém e embarcado em oito caixas para a Universidade de Edimburgo, enquanto um dos livreiros envolvidos era preso pela polícia israelense. As páginas chegaram intactas. O lugar que elas descrevem, não."
+  },
+  {
+   "id": "n8-07",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "de",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Republik",
+   "url": "https://www.republik.ch/2026/12/29/was-kann-die-kunst-dem-faschismus-entgegen-setzen",
+   "autor": "Kevin Vennemann",
+   "conferencia": "Kevin Vennemann, “Was kann die Kunst dem Faschismus entgegensetzen?”, 29/12/2026, leitura direta. Trecho original (Teju Cole, citado por Vennemann): “Warum wird mir das gezeigt?” Acesso: abriu inteiro na leitura direta; confirmar em aba anônima.",
+   "area": [
+    "fotografia",
+    "história"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Por que estão me mostrando isto?",
+   "assinatura": "Teju Cole, citado por Kevin Vennemann",
+   "figura": "Trude Jalowetz",
+   "resumo": "Amsterdã, março de 1937. Num último andar mobiliado com peças da Bauhaus, a artista têxtil **Trude Jalowetz** trabalha à mesa. O fotógrafo é Paul Guermonprez, com quem ela se casaria dois anos depois e que os alemães executariam por participar da resistência. O romancista alemão **Kevin Vennemann** olha a cena até que ela se desmanche: o tear não está ali, o desenho não é dela, o corpo parece rígido demais. O que passava por retrato de um dia de trabalho vira alegoria do exílio e da ilusão de levar uma vida normal enquanto o fascismo avança. Um ensaio sobre uma única foto, para ler devagar."
+  },
+  {
+   "id": "n8-08",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "América Latina",
+   "veiculo": "Gatopardo",
+   "url": "https://www.gatopardo.com/articulos/odisea-de-un-cuadro-robado",
+   "autor": "Tali Goldman",
+   "conferencia": "“Odisea de un cuadro robado”, leitura direta (a página não mostra a assinatura; autoria informada pela editora). Acesso: aberto.",
+   "area": [
+    "artes visuais",
+    "história"
+   ],
+   "acesso_fonte": "aberto",
+   "figura": "Retrato de uma dama, Coleção Goudstikker",
+   "linha": "outra história que passa por Amsterdã. A jornalista argentina **Tali Goldman** segue um retrato do século XVIII que um oficial da SS levou da galeria do marchand judeu Jacques Goudstikker e que reapareceu em 2025 na foto do anúncio de uma casa à venda em Mar del Plata."
+  },
+  {
+   "id": "n8-09",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Oriente Médio e mundo árabe",
+   "veiculo": "Orient XXI",
+   "url": "https://orientxxi.info/Les-musees-saoudiens-ambiguites-du-recit-national",
+   "autor": "Guillaume Thouroude e Hajer Nahdi",
+   "conferencia": "“Arabie saoudite. Les musées, ambiguïtés du récit national”, 28/12/2026, texto colado pelo editor e lido inteiro. Trecho original: “Le choix de faire du pétrole un sujet artistique plutôt qu’un objet d’histoire économique est déjà une prise de position”. Acesso: aberto.",
+   "area": [
+    "museus",
+    "política"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Fazer do petróleo um assunto artístico, e não um objeto de história econômica, já é tomar posição.",
+   "figura": "Black Gold Museum e Red Sea Museum",
+   "resumo": "A Arábia Saudita abriu em menos de um ano dois museus que contam histórias maiores do que ela: o do Mar Vermelho, em Jidá, e o do Ouro Negro, em Riad, num prédio do escritório de Zaha Hadid. **Guillaume Thouroude** e **Hajer Nahdi** visitam os dois e encontram algo mais hesitante do que a propaganda de um regime. No museu do petróleo, artistas sauditas dividem as salas com Dorothea Lange, Christo e o brasileiro Sebastião Salgado, mas parte do público sai frustrada: esperava a história do petróleo e encontrou arte contemporânea. Entre curadores estrangeiros, comunicadores e autoridades, ninguém parece concordar sobre que país está sendo mostrado."
+  },
+  {
+   "id": "n8-10",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "en",
+   "regiao": "Áfricas",
+   "veiculo": "Africa Is a Country",
+   "url": "https://africasacountry.com/2026/12/who-are-we-writing-for",
+   "autor": "Shamira Ibrahim, William Shoki e outros",
+   "conferencia": "“Who are we writing for?”, transcrição de debate de junho de 2025, em Nairóbi, leitura direta. Trecho original (William Shoki): “writing is a great tool, but it’s an incredibly limited tool”. Acesso: aberto.",
+   "area": [
+    "jornalismo",
+    "crítica"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Escrever é uma ótima ferramenta, mas é uma ferramenta incrivelmente limitada.",
+   "assinatura": "William Shoki, em conversa conduzida por Shamira Ibrahim",
+   "figura": "Africa Is a Country",
+   "resumo": "Quem escreve sobre a África costuma ser convidado a falar em nome de um continente inteiro. Seis autores e editores da revista *Africa Is a Country* discutem o que fazer com o convite. A crítica sul-africana **Khanya Mtshali** tem orgulho de ser chamada de escritora africana, desde que o rótulo não a transforme em especialista de plantão; **Lovia Gyarkye** pergunta aos editores por que pensaram nela; o jornalista esportivo **Maher Mezahi**, de Argel, diz que quase não pensa no olhar ocidental. A conversa, gravada em Nairóbi em junho de 2025 e só agora transcrita, interessa a qualquer um que já tenha sido chamado a explicar o seu país."
+  },
+  {
+   "id": "n8-11",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "es",
+   "regiao": "América do Norte",
+   "veiculo": "Otra Parte",
+   "url": "https://www.revistaotraparte.com/discusion/blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector/",
+   "autor": "Nils Longueira Borrego",
+   "conferencia": "Nils Longueira Borrego, leitura direta. Trecho original: “El cine no resucita, como tampoco, quizás, la fotografía, con perdón de Barthes.” Acesso: aberto.",
+   "area": [
+    "cinema"
+   ],
+   "acesso_fonte": "aberto",
+   "regiao_obs": "filme canadense, revista argentina",
+   "citacao": "O cinema não ressuscita, como talvez também não ressuscite a fotografia, com perdão de Barthes.",
+   "figura": "Sophy Romvari, Blue Heron",
+   "resumo": "Em *Blue Heron*, a cineasta canadense **Sophy Romvari** volta à ilha de Vancouver dos anos 1990 e a uma família de imigrantes húngaros parecida com a sua. No centro está o irmão mais velho, que se torna hostil, faz mal a si mesmo e acaba por um tempo sob a guarda do Estado. No meio do filme, a caçula aparece adulta, já cineasta, e passa a interrogar assistentes sociais e papéis antigos. **Nils Longueira Borrego** lê o longa com *A câmara clara*, de Roland Barthes, ao lado e discorda do mestre num ponto: a imagem não devolve os mortos. O que ela pode fazer é reescrever o que o álbum de família deixou de fora."
+  },
+  {
+   "id": "n8-12",
+   "secao": "para-ler-ja",
+   "papel": "principal",
+   "lingua": "it",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon",
+   "autor": "Pino Musi",
+   "conferencia": "Pino Musi, “Il bianco essenziale di Richard Avedon”, 23/12/2026, leitura direta. Trecho original: “Il volto contiene indizi senza trasformarli in risposte.” Acesso: aberto.",
+   "area": [
+    "fotografia"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "O rosto contém indícios, sem transformá-los em respostas.",
+   "figura": "Richard Avedon",
+   "resumo": "Na Segunda Guerra, o jovem **Richard Avedon** fotografou uns cem mil marinheiros mercantes, quase sempre do mesmo jeito. Para o fotógrafo italiano **Pino Musi**, o fundo branco que o tornaria célebre começa nessa repetição: quanto mais igual o procedimento, mais estranho cada rosto. Tirar a sala, a paisagem e os objetos não revela a alma do retratado, como se costuma dizer; deixa quem olha diante de um mapa sem legenda. O branco de Avedon, conclui Musi, é menos um vazio do que uma distância, e tudo o que parece neutro ali foi calculado."
+  },
+  {
+   "id": "n8-13",
+   "secao": "para-ler-ja",
+   "papel": "tambem",
+   "lingua": "it",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Doppiozero",
+   "url": "https://www.doppiozero.com/alain-urrutia-e-il-morandi-strappato",
+   "autor": "Sara Benaglia",
+   "conferencia": "Sara Benaglia, 26/12/2026, leitura direta. Exposição Abiapuntua, Collezione Maramotti, Reggio Emilia, até 14/02/2027. Acesso: aberto.",
+   "area": [
+    "artes visuais"
+   ],
+   "acesso_fonte": "aberto",
+   "figura": "Alain Urrutia",
+   "linha": "o pintor basco **Alain Urrutia** refaz um Morandi e um Duchamp com um rasgo no meio, e pinta também a borda do rasgo. **Sara Benaglia** visita a exposição, em Reggio Emilia, e pergunta se vemos o quadro ou só procuramos nele o nome que já conhecemos."
+  },
+  {
+   "id": "n8-14",
+   "secao": "livros",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Caribe",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/22/la-memoire-coloniale-au-centime-pres/",
+   "autor": "Paul Bernard-Nouraud",
+   "conferencia": "Paul Bernard-Nouraud, 22/12/2026, leitura direta. Livro: Magali Bessone, Ce que nous devons à Haïti, La Découverte, 198 p., 20/08/2026. Trecho original: “Quelle espèce de nation, enfin, indemnise les bénéficiaires de l’esclavage et non ses victimes ?” Acesso: aberto.",
+   "area": [
+    "filosofia",
+    "história"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Que espécie de nação, enfim, indeniza os beneficiários da escravidão, e não suas vítimas?",
+   "figura": "Magali Bessone, Ce que nous devons à Haïti",
+   "resumo": "Em 1825, a França cobrou do Haiti 150 milhões de francos pela perda da colônia. A conta discriminava açúcar, café, algodão e imóveis, somava 149.664.799 francos e foi arredondada para cima. O valor cairia depois, mas o país só terminou de pagar os juros em 1947, a bancos americanos. Em *Ce que nous devons à Haïti* (La Découverte, 2026), a filósofa **Magali Bessone** pergunta o que seria reparar isso e responde que devolver o dinheiro não basta: falta reconhecer o que foi feito. **Paul Bernard-Nouraud** admira o livro, faz ressalvas ao método e lembra que nenhum presidente francês foi às comemorações da independência haitiana em 1904 nem em 2004."
+  },
+  {
+   "id": "n8-15",
+   "secao": "livros",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Europa Ocidental",
+   "veiculo": "En attendant Nadeau",
+   "url": "https://www.en-attendant-nadeau.fr/2026/12/22/lecture-au-troisieme-degre/",
+   "autor": "Marc Lebiez",
+   "conferencia": "Marc Lebiez, 22/12/2026, leitura direta. Livro: Pierre Bayard, Le mystère Vertigo, Minuit, 190 p., 2026. Trecho original: “Bayard ne joue plus les super-Hercule Poirot, il intervient en psychanalyste”. Acesso: aberto.",
+   "area": [
+    "cinema",
+    "crítica"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Bayard já não brinca de super-Hercule Poirot: intervém como psicanalista.",
+   "figura": "Pierre Bayard, Le mystère Vertigo",
+   "resumo": "O francês **Pierre Bayard**, autor de *Como falar dos livros que não lemos?*, fez carreira reabrindo casos encerrados: já inocentou culpados de Agatha Christie e de Conan Doyle. Em *Le mystère Vertigo* (Minuit, 2026), o caso é *Um corpo que cai*, de Hitchcock. O plano do marido, que move toda a trama, lhe parece absurdo e impossível, e portanto a história não pode ter acontecido como o filme mostra. **Marc Lebiez** não se convence de todo, porque Hitchcock nunca prometeu verossimilhança. Mas reconhece a força do método, que é ouvir os personagens em vez de lhes impor a nossa lógica. Quem ganha com isso são as mulheres do filme."
+  },
+  {
+   "id": "n8-16",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Ásia",
+   "veiculo": "Terrestres",
+   "url": "https://www.terrestres.org/2026/12/24/revolte-de-la-jeunesse-en-inde/",
+   "autor": "Odile Henry",
+   "conferencia": "Odile Henry, 24/12/2026, leitura direta. Trecho original (Abhijeet Dipke, no X): “Et si tous les cafards se rassemblaient ?” Acesso: aberto.",
+   "area": [
+    "política",
+    "educação"
+   ],
+   "acesso_fonte": "aberto",
+   "regiao_obs": "Índia",
+   "citacao": "E se todas as baratas se juntassem?",
+   "assinatura": "Abhijeet Dipke, citado por Odile Henry",
+   "figura": "Cockroach Janta Party",
+   "resumo": "Em maio, o presidente da Suprema Corte da Índia comparou os jovens desempregados a baratas. No dia seguinte, o estudante dalit **Abhijeet Dipke** respondeu numa rede social, e do insulto nasceu o Partido Popular das Baratas, paródia do partido do primeiro-ministro Narendra Modi, com 22 milhões de seguidores. A pesquisadora francesa **Odile Henry** viveu em Nova Déli e acompanhou a ocupação de Jantar Mantar. Para ela, a zombaria funcionou porque quebrou o encanto do líder e ajudou a perder o medo dele; em julho, caiu o ministro da Educação. Por trás da piada há uma promessa quebrada, a do diploma. Entre os formados com menos de 25 anos, quase 40% não têm trabalho."
+  },
+  {
+   "id": "n8-17",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "lingua": "it",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Il Tascabile",
+   "url": "https://www.iltascabile.com/letterature/fantasia-canaglia/",
+   "autor": "Francesco Quatraro",
+   "conferencia": "Francesco Quatraro, “Fantasia canaglia”, 23/12/2026, leitura direta. Trecho original: “E il generare testi è la pratica con cui rinviare la data di scadenza della propria validità.” Acesso: aberto.",
+   "area": [
+    "edição",
+    "tecnologia"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Gerar textos é a prática com que se adia a data de vencimento da própria validade.",
+   "figura": "IA nas editoras",
+   "resumo": "Três em cada quatro editoras italianas disseram, numa pesquisa de 2025, que já usam ferramentas de inteligência artificial. **Francesco Quatraro**, que dirige a pequena effequ, aposta que o uso real é maior e quase nunca confessado. Mas a máquina não estragou um jardim: encontrou pronto um setor que publica demais, vende qualidade como slogan e vive de prestígio. Por isso ele desconfia do selo “feito por humanos”, que diz tanto sobre um livro quanto a cinta com o número de exemplares vendidos. A saída que propõe não é técnica. Chama-se fantasia, e é tarefa do editor."
+  },
+  {
+   "id": "n8-18",
+   "secao": "a-contrapelo",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Letras Libres",
+   "url": "https://letraslibres.com/economia/la-rebelion-europea-contra-los-centros-de-datos/30/12/2026/",
+   "autor": "Kasper Goethals",
+   "conferencia": "Kasper Goethals, publicado originalmente no De Standaard; Letras Libres, 30/12/2026, leitura direta. Acesso: aberto.",
+   "area": [
+    "tecnologia",
+    "meio ambiente"
+   ],
+   "acesso_fonte": "aberto",
+   "lingua_original": "neerlandês",
+   "figura": "centros de dados",
+   "linha": "toda essa escrita automática precisa de terra e de energia. O repórter belga **Kasper Goethals** acompanha a revolta contra os centros de dados na Europa, que em Aragão juntou esquerda e direita."
+  },
+  {
+   "id": "n8-19",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Caribe",
+   "veiculo": "Madinin’Art",
+   "url": "https://www.madinin-art.net/mayotte-capecia-la-martiniquaise-a-qui-lon-a-conteste-le-droit-de-raconter-sa-vie/",
+   "autor": "Rodolf Étienne",
+   "conferencia": "Madinin’Art, leitura direta. A página credita a postagem a Jarvis Dunham e traz ao pé a biografia de Rodolf Étienne: assinatura a confirmar. Trecho original: “La littérature martiniquaise n’a pas seulement besoin de figures exemplaires.” Acesso: aberto.",
+   "area": [
+    "literatura",
+    "gênero"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "A literatura martinicana não precisa apenas de figuras exemplares.",
+   "figura": "Mayotte Capécia",
+   "resumo": "**Mayotte Capécia** ganhou em 1949 o prêmio France-Antilles com o romance *Je suis Martiniquaise*. Três anos depois, em *Pele negra, máscaras brancas*, Frantz Fanon fez dela o exemplo da mulher colonizada que busca valor no amor de um branco, e foi quase só assim que ela continuou a ser lida. Mais tarde veio outra suspeita: a de que um oficial da Marinha francesa, seu ex-companheiro, e os editores tivessem escrito boa parte dos livros. O ensaio publicado no site martinicano *Madinin’Art* não absolve nem condena. Defende que se possa ler Capécia sem abandonar Fanon, e pergunta quem uma literatura perde quando só guarda as mulheres que não incomodam."
+  },
+  {
+   "id": "n8-20",
+   "secao": "a-contrapelo",
+   "papel": "principal",
+   "lingua": "fr",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Le Grand Continent",
+   "url": "https://legrandcontinent.eu/fr/2026/12/29/pourquoi-la-politique-est-elle-malade-du-passe/",
+   "autor": "Yoann Duval",
+   "conferencia": "Entrevista de Thomas Dodman, assinada por Yoann Duval, 29/12/2026, leitura direta. Trecho original: “Les touristes ne sont pas nostalgiques.” Acesso: abriu inteiro na leitura direta; o site tem conteúdo para assinantes, confirmar em aba anônima.",
+   "area": [
+    "história",
+    "política"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Turistas não são nostálgicos.",
+   "assinatura": "Thomas Dodman, em conversa com Yoann Duval",
+   "figura": "Thomas Dodman",
+   "resumo": "A palavra “nostalgia” não existia até 1688, quando um médico a criou para um mal que matava: a saudade de casa, comum entre soldados longe da sua terra. O historiador **Thomas Dodman**, professor da Universidade Columbia, estuda como essa dor do espaço virou dor do tempo e, hoje, combustível eleitoral. Do “Make America Great Again” à extrema direita francesa, vende-se a volta a um passado que nunca foi bem assim. Dodman não quer proibir o sentimento. Prefere distinguir a nostalgia que manda voltar daquela que, por um desvio pelo passado, ajuda a pensar o que vem pela frente."
+  },
+  {
+   "id": "n8-21",
+   "secao": "para-ler-com-calma",
+   "papel": "principal",
+   "lingua": "es",
+   "regiao": "América Latina",
+   "veiculo": "Otra Parte",
+   "url": "https://www.revistaotraparte.com/discusion/aparte-4-mexico-una-ciudad-en-busca-de-tierra-firme/",
+   "autor": "Juan Villoro",
+   "conferencia": "Juan Villoro, “APARTE 4. México: una ciudad en busca de tierra firme”, 24/12/2026, leitura direta. Trecho original (Teodoro González de León): “No hemos manejado el agua, solo nos hemos defendido de ella.” Acesso: aberto.",
+   "area": [
+    "cidade",
+    "ensaio"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Não administramos a água, só nos defendemos dela.",
+   "assinatura": "Teodoro González de León, citado por Juan Villoro",
+   "figura": "Cidade do México",
+   "resumo": "Quase toda cidade nasce num lugar razoável: a beira de um rio, uma baía, um encontro de caminhos. A Cidade do México nasceu numa ilhota, porque foi ali que os mexicas viram uma águia devorar uma serpente. Os espanhóis secaram os lagos, e os séculos seguintes gastaram fortunas para expulsar a água, que sempre volta. O escritor mexicano **Juan Villoro** faz desse equívoco o retrato de um temperamento. Chove ali mais do que em Londres, mas a água de beber é bombeada morro acima, de longe; no terremoto de 1985, o solo tremeu como se o lago nunca tivesse ido embora. Há um mergulhador que desentope o esgoto às cegas, oferendas a Tláloc, o deus da chuva, em ano de torneira seca, e o axolote como emblema de um país que não decide o que quer ser. Num fim de ano de enchentes, o ensaio procura no século XVI, e nos canais que restam em Xochimilco, um jeito de morar com a água em vez de lutar contra ela."
+  },
+  {
+   "id": "n8-22",
+   "secao": "estante-academica",
+   "papel": "principal",
+   "lingua": "pt",
+   "regiao": "Brasil",
+   "veiculo": "Nau Literária",
+   "url": "https://seer.ufrgs.br/index.php/NauLiteraria/article/view/157975",
+   "autor": "Layla Gabriel de Oliveira e Rodrigo Tadeu Gonçalves",
+   "conferencia": "Nau Literária, v. 22, n. 2, 2026, p. 178-197, PDF lido inteiro; citação literal. Acesso: aberto.",
+   "area": [
+    "tradução",
+    "estudos clássicos"
+   ],
+   "acesso_fonte": "aberto",
+   "veiculo_complemento": "UFRGS",
+   "citacao": "Muitas vezes, falar por Homero significa falar outra coisa através de Homero.",
+   "figura": "Emily Wilson, Christopher Nolan, Odisseia",
+   "resumo": "A *Odisseia* de Christopher Nolan levou Homero de volta às livrarias e pôs no centro da briga uma tradutora. **Layla Gabriel de Oliveira** e **Rodrigo Tadeu Gonçalves**, da Universidade Federal do Paraná, acompanham a recepção do filme no Brasil e nos Estados Unidos e mostram como a classicista britânica **Emily Wilson**, autora de uma tradução da *Odisseia* para o inglês, virou alvo das guerras culturais. A tentativa de desmoralizá-la acabou por fazer dela uma celebridade, coisa rara no ofício. Discutia-se fidelidade ao grego, mas o assunto era outro, e o artigo tira daí um bom retrato do que hoje se disputa quando se disputa um clássico."
+  },
+  {
+   "id": "n8-23",
+   "secao": "estante-academica",
+   "papel": "principal",
+   "lingua": "pt",
+   "regiao": "Brasil",
+   "veiculo": "FronteiraZ",
+   "url": "https://revistas.pucsp.br/index.php/fronteiraz/article/download/75983/52425",
+   "autor": "Damásio Marques da Silva",
+   "conferencia": "“O terror de Mariana Enriquez: memória e testemunho”, FronteiraZ, v. 1, n. 37, 2026, p. 67-81, PDF por leitura direta. Citação literal de Jeanne Marie Gagnebin (2006, p. 57). Link direto para o PDF. Acesso: aberto.",
+   "area": [
+    "literatura",
+    "memória"
+   ],
+   "acesso_fonte": "aberto",
+   "veiculo_complemento": "PUC-SP",
+   "citacao": "Testemunha também seria aquele que não vai embora.",
+   "assinatura": "Jeanne Marie Gagnebin, citada por Damásio Marques da Silva",
+   "figura": "Mariana Enriquez",
+   "resumo": "Nos contos e romances da argentina **Mariana Enriquez**, os mortos falam, as crianças sumidas voltam e o rio devolve o que jogaram nele. **Damásio Marques da Silva** defende que esse terror tem data: a ditadura militar, com seus desaparecidos, suas covas sem nome e a polícia que veio depois. Enriquez nasceu em 1973 e escreve a partir do que herdou, não do que presenciou, e é aí que o artigo situa a sua força. A leitura passa por *Nossa parte de noite* e por *As coisas que perdemos no fogo* e chega ao Brasil, onde *K.*, de Bernardo Kucinski, conta a história de um pai que procura a filha sem ter onde enterrá-la."
+  }
+ ],
+ "lancamentos": [],
+ "prazos": [
+  {
+   "nome": "Residências para tradutores",
+   "promotor": "Goethe-Institut, Alemanha",
+   "publico": "tradutores",
+   "prazo": "2027-01-13",
+   "url": "https://www.goethe.de/resources/files/pdf360/ausschreibung-uebersetzungsresidenz-2027.pdf",
+   "rotulo_link": "edital",
+   "grupo": "Para quem escreve e traduz",
+   "descricao": "de seis a oito semanas em Dresden, Hamburgo ou Gut Siggen, com 1.500 euros e hospedagem, para quem traduz literatura alemã e já tem contrato de edição",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Prêmios Cepe de Literatura",
+   "promotor": "Editora Cepe, Pernambuco",
+   "publico": "escritores",
+   "prazo": "2027-01-18",
+   "url": "https://www.diariodepernambuco.com.br/viver/2026/12/11730644-editora-cepe-abre-inscricoes-para-premios-literarios.html",
+   "rotulo_link": "notícia",
+   "grupo": "Para quem escreve e traduz",
+   "descricao": "20 mil reais e publicação para inéditos de brasileiros em romance, conto, poesia, infantil e infantojuvenil",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Bolsas Finestres de Ensaio",
+   "promotor": "Fundació Finestres",
+   "publico": "escritores",
+   "prazo": "2027-01-29",
+   "url": "https://www.escritores.org/recursos-para-escritores/42399-vii-becas-finestres-de-ensayo",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve e traduz",
+   "descricao": "três bolsas de 25 mil euros cada, mais uma temporada na residência literária da fundação, para desenvolver um projeto de ensaio ou crônica"
+  },
+  {
+   "nome": "Prêmio Internacional de Novela Curta Francisco Ayala",
+   "promotor": "Editorial Verbum",
+   "publico": "escritores",
+   "prazo": "2027-01-31",
+   "url": "https://www.escritores.org/recursos-para-escritores/42295-iv-premio-internacional-de-novela-corta-francisco-ayala",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve e traduz",
+   "descricao": "novela inédita em espanhol, de qualquer nacionalidade; 6 mil euros e publicação"
+  },
+  {
+   "nome": "Prêmio de poesia Ciudad de Estepona",
+   "promotor": "Prefeitura de Estepona, Espanha",
+   "publico": "poetas",
+   "prazo": "2027-03-08",
+   "url": "https://www.escritores.org/recursos-para-escritores/42412-vii-premio-internacional-de-poesia-ciudad-de-estepona",
+   "rotulo_link": "bases",
+   "grupo": "Para quem escreve e traduz",
+   "descricao": "9 mil euros e publicação; inscrições a partir de 13/1",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Agentes de Cultura Afro-brasileira",
+   "promotor": "Fundação Casa de Rui Barbosa e MinC",
+   "publico": "agentes culturais",
+   "prazo": "2027-01-08",
+   "url": "https://www.gov.br/casaruibarbosa/pt-br/pesquisa-e-ensino/projeto-palmarinos/edital_02-2026.pdf/@@display-file/file",
+   "rotulo_link": "edital",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "252 vagas com bolsa de 1.200 reais por oito meses, para quem mora no Amapá, na Bahia, no Maranhão, no Rio de Janeiro ou em São Paulo",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Seed Award",
+   "promotor": "Prince Claus Fund",
+   "publico": "artistas do Sul global",
+   "prazo": "2027-01-11",
+   "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+   "rotulo_link": "chamada",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "5 mil euros para cem artistas e agentes culturais do Sul global com até cinco anos de carreira; fecha antes do prazo se chegar a 2 mil inscrições"
+  },
+  {
+   "nome": "World Press Photo",
+   "promotor": "World Press Photo, Países Baixos",
+   "publico": "fotógrafos",
+   "prazo": "2027-01-13",
+   "url": "https://www.worldpressphoto.org/contest/2027",
+   "rotulo_link": "regulamento",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "para fotojornalistas e fotógrafos documentais profissionais; inscrição gratuita, até as 9h de Brasília",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Salão de Arte Contemporânea Luiz Sacilotto",
+   "promotor": "Santo André (SP)",
+   "publico": "artistas",
+   "prazo": "2027-01-15",
+   "url": "https://catracalivre.com.br/vila-mundo/salao-de-arte-contemporanea-luiz-sacilotto-abre-inscricoes-para-edicao-de-2027/",
+   "rotulo_link": "notícia",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "artes visuais em todos os suportes, com prêmios de 40 mil e 5 mil reais",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "20º Curta Taquary",
+   "promotor": "Taquaritinga do Norte (PE)",
+   "publico": "cineastas",
+   "prazo": "2027-01-20",
+   "url": "https://www.curtataquary.org",
+   "rotulo_link": "regulamento",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "curtas brasileiros de até 30 minutos concluídos a partir de janeiro de 2026",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Residência Casa Kudu",
+   "promotor": "Casa Kudu, Costa Rica",
+   "publico": "artistas",
+   "prazo": "2027-02-15",
+   "url": "https://www.recursosculturales.com/residencia-casa-kudu-costa-rica/",
+   "rotulo_link": "chamada",
+   "grupo": "Para artistas e gente da cultura",
+   "descricao": "três semanas de hospedagem gratuita para artistas, escritores e arquitetos de qualquer país; não menciona passagem",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Coletânea *Como estudamos as violências?*: capítulos",
+   "promotor": "CLAEC e-Books",
+   "publico": "pesquisadores",
+   "prazo": "2026-12-31",
+   "url": "https://publicar.claec.org/editora/pt_BR/chapter-calls/como-estudamos-as-violencias/submit",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "capítulos em português, espanhol, inglês ou francês"
+  },
+  {
+   "nome": "Conferência Europeia de Estudos Africanos, Lisboa: comunicações",
+   "promotor": "ECAS",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-04",
+   "url": "https://www.ecasconference.org/2027/call-for-papers/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "comunicações para painéis do congresso de julho de 2027"
+  },
+  {
+   "nome": "Edital Comunicar Ciência",
+   "promotor": "FAPESP",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-06",
+   "url": "https://fapesp.br/18498",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas de divulgação científica"
+  },
+  {
+   "nome": "Bolsas de Produtividade, Chamada 33/2026",
+   "promotor": "CNPq",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-07",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas de produtividade em pesquisa"
+  },
+  {
+   "nome": "Congresso Internacional de Americanistas, Medellín",
+   "promotor": "Universidad Pontificia Bolivariana",
+   "publico": "pesquisadores e artistas",
+   "prazo": "2027-01-10",
+   "url": "https://contemporaryand.com/ptbr/opportunities/artistic-resonances-in-latin-america-and-the-caribbean-politics-identities-and-practices-in-the-arts-from-the-pre-colonial-to-the-contemporary",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "simpósio sobre artes na América Latina e no Caribe, em julho de 2027"
+  },
+  {
+   "nome": "Bolsas CALAS para pesquisadores seniores",
+   "promotor": "CALAS, México e Equador",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-11",
+   "url": "https://fundit.fr/en/calls/senior-research-fellowships-calas",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "três meses em Guadalajara ou Quito, para quem se doutorou até 2021 e domina o espanhol",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Pós-Doutorado Sênior",
+   "promotor": "FAPERJ",
+   "publico": "doutores",
+   "prazo": "2027-01-14",
+   "url": "https://www.faperj.br/?id=1167.7.4",
+   "rotulo_link": "edital",
+   "grupo": "Para quem pesquisa",
+   "descricao": "bolsas com supervisão no estado do Rio"
+  },
+  {
+   "nome": "dossiê “Narrativas do fim”",
+   "promotor": "*Caligrama*, UFMG",
+   "publico": "pesquisadores",
+   "prazo": "2027-01-31",
+   "url": "https://periodicos.ufmg.br/index.php/caligrama/announcement/view/783",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "o apocalipse na literatura latino-americana",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "dossiê “Futebol na América Latina”",
+   "promotor": "*Vibrant*, ABA",
+   "publico": "pesquisadores",
+   "prazo": "2027-02-28",
+   "url": "https://vibrant.org.br/chamada-para-dossie-futebol-na-america-latina-corpos-politica-e-pertencimentos/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "corpos, política e pertencimentos, para a antropologia e áreas vizinhas",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Pesquisadores visitantes do Consórcio Afro-Latino-Americano",
+   "promotor": "ALARI, Afro-Cebrap e parceiros",
+   "publico": "doutores",
+   "prazo": "2027-03-01",
+   "url": "https://alari.fas.harvard.edu/postdoctoral-fellowships-2027-2028/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "dez meses, a partir de agosto, para pesquisas sobre populações afrodescendentes na América Latina",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "Congresso da Associação Brasileira de Estudos Semióticos",
+   "promotor": "ABES, PUC Minas",
+   "publico": "pesquisadores",
+   "prazo": "2027-03-01",
+   "url": "https://plataforma9.com/congressos/brasil-vii-congresso-internacional-abes-semiotica-puc-minas-comunicacoes",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "comunicações para o encontro de julho, em Belo Horizonte",
+   "nova_na_semana": true
+  },
+  {
+   "nome": "*La Recherche*, primeiro número",
+   "promotor": "Proust Editora",
+   "publico": "ensaístas",
+   "prazo": "2027-03-31",
+   "url": "https://proustmagazine.org/editais/",
+   "rotulo_link": "chamada",
+   "grupo": "Para quem pesquisa",
+   "descricao": "ensaios em português sobre literatura, inclusive de quem não tem vínculo acadêmico; sem taxa",
+   "nova_na_semana": true
+  }
+ ],
+ "notas": [
+  {
+   "titulo": "Clint Eastwood (1930–2026).",
+   "texto": "O ator e diretor americano morreu em 22/12, aos 96 anos. Na *Letras Libres*, o crítico mexicano Ernesto Diezmartínez conta a história de um homem que construiu a própria lenda e depois se dedicou a desmontá-la: do caubói sem nome de Sergio Leone à produtora que lhe deu independência, e daí a *Os imperdoáveis* (1992), que acerta as contas com o faroeste, e a *Jurado nº 2* (2024). O retrato não esconde o conservador nem o homem prudente com dinheiro. Em 1982, Eastwood deu 30 mil dólares a mercenários que diziam ir resgatar prisioneiros no Laos e, ao que consta, garantiu os direitos do filme, caso desse certo. Não deu.",
+   "url": "https://letraslibres.com/cine-tv/clint-eastwood-nunca-dio-un-paso-sin-sus-botas/23/12/2026/",
+   "rotulo_link": "Letras Libres"
+  },
+  {
+   "titulo": "Copérnico volta para casa.",
+   "texto": "A primeira edição do *De revolutionibus* (1543), levada de uma biblioteca de Cracóvia em 1998 por um falso pesquisador, foi devolvida em Londres em 18/12. Um antiquário desconfiou de remendos onde deveriam estar as marcas de posse, e exames de imagem fizeram reaparecer a inscrição de um antigo dono.",
+   "url": "https://rialta.org/copernico-primera-edicion-revolutionibus-cracovia/",
+   "rotulo_link": "Rialta"
+  },
+  {
+   "titulo": "Um museu a menos na Ucrânia.",
+   "texto": "Um drone russo destruiu o Museu de História de Zolochiv, na região de Kharkiv, com quase todo o acervo de milhares de peças e a coleção de jornais locais.",
+   "url": "https://chytomo.com/en/russian-drone-strike-destroys-museum-in-ukraine-s-kharkiv-region-burning-thousands-of-historical-exhibits/",
+   "rotulo_link": "Chytomo"
+  },
+  {
+   "titulo": "Oxford muda as vitrines.",
+   "texto": "O Museu Pitt Rivers começa em 2027 a refazer os armários que separam as civilizações antigas dos povos indígenas, herança da divisão colonial entre “civilizados” e “selvagens”.",
+   "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+   "rotulo_link": "The Guardian"
+  },
+  {
+   "titulo": "Sue Nyathi, personalidade do ano.",
+   "texto": "O *Brittle Paper* escolheu a escritora do Zimbábue, que pagou do próprio bolso a edição de *The Polygamist*, em 2012, depois de várias recusas. Adaptado pela Netflix, o romance teve 24 milhões de visualizações em cinco semanas.",
+   "url": "https://brittlepaper.com/2026/12/sue-nyathi-2026-brittle-paper-literary-person-of-the-year-award/",
+   "rotulo_link": "Brittle Paper"
+  },
+  {
+   "titulo": "Vinte leituras árabes.",
+   "texto": "A revista *ArabLit* reuniu vinte textos que publicou em 2026, quase todos traduzidos do árabe para o inglês: poemas de Gaza, um conto do egípcio Ahmed Khaled Tawfik, uma entrevista com a síria Samar Yazbek.",
+   "url": "https://arablit.org/2026/12/30/a-look-back-at-2026-twenty-memorable-works/",
+   "rotulo_link": "ArabLit"
+  },
+  {
+   "titulo": "Laiseca, dez anos depois.",
+   "texto": "A Biblioteca Nacional argentina publicou *Textos akhásicos*, com cerca de oitenta artigos e raridades de Alberto Laiseca, morto em 2016 e criador do que chamava de realismo delirante.",
+   "url": "https://www.pagina12.com.ar/2026/12/27/concluye-un-ano-de-homenajes-a-alberto-laiseca-con-la-publicacion-de-textos-akhasicos/",
+   "rotulo_link": "Página/12"
+  },
+  {
+   "titulo": "Duas despedidas.",
+   "texto": "O romancista americano William Kennedy, que fez de Albany o seu território e ganhou o Pulitzer com *Ironweed*, morreu em 22/12, aos 98 anos. O pintor colombiano David Manzur morreu em 24/12, aos 97 ([El Tiempo](https://www.eltiempo.com/cultura/arte-y-teatro/david-manzur-referente-de-la-pintura-colombiana-murio-en-barichara-a-los-97-anos-3611702)).",
+   "url": "https://rialta.org/murio-william-kennedy-novelista-albany-literatura-eeuu/",
+   "rotulo_link": "Rialta"
+  }
+ ],
+ "destaques_por_dia": {
+  "2026-12-30": [
+   "n8-t01",
+   "n8-t07",
+   "n8-t12"
+  ],
+  "2026-12-31": [
+   "n8-t02",
+   "n8-t08",
+   "n8-t13"
+  ],
+  "2027-01-01": [
+   "n8-t09",
+   "n8-t03",
+   "n8-t14"
+  ],
+  "2027-01-02": [
+   "n8-t16"
+  ],
+  "2027-01-03": [
+   "notas"
+  ],
+  "2027-01-04": [
+   "n8-t11",
+   "n8-t04",
+   "n8-t05"
+  ],
+  "2027-01-05": [
+   "n8-t15",
+   "n8-t06",
+   "n8-t10"
+  ]
+ }
+}
