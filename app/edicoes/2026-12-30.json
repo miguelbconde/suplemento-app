@@ -3,8 +3,8 @@
  "numero": 8,
  "data": "2026-12-30",
  "titulo": "Terreno instável",
- "subtitulo": "Enchentes na Argentina, uma cidade erguida sobre um lago, os diários que precisaram deixar Ramallah e a saudade como arma política",
- "abertura": "O último número de 2026 começa com água e termina com água. No nordeste argentino, o Paraná entra pelas casas às vésperas do Ano-Novo; na Cidade do México, um lago que mandaram secar há séculos ainda decide onde o chão treme. No caminho entre um e outro, há gente procurando onde se firmar: um palestino que põe os seus diários a salvo, uma artista exilada que posa como se a vida seguisse normal, jovens indianos que transformaram um insulto em partido. Que 2027 seja mais firme. Boa leitura, e até quarta que vem.",
+ "subtitulo": "Uma cidade erguida sobre um lago, enchentes na Argentina, os diários que precisaram deixar Ramallah e a saudade como arma política",
+ "abertura": "O último número de 2026 começa com os pés na água. Na Cidade do México, um lago drenado há séculos ainda decide onde o chão treme; no nordeste argentino, o Paraná entra pelas casas às vésperas do Ano-Novo, e os vizinhos se organizam para viver com ele. Dali em diante, há muita gente procurando onde se firmar: um palestino que põe os seus diários a salvo, jovens indianos que transformaram um insulto em partido, uma artista exilada que posa como se a vida seguisse normal. Que 2027 seja mais firme. Boa leitura, e até quarta que vem.",
  "chamada_editais": "A Editora Cepe premia inéditos de brasileiros com 20 mil reais e publicação, até 18 de janeiro, e a Casa de Rui Barbosa oferece 252 bolsas a agentes de cultura afro-brasileira de cinco estados, até o dia 8. Essas e outras chamadas para quem escreve, traduz, filma, cria e pesquisa estão no [nosso mural](https://suplemento.substack.com/p/editais-e-prazos).",
  "secoes": [
   {
@@ -26,7 +26,7 @@
    "id": "a-contrapelo",
    "nome": "A contrapelo",
    "acesso": "aberto",
-   "linha_do_fio": "Um insulto, um selo, um veredicto e uma saudade, todos virados do avesso."
+   "linha_do_fio": "Um insulto, uma nuvem, um veredicto e uma saudade, todos virados do avesso."
   },
   {
    "id": "para-ler-com-calma",
@@ -53,10 +53,11 @@
   {
    "id": "n8-t01",
    "secao": "repare",
-   "titulo": "Quando o rio entra em casa",
+   "titulo": "Morar com a água",
    "verbetes": [
     "n8-01",
-    "n8-02"
+    "n8-02",
+    "n8-03"
    ]
   },
   {
@@ -64,9 +65,9 @@
    "secao": "para-ler-ja",
    "titulo": "Cuba em três tempos",
    "verbetes": [
-    "n8-03",
     "n8-04",
-    "n8-05"
+    "n8-05",
+    "n8-06"
    ]
   },
   {
@@ -74,15 +75,14 @@
    "secao": "para-ler-ja",
    "titulo": "O arquivista de Ramallah",
    "verbetes": [
-    "n8-06"
+    "n8-07"
    ]
   },
   {
    "id": "n8-t04",
    "secao": "para-ler-ja",
-   "titulo": "A arte sob o nazismo",
+   "titulo": "O retrato sobre o sofá verde",
    "verbetes": [
-    "n8-07",
     "n8-08"
    ]
   },
@@ -146,7 +146,7 @@
   {
    "id": "n8-t12",
    "secao": "a-contrapelo",
-   "titulo": "IA: do livro à tomada",
+   "titulo": "A nuvem pousa no quintal",
    "verbetes": [
     "n8-17",
     "n8-18"
@@ -171,7 +171,7 @@
   {
    "id": "n8-t15",
    "secao": "para-ler-com-calma",
-   "titulo": "A cidade que ainda é um lago",
+   "titulo": "Uma foto de 1937",
    "verbetes": [
     "n8-21"
    ]
@@ -200,21 +200,40 @@
    "papel": "principal",
    "lingua": "es",
    "regiao": "América Latina",
+   "veiculo": "Otra Parte",
+   "url": "https://www.revistaotraparte.com/discusion/aparte-4-mexico-una-ciudad-en-busca-de-tierra-firme/",
+   "autor": "Juan Villoro",
+   "conferencia": "Juan Villoro, “APARTE 4. México: una ciudad en busca de tierra firme”, 24/12/2026, leitura direta. Trecho original (Teodoro González de León): “No hemos manejado el agua, solo nos hemos defendido de ella.” O ensaio não fala em mudança climática. Acesso: aberto.",
+   "area": [
+    "cidade",
+    "ensaio"
+   ],
+   "acesso_fonte": "aberto",
+   "citacao": "Não administramos a água, só nos defendemos dela.",
+   "assinatura": "Teodoro González de León, citado por Juan Villoro",
+   "figura": "Cidade do México",
+   "resumo": "Quase toda cidade nasce num lugar razoável: a beira de um rio, uma baía. A Cidade do México nasceu numa ilhota, porque foi ali que os mexicas viram uma águia devorar uma serpente. Os lagos em volta foram drenados ao longo de séculos, e a água insiste em voltar. O escritor **Juan Villoro** faz desse equívoco o retrato de uma cidade e de um temperamento. Chove ali mais do que em Londres, mas a água de beber é bombeada de longe, morro acima; em 2024, com os reservatórios baixos, houve quem levasse oferendas à estátua de Tláloc, o deus da chuva; e no terremoto de 1985 o solo tremeu como se o lago nunca tivesse ido embora. Contra a ideia de expulsar a água, Villoro procura quem soube conviver com ela: os construtores de canais do século XVI, os projetos que hoje captam chuva, os axolotes de Xochimilco. E termina no Brasil, com o lema dos povos da Amazônia que o leitor daqui conhece de Ailton Krenak: o futuro é ancestral."
+  },
+  {
+   "id": "n8-02",
+   "secao": "repare",
+   "papel": "tambem",
+   "lingua": "es",
+   "regiao": "América Latina",
    "veiculo": "Anfibia",
    "url": "https://www.revistaanfibia.com/inundaciones-en-el-litoral-el-nino/",
    "autor": "Alejo di Risio",
-   "conferencia": "Alejo di Risio, “Nos tapa el agua”, 30/12/2026, leitura direta. Trecho original: “Para el clima, la era del promedio terminó.” Acesso: aberto.",
+   "conferencia": "Alejo di Risio, “Nos tapa el agua”, 30/12/2026, leitura direta. Acesso: aberto.",
    "area": [
     "meio ambiente",
     "política"
    ],
    "acesso_fonte": "aberto",
-   "citacao": "Para o clima, a era da média acabou.",
    "figura": "enchentes no nordeste argentino",
-   "resumo": "O ano termina com seis províncias argentinas em emergência, cerca de vinte mil pessoas fora de casa e o rio Paraná perto dos nove metros em Paso de la Patria. O ensaísta **Alejo di Risio** parte dessas enchentes para perguntar como se vive num lugar em que a água sempre volta, e vai buscar a resposta em quem já passou por isso. Em Bahía Blanca, em 2025, um padeiro e um carpinteiro saíram de jet ski emprestado para resgatar vizinhos, guiados pelos gritos de quem estava nos telhados. Em La Plata, os moradores criaram assembleias de inundados. Começaram pedindo justiça pelos mortos e obras de drenagem; hoje estudam hidráulica com a universidade, leem mapas de risco e formam educadores nos bairros. O que muda ali é a relação com o rio, que deixa de ser só ameaça. Entram na conversa os banhados, que funcionam como esponjas, os córregos a céu aberto e uma cidade planejada no ritmo da água. Di Risio não romantiza a solidariedade, nem dispensa o Estado de agir. Mas é entre vizinhos que ele vê uma cultura que se imaginou separada da natureza começar a reaprender o seu lugar nela."
+   "linha": "a Argentina termina o ano com seis províncias em emergência e cerca de vinte mil pessoas fora de casa. **Alejo di Risio** vai atrás de quem já aprendeu com a enchente. Em Bahía Blanca, um padeiro e um carpinteiro resgataram vizinhos num jet ski emprestado. Em La Plata, as assembleias de inundados começaram pedindo canos e justiça pelos mortos; hoje estudam hidráulica com a universidade, leem mapas de risco. O ensaio defende também os brejos e as várzeas, esponjas naturais em tempo de cheia."
   },
   {
-   "id": "n8-02",
+   "id": "n8-03",
    "secao": "repare",
    "papel": "tambem",
    "lingua": "es",
@@ -229,10 +248,10 @@
    "acesso_fonte": "aberto",
    "assinatura": "Maxi R.S. (fotos) e Francesca Cantore (texto)",
    "figura": "Barranqueras, Chaco",
-   "linha": "a mesma água, agora em imagens. O fotógrafo **Maxi R.S.**, do Chaco, acompanha desde outubro as famílias de Barranqueras, que saem quando o Paraná sobe, voltam quando ele baixa e reconstroem a casa até a próxima cheia."
+   "linha": "a mesma cheia em imagens. O fotógrafo **Maxi R.S.**, do Chaco, acompanha desde outubro as famílias de Barranqueras, que saem quando o Paraná sobe, voltam quando ele baixa e reconstroem a casa até a próxima vez."
   },
   {
-   "id": "n8-03",
+   "id": "n8-04",
    "secao": "para-ler-ja",
    "papel": "principal",
    "lingua": "es",
@@ -253,7 +272,7 @@
    "resumo": "Na semana em que os Estados Unidos atacaram Cuba, vale abrir um romance que já media forças com Wall Street. **Alejo Carpentier** começou a escrever *¡Écue-Yamba-Ó!* em 1927, preso pela ditadura de Gerardo Machado, e o publicou em Madri em 1933. **José Antonio Núñez-Hernández**, da Universidade de Oklahoma, lê ali um confronto: de um lado, o engenho que engole a terra das famílias e os produtos e anúncios americanos que mudam a vida no campo; do outro, a música, a fala e a religião afro-cubanas. O tambor não derrota o capital, mas lhe nega a última palavra sobre o que é o país. O artigo desconfia também do próprio Carpentier, que admirava essa cultura de fora e às vezes a transformava em emblema."
   },
   {
-   "id": "n8-04",
+   "id": "n8-05",
    "secao": "para-ler-ja",
    "papel": "tambem",
    "lingua": "es",
@@ -270,7 +289,7 @@
    "linha": "o cantor chileno **Víctor Jara** gravou “A Cuba” em 1971. **Felipe Retamal** mostra que a canção elogia a revolução e marca a diferença: no Chile de Allende, a esquerda apostava no voto, não na luta armada."
   },
   {
-   "id": "n8-05",
+   "id": "n8-06",
    "secao": "para-ler-ja",
    "papel": "tambem",
    "lingua": "es",
@@ -287,7 +306,7 @@
    "linha": "em Havana, o artista **José Ángel Vincench** monta uma exposição inteira em torno da palavra “exílio”. Numa das peças, feita com a madeira de uma estante dos anos 1950, estão livros de cubanos exilados, e o visitante pode acrescentar outros."
   },
   {
-   "id": "n8-06",
+   "id": "n8-07",
    "secao": "para-ler-ja",
    "papel": "principal",
    "lingua": "de",
@@ -307,42 +326,24 @@
    "resumo": "O escritor e advogado palestino **Raja Shehadeh** começou um diário em maio de 1967, aos 15 anos, três semanas antes da Guerra dos Seis Dias. Hoje tem 75 e ainda escreve todo dia. São cerca de cinco milhões de palavras sobre Ramallah, as colinas em volta e a ocupação israelense que as foi transformando. A jornalista **Franziska Grillmeier** conta como esse arquivo, que já não estava seguro ali, foi digitalizado em Jerusalém e embarcado em oito caixas para a Universidade de Edimburgo, enquanto um dos livreiros envolvidos era preso pela polícia israelense. As páginas chegaram intactas. O lugar que elas descrevem, não."
   },
   {
-   "id": "n8-07",
-   "secao": "para-ler-ja",
-   "papel": "principal",
-   "lingua": "de",
-   "regiao": "Europa Ocidental",
-   "veiculo": "Republik",
-   "url": "https://www.republik.ch/2026/12/29/was-kann-die-kunst-dem-faschismus-entgegen-setzen",
-   "autor": "Kevin Vennemann",
-   "conferencia": "Kevin Vennemann, “Was kann die Kunst dem Faschismus entgegensetzen?”, 29/12/2026, leitura direta. Trecho original (Teju Cole, citado por Vennemann): “Warum wird mir das gezeigt?” Acesso: abriu inteiro na leitura direta; confirmar em aba anônima.",
-   "area": [
-    "fotografia",
-    "história"
-   ],
-   "acesso_fonte": "aberto",
-   "citacao": "Por que estão me mostrando isto?",
-   "assinatura": "Teju Cole, citado por Kevin Vennemann",
-   "figura": "Trude Jalowetz",
-   "resumo": "Amsterdã, março de 1937. Num último andar mobiliado com peças da Bauhaus, a artista têxtil **Trude Jalowetz** trabalha à mesa. O fotógrafo é Paul Guermonprez, com quem ela se casaria dois anos depois e que os alemães executariam por participar da resistência. O romancista alemão **Kevin Vennemann** olha a cena até que ela se desmanche: o tear não está ali, o desenho não é dela, o corpo parece rígido demais. O que passava por retrato de um dia de trabalho vira alegoria do exílio e da ilusão de levar uma vida normal enquanto o fascismo avança. Um ensaio sobre uma única foto, para ler devagar."
-  },
-  {
    "id": "n8-08",
    "secao": "para-ler-ja",
-   "papel": "tambem",
+   "papel": "principal",
    "lingua": "es",
    "regiao": "América Latina",
    "veiculo": "Gatopardo",
    "url": "https://www.gatopardo.com/articulos/odisea-de-un-cuadro-robado",
    "autor": "Tali Goldman",
-   "conferencia": "“Odisea de un cuadro robado”, leitura direta (a página não mostra a assinatura; autoria informada pela editora). Acesso: aberto.",
+   "conferencia": "“Odisea de un cuadro robado”, leitura direta (a página não mostra a assinatura; autoria informada pela editora). Trecho original (diário do pai de Paul Post, 1942): “Y con esto comenzó un gran robo.” Acesso: aberto.",
    "area": [
     "artes visuais",
     "história"
    ],
    "acesso_fonte": "aberto",
    "figura": "Retrato de uma dama, Coleção Goudstikker",
-   "linha": "outra história que passa por Amsterdã. A jornalista argentina **Tali Goldman** segue um retrato do século XVIII que um oficial da SS levou da galeria do marchand judeu Jacques Goudstikker e que reapareceu em 2025 na foto do anúncio de uma casa à venda em Mar del Plata."
+   "citacao": "E com isto começou um grande roubo.",
+   "assinatura": "diário do pai de Paul Post, 1942, citado por Tali Goldman",
+   "resumo": "Em 2007, o holandês **Paul Post** abriu os diários do pai, que trabalhava no departamento de diamantes de Amsterdã durante a ocupação nazista. Entre as anotações sobre o confisco das pedras havia um nome, seguido de interrogações: Friedrich Kadgien, da SS, assessor financeiro de Göring. A jornalista argentina **Tali Goldman** segue esse nome até Mar del Plata. Em agosto de 2025, a foto de um anúncio imobiliário mostrou, sobre um sofá verde, um retrato do século XVIII que pertencera ao marchand judeu Jacques Goudstikker. Quando a polícia chegou, havia no lugar uma tapeçaria com cavalos. O quadro apareceu depois, enrolado num cobertor. Fica a pergunta de quantas visitas já o tinham visto naquela parede."
   },
   {
    "id": "n8-09",
@@ -372,14 +373,14 @@
    "veiculo": "Africa Is a Country",
    "url": "https://africasacountry.com/2026/12/who-are-we-writing-for",
    "autor": "Shamira Ibrahim, William Shoki e outros",
-   "conferencia": "“Who are we writing for?”, transcrição de debate de junho de 2025, em Nairóbi, leitura direta. Trecho original (William Shoki): “writing is a great tool, but it’s an incredibly limited tool”. Acesso: aberto.",
+   "conferencia": "“Who are we writing for?”, transcrição de debate de junho de 2025, em Nairóbi, leitura direta. Trecho original (Lovia Gyarkye): “You’re not curious about that which you don’t respect.”. Acesso: aberto.",
    "area": [
     "jornalismo",
     "crítica"
    ],
    "acesso_fonte": "aberto",
-   "citacao": "Escrever é uma ótima ferramenta, mas é uma ferramenta incrivelmente limitada.",
-   "assinatura": "William Shoki, em conversa conduzida por Shamira Ibrahim",
+   "citacao": "Ninguém tem curiosidade por aquilo que não respeita.",
+   "assinatura": "Lovia Gyarkye, em conversa conduzida por Shamira Ibrahim",
    "figura": "Africa Is a Country",
    "resumo": "Quem escreve sobre a África costuma ser convidado a falar em nome de um continente inteiro. Seis autores e editores da revista *Africa Is a Country* discutem o que fazer com o convite. A crítica sul-africana **Khanya Mtshali** tem orgulho de ser chamada de escritora africana, desde que o rótulo não a transforme em especialista de plantão; **Lovia Gyarkye** pergunta aos editores por que pensaram nela; o jornalista esportivo **Maher Mezahi**, de Argel, diz que quase não pensa no olhar ocidental. A conversa, gravada em Nairóbi em junho de 2025 e só agora transcrita, interessa a qualquer um que já tenha sido chamado a explicar o seu país."
   },
@@ -392,15 +393,15 @@
    "veiculo": "Otra Parte",
    "url": "https://www.revistaotraparte.com/discusion/blue-heron-o-como-medir-el-vuelo-de-una-garza-azul-a-la-luz-de-un-proyector/",
    "autor": "Nils Longueira Borrego",
-   "conferencia": "Nils Longueira Borrego, leitura direta. Trecho original: “El cine no resucita, como tampoco, quizás, la fotografía, con perdón de Barthes.” Acesso: aberto.",
+   "conferencia": "Nils Longueira Borrego, leitura direta. Trecho original: “La cámara, insuficiente para reconstruir el pasado, resulta un instrumento privilegiado para reescribirlo.” Acesso: aberto.",
    "area": [
     "cinema"
    ],
    "acesso_fonte": "aberto",
    "regiao_obs": "filme canadense, revista argentina",
-   "citacao": "O cinema não ressuscita, como talvez também não ressuscite a fotografia, com perdão de Barthes.",
+   "citacao": "A câmera não basta para reconstruir o passado, mas é um instrumento privilegiado para reescrevê-lo.",
    "figura": "Sophy Romvari, Blue Heron",
-   "resumo": "Em *Blue Heron*, a cineasta canadense **Sophy Romvari** volta à ilha de Vancouver dos anos 1990 e a uma família de imigrantes húngaros parecida com a sua. No centro está o irmão mais velho, que se torna hostil, faz mal a si mesmo e acaba por um tempo sob a guarda do Estado. No meio do filme, a caçula aparece adulta, já cineasta, e passa a interrogar assistentes sociais e papéis antigos. **Nils Longueira Borrego** lê o longa com *A câmara clara*, de Roland Barthes, ao lado e discorda do mestre num ponto: a imagem não devolve os mortos. O que ela pode fazer é reescrever o que o álbum de família deixou de fora."
+   "resumo": "Em *Blue Heron*, a cineasta canadense **Sophy Romvari** volta à ilha de Vancouver dos anos 1990 e a uma família de imigrantes húngaros parecida com a sua. No centro está o irmão mais velho, que se torna hostil, faz mal a si mesmo e acaba por um tempo sob a guarda do Estado. No meio do filme, a caçula aparece adulta, já cineasta, e passa a interrogar assistentes sociais e papéis antigos. **Nils Longueira Borrego** lê o longa com *A câmara clara*, de Roland Barthes, ao lado e discorda do mestre num ponto: a imagem não devolve os mortos. O que ela pode é dar lugar ao que o álbum de família deixou de fora."
   },
   {
    "id": "n8-12",
@@ -500,31 +501,12 @@
    "id": "n8-17",
    "secao": "a-contrapelo",
    "papel": "principal",
-   "lingua": "it",
-   "regiao": "Europa Ocidental",
-   "veiculo": "Il Tascabile",
-   "url": "https://www.iltascabile.com/letterature/fantasia-canaglia/",
-   "autor": "Francesco Quatraro",
-   "conferencia": "Francesco Quatraro, “Fantasia canaglia”, 23/12/2026, leitura direta. Trecho original: “E il generare testi è la pratica con cui rinviare la data di scadenza della propria validità.” Acesso: aberto.",
-   "area": [
-    "edição",
-    "tecnologia"
-   ],
-   "acesso_fonte": "aberto",
-   "citacao": "Gerar textos é a prática com que se adia a data de vencimento da própria validade.",
-   "figura": "IA nas editoras",
-   "resumo": "Três em cada quatro editoras italianas disseram, numa pesquisa de 2025, que já usam ferramentas de inteligência artificial. **Francesco Quatraro**, que dirige a pequena effequ, aposta que o uso real é maior e quase nunca confessado. Mas a máquina não estragou um jardim: encontrou pronto um setor que publica demais, vende qualidade como slogan e vive de prestígio. Por isso ele desconfia do selo “feito por humanos”, que diz tanto sobre um livro quanto a cinta com o número de exemplares vendidos. A saída que propõe não é técnica. Chama-se fantasia, e é tarefa do editor."
-  },
-  {
-   "id": "n8-18",
-   "secao": "a-contrapelo",
-   "papel": "tambem",
    "lingua": "es",
    "regiao": "Europa Ocidental",
    "veiculo": "Letras Libres",
    "url": "https://letraslibres.com/economia/la-rebelion-europea-contra-los-centros-de-datos/30/12/2026/",
    "autor": "Kasper Goethals",
-   "conferencia": "Kasper Goethals, publicado originalmente no De Standaard; Letras Libres, 30/12/2026, leitura direta. Acesso: aberto.",
+   "conferencia": "Kasper Goethals, publicado originalmente no De Standaard; Letras Libres, 30/12/2026, leitura direta. Trecho original (Montserrat Ponz): “Si ese es el futuro, prefiero el pasado”. Acesso: aberto.",
    "area": [
     "tecnologia",
     "meio ambiente"
@@ -532,7 +514,27 @@
    "acesso_fonte": "aberto",
    "lingua_original": "neerlandês",
    "figura": "centros de dados",
-   "linha": "toda essa escrita automática precisa de terra e de energia. O repórter belga **Kasper Goethals** acompanha a revolta contra os centros de dados na Europa, que em Aragão juntou esquerda e direita."
+   "citacao": "Se esse é o futuro, prefiro o passado.",
+   "assinatura": "Montserrat Ponz, citada por Kasper Goethals",
+   "resumo": "A inteligência artificial costuma ser descrita como nuvem, mas ocupa terreno, puxa energia e tem vizinhos. O repórter belga **Kasper Goethals** acompanha a revolta contra os centros de dados na Europa a partir de Aragão, na Espanha, onde um morador de Saragoça descobriu a obra da Microsoft no caminho da sua corrida. A surpresa está em quem se juntou: veteranos da esquerda de bairro, aldeias que votam na direita, eleitores de Le Pen no sul da França. Em Cuarte, uma consulta local rejeitou o projeto da Amazon por 99%. As empresas contestam os números sobre água e calor. Na Irlanda, porém, os centros de dados já consomem 23% da eletricidade do país."
+  },
+  {
+   "id": "n8-18",
+   "secao": "a-contrapelo",
+   "papel": "tambem",
+   "lingua": "it",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Il Tascabile",
+   "url": "https://www.iltascabile.com/letterature/fantasia-canaglia/",
+   "autor": "Francesco Quatraro",
+   "conferencia": "Francesco Quatraro, “Fantasia canaglia”, 23/12/2026, leitura direta. Pesquisa da AIE de 2025. Acesso: aberto.",
+   "area": [
+    "edição",
+    "tecnologia"
+   ],
+   "acesso_fonte": "aberto",
+   "figura": "IA nas editoras",
+   "linha": "no mercado do livro, a resistência é bem mais discreta. O editor italiano **Francesco Quatraro** aposta que as editoras usam IA muito mais do que confessam, e desconfia do selo “feito por humanos”: diz tanto sobre um livro quanto a cinta com o número de exemplares vendidos."
   },
   {
    "id": "n8-19",
@@ -577,21 +579,21 @@
    "id": "n8-21",
    "secao": "para-ler-com-calma",
    "papel": "principal",
-   "lingua": "es",
-   "regiao": "América Latina",
-   "veiculo": "Otra Parte",
-   "url": "https://www.revistaotraparte.com/discusion/aparte-4-mexico-una-ciudad-en-busca-de-tierra-firme/",
-   "autor": "Juan Villoro",
-   "conferencia": "Juan Villoro, “APARTE 4. México: una ciudad en busca de tierra firme”, 24/12/2026, leitura direta. Trecho original (Teodoro González de León): “No hemos manejado el agua, solo nos hemos defendido de ella.” Acesso: aberto.",
+   "lingua": "de",
+   "regiao": "Europa Ocidental",
+   "veiculo": "Republik",
+   "url": "https://www.republik.ch/2026/12/29/was-kann-die-kunst-dem-faschismus-entgegen-setzen",
+   "autor": "Kevin Vennemann",
+   "conferencia": "Kevin Vennemann, “Was kann die Kunst dem Faschismus entgegensetzen?”, 29/12/2026, leitura direta. Trecho original (Teju Cole, citado por Vennemann): “Warum wird mir das gezeigt?” Acesso: abriu inteiro na leitura direta; confirmar em aba anônima.",
    "area": [
-    "cidade",
-    "ensaio"
+    "fotografia",
+    "história"
    ],
    "acesso_fonte": "aberto",
-   "citacao": "Não administramos a água, só nos defendemos dela.",
-   "assinatura": "Teodoro González de León, citado por Juan Villoro",
-   "figura": "Cidade do México",
-   "resumo": "Quase toda cidade nasce num lugar razoável: a beira de um rio, uma baía, um encontro de caminhos. A Cidade do México nasceu numa ilhota, porque foi ali que os mexicas viram uma águia devorar uma serpente. Os espanhóis secaram os lagos, e os séculos seguintes gastaram fortunas para expulsar a água, que sempre volta. O escritor mexicano **Juan Villoro** faz desse equívoco o retrato de um temperamento. Chove ali mais do que em Londres, mas a água de beber é bombeada morro acima, de longe; no terremoto de 1985, o solo tremeu como se o lago nunca tivesse ido embora. Há um mergulhador que desentope o esgoto às cegas, oferendas a Tláloc, o deus da chuva, em ano de torneira seca, e o axolote como emblema de um país que não decide o que quer ser. Num fim de ano de enchentes, o ensaio procura no século XVI, e nos canais que restam em Xochimilco, um jeito de morar com a água em vez de lutar contra ela."
+   "citacao": "Por que estão me mostrando isto?",
+   "assinatura": "Teju Cole, citado por Kevin Vennemann",
+   "figura": "Trude Jalowetz",
+   "resumo": "Amsterdã, março de 1937. Num último andar mobiliado com peças da Bauhaus, a artista têxtil **Trude Jalowetz** trabalha à mesa. Quem fotografa é Paul Guermonprez, que fugira da Alemanha em 1933 com três móveis da escola, se casaria com ela dois anos depois e seria executado pelos alemães por participar da resistência. O romancista alemão **Kevin Vennemann** olha a cena até que ela se desmanche. O tear não está ali. O estudo de cor que ela copia é dele, não dela. O corpo parece rígido, como o de quem se sabe observada, e a nuvem que pesa na janela traz para dentro da sala a cidade, sua riqueza colonial e o perigo que se aproxima. Com a ajuda de Natalia Ginzburg, Klaus Mann e Herbert Marcuse, o que passava por retrato de um dia comum vira alegoria do exílio e da ilusão de levar uma vida normal enquanto o fascismo avança. É um ensaio sobre uma única imagem e pede a mesma paciência com que foi escrito."
   },
   {
    "id": "n8-22",
