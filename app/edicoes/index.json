@@ -1,6 +1,11 @@
 {
  "edicoes": [
   {
+   "data": "2026-12-30",
+   "numero": 8,
+   "titulo": "Terreno instável"
+  },
+  {
    "data": "2026-12-23",
    "numero": 7,
    "titulo": "Piratas e guilhotinas"
